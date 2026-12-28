@@ -7,7 +7,9 @@ export async function onRequestGet({ request, env }) {
   const cookie = (request.headers.get("Cookie") || "").match(/(?:^|;\s*)oauth_state=([^;]+)/);
 
   let status = "error", content = { message: "로그인을 확인하지 못했어요. 창을 닫고 다시 시도해 주세요." };
-  if (code && state && cookie && cookie[1] === state) {
+  if (!code || !state || !cookie || cookie[1] !== state) {
+    content.message += " (확인값 불일치: " + (!code ? "code 없음" : !cookie ? "쿠키 없음" : "state 다름") + ")";
+  } else {
     const res = await fetch("https://github.com/login/oauth/access_token", {
       method: "POST",
       headers: { Accept: "application/json", "Content-Type": "application/json", "User-Agent": "formngrid-cms" },
@@ -15,6 +17,7 @@ export async function onRequestGet({ request, env }) {
     });
     const data = await res.json().catch(() => ({}));
     if (data.access_token) { status = "success"; content = { token: data.access_token, provider: "github" }; }
+    else content.message += " (GitHub: " + String(data.error || res.status).slice(0, 60) + ")";
   }
 
   const msg = JSON.stringify(`authorization:github:${status}:${JSON.stringify(content)}`).replace(/</g, "\\u003c");
