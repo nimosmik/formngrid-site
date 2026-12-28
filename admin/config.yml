@@ -3,7 +3,7 @@
 
 backend:
   name: github
-  repo: OWNER/REPO                      # ← GitHub 저장소 (예: formngrid/site). 저장소를 만든 뒤 채워요
+  repo: nimosmik/formngrid-site          # GitHub 저장소
   branch: main
   base_url: https://SITE.pages.dev      # ← Cloudflare Pages 사이트 주소. 사이트가 만들어진 뒤 채워요
   auth_endpoint: api/auth               # 로그인 기능 (functions/api/auth.js)
