@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ATELIER N°04 — Cashmere 100% Crewneck Knit | FORM&amp;GRID Portfolio 05</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" />
+  <style>
+    :root {
+      --stage: #e9e6e1;
+      --white: #ffffff;
+      --bone: #f6f4f0;
+      --ink: #171615;
+      --ink-2: #595550;
+      --ink-3: #958f87;
+      --hair: rgba(23, 22, 21, 0.12);
+      --sans: "Pretendard Variable", Pretendard, -apple-system, sans-serif;
+      --serif: "Cormorant Garamond", Georgia, serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--stage);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 13px;
+      line-height: 1.78;
+      letter-spacing: -0.015em;
+      word-break: keep-all;
+      -webkit-font-smoothing: antialiased;
+      padding: 48px 16px 96px;
+    }
+
+    .canvas {
+      width: 100%;
+      max-width: 860px;
+      margin: 0 auto;
+      background: var(--white);
+      box-shadow: 0 32px 96px rgba(23, 22, 21, 0.08);
+      overflow: hidden;
+    }
+
+    img { display: block; width: 100%; height: auto; }
+
+    /* ========== 01. VERTICAL-MARGIN AVANT-GARDE COVER ========== */
+    .look-cover {
+      display: grid;
+      grid-template-columns: 74px 1fr;
+      min-height: 980px;
+    }
+    .look-rail {
+      border-right: 1px solid var(--hair);
+      padding: 40px 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .v-text {
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      font-size: 10.5px;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--ink-3);
+    }
+    .v-brand {
+      writing-mode: vertical-rl;
+      font-family: var(--serif);
+      font-size: 22px;
+      letter-spacing: 0.2em;
+      color: var(--ink);
+    }
+    .look-stage {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+    }
+    .look-stage img {
+      flex: 1;
+      height: 820px;
+      object-fit: cover;
+      object-position: center 18%;
+    }
+    .look-caption-bar {
+      padding: 28px 44px;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-top: 1px solid var(--hair);
+    }
+    .look-caption-bar h1 {
+      font-family: var(--serif);
+      font-size: 36px;
+      font-weight: 300;
+      letter-spacing: 0.01em;
+    }
+    .look-caption-bar span {
+      font-size: 12px;
+      color: var(--ink-2);
+      text-align: right;
+    }
+
+    /* ========== 02. GIANT WATERMARK MANIFESTO ========== */
+    .manifesto {
+      position: relative;
+      padding: 148px 80px;
+      text-align: center;
+      overflow: hidden;
+      background: var(--bone);
+    }
+    .manifesto__bg {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      font-family: var(--serif);
+      font-size: 260px;
+      font-weight: 300;
+      color: rgba(23, 22, 21, 0.045);
+      white-space: nowrap;
+      pointer-events: none;
+      user-select: none;
+    }
+    .manifesto__inner {
+      position: relative;
+      z-index: 1;
+      max-width: 460px;
+      margin: 0 auto;
+    }
+    .manifesto__en {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 24px;
+      color: var(--ink-2);
+      margin-bottom: 22px;
+    }
+    .manifesto__kr {
+      font-size: 14.5px;
+      line-height: 2.15;
+      color: var(--ink);
+    }
+
+    /* ========== 03. OVERLAPPING PHOTO-ON-PHOTO COLLAGE ========== */
+    .overlap-spread {
+      padding: 112px 56px 128px;
+      background: var(--white);
+    }
+    .overlap-box {
+      position: relative;
+      padding-bottom: 140px;
+    }
+    .ov-main {
+      width: 72%;
+      margin-left: auto;
+    }
+    .ov-main img {
+      height: 640px;
+      object-fit: cover;
+    }
+    .ov-inset {
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 44%;
+      background: var(--white);
+      padding: 16px 16px 0 0;
+    }
+    .ov-inset img {
+      height: 360px;
+      object-fit: cover;
+    }
+    .ov-note {
+      position: absolute;
+      right: 0;
+      bottom: 12px;
+      width: 48%;
+      padding-top: 18px;
+      border-top: 1px solid var(--ink);
+      font-size: 12.5px;
+      color: var(--ink-2);
+      line-height: 1.9;
+    }
+    .ov-note strong {
+      display: block;
+      font-family: var(--serif);
+      font-size: 20px;
+      font-weight: 400;
+      color: var(--ink);
+      margin-bottom: 8px;
+    }
+
+    /* ========== 04. COLOR GALLERY WALL + YARN SPEC ========== */
+    .gallery-wall {
+      padding: 96px 56px;
+      background: var(--bone);
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      gap: 56px;
+      align-items: start;
+    }
+    .gw-left h2 {
+      font-family: var(--serif);
+      font-size: 32px;
+      font-weight: 300;
+      line-height: 1.15;
+      margin-bottom: 16px;
+    }
+    .gw-left p {
+      font-size: 12.5px;
+      color: var(--ink-2);
+      line-height: 1.85;
+    }
+    .gw-swatches {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-bottom: 44px;
+    }
+    .sw-chip__color { height: 140px; margin-bottom: 12px; border: 1px solid var(--hair); }
+    .sw-chip strong { display: block; font-size: 12.5px; font-weight: 600; }
+    .sw-chip span { font-size: 11.5px; color: var(--ink-3); }
+
+    .yarn-bar {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid var(--ink);
+      padding-top: 22px;
+      gap: 20px;
+    }
+    .yarn-bar strong { font-family: var(--serif); font-size: 30px; font-weight: 300; display: block; line-height: 1; margin-bottom: 6px; }
+    .yarn-bar span { font-size: 12px; color: var(--ink-2); }
+
+    /* ========== 05. GARMENT TECHNICAL SCHEMATIC SVG + SIZE TABLE ========== */
+    .schematic-sec {
+      padding: 108px 56px;
+      background: var(--white);
+      border-top: 1px solid var(--hair);
+    }
+    .sch-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 48px;
+    }
+    .sch-head h2 { font-family: var(--serif); font-size: 30px; font-weight: 300; }
+    .sch-head span { font-size: 11px; letter-spacing: 0.14em; color: var(--ink-3); text-transform: uppercase; }
+
+    .sch-grid {
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 48px;
+      align-items: center;
+      margin-bottom: 64px;
+    }
+    .sch-svg {
+      background: var(--bone);
+      padding: 28px 20px;
+      text-align: center;
+    }
+    .sch-svg svg { width: 100%; max-width: 220px; margin: 0 auto; }
+
+    .size-table {
+      width: 100%;
+      border-collapse: collapse;
+      border-top: 1px solid var(--ink);
+      font-size: 12.5px;
+    }
+    .size-table th, .size-table td {
+      padding: 15px 10px;
+      border-bottom: 1px solid var(--hair);
+      text-align: center;
+    }
+    .size-table th:first-child, .size-table td:first-child { text-align: left; padding-left: 0; font-weight: 600; }
+    .size-table th { font-size: 11px; color: var(--ink-3); font-weight: 500; letter-spacing: 0.06em; }
+    .size-note { font-size: 11.5px; color: var(--ink-3); margin-top: 14px; }
+
+    .fit-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+      padding-top: 40px;
+      border-top: 1px solid var(--hair);
+    }
+    .fit-strip span { display: block; font-size: 11px; color: var(--ink-3); margin-bottom: 8px; }
+    .fit-strip strong { display: block; font-size: 13px; margin-bottom: 6px; }
+    .fit-strip p { font-size: 12px; color: var(--ink-2); line-height: 1.78; }
+
+    /* ========== 06. CARE & COLOPHON ========== */
+    .care-sec {
+      padding: 64px 56px;
+      background: var(--bone);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      font-size: 12.5px;
+      color: var(--ink-2);
+    }
+    .care-sec h3 { font-family: var(--serif); font-size: 22px; font-weight: 400; color: var(--ink); margin-bottom: 12px; }
+
+    .colophon {
+      padding: 26px 56px;
+      background: var(--ink);
+      color: rgba(255,255,255,0.55);
+      display: flex;
+      justify-content: space-between;
+      font-size: 10.5px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    @media (max-width: 740px) {
+      .look-cover { grid-template-columns: 1fr; min-height: auto; }
+      .look-rail { display: none; }
+      .look-stage img { height: 520px; }
+      .look-caption-bar { padding: 24px; flex-direction: column; gap: 8px; }
+      .manifesto { padding: 80px 24px; }
+      .overlap-spread, .gallery-wall, .schematic-sec, .care-sec { padding: 56px 24px; }
+      .overlap-box { padding-bottom: 0; }
+      .ov-main, .ov-inset, .ov-note { position: static; width: 100%; margin: 0 0 20px; padding: 0; }
+      .gallery-wall, .gw-swatches, .yarn-bar, .sch-grid, .fit-strip, .care-sec { grid-template-columns: 1fr; gap: 24px; }
+      .colophon { padding: 20px 24px; flex-direction: column; gap: 6px; }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="canvas">
+
+    <!-- 01. VERTICAL-RAIL LOOKBOOK COVER -->
+    <section class="look-cover">
+      <aside class="look-rail">
+        <span class="v-brand">ATELIER N°04</span>
+        <span class="v-text">Autumn / Winter Essentials · Item 04-KN01</span>
+      </aside>
+      <div class="look-stage">
+        <img src="images/photo_01.jpg" alt="오트밀 베이지 캐시미어 크루넥 니트 룩북" />
+        <div class="look-caption-bar">
+          <h1>Cashmere 100% Crewneck</h1>
+          <span>내몽골 에센셜 캐시미어 니트<br />Oatmeal Beige · 12GG 2-Ply</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02. GIANT WATERMARK MANIFESTO -->
+    <section class="manifesto">
+      <div class="manifesto__bg">N°04</div>
+      <div class="manifesto__inner">
+        <p class="manifesto__en">Quiet Warmth, Pure Silhouette</p>
+        <p class="manifesto__kr">
+          유행을 따르지 않는 한 벌의 니트는 어깨선에 닿는 무게감에서부터 다릅니다.
+          내몽골 고원에서 채취한 15.5마이크론 등급의 최상급 캐시미어 원사만을 사용해,
+          맨살에 닿아도 포근하고 가벼운 겨울의 기본을 완성했습니다.
+        </p>
+      </div>
+    </section>
+
+    <!-- 03. OVERLAPPING LOOKBOOK COLLAGE -->
+    <section class="overlap-spread">
+      <div class="overlap-box">
+        <div class="ov-main">
+          <img src="images/photo_02.jpg" alt="베이지 니트 착용 실루엣" />
+        </div>
+        <div class="ov-inset">
+          <img src="images/photo_03.jpg" alt="접힌 캐시미어 니트 텍스처" />
+        </div>
+        <div class="ov-note">
+          <strong>01. Silhouette &amp; Linking</strong>
+          과하지 않은 드롭 숄더와 여유 있는 암홀 라인. 어깨와 암홀 이음새를 원사 한 코씩 직접 연결하는 사시(Linking) 무봉제 기법으로 처리해, 코트 안에 입어도 시접이 두껍게 뭉치지 않습니다.
+        </div>
+      </div>
+    </section>
+
+    <!-- 04. COLOR GALLERY WALL -->
+    <section class="gallery-wall">
+      <div class="gw-left">
+        <h2>3 Essential<br />Neutrals</h2>
+        <p>
+          염색을 최소화해 원사 본연의 부드러운 결을 살린 세 가지 뉴트럴 팔레트.
+          어떤 아우터와 매치해도 차분하게 녹아듭니다.
+        </p>
+      </div>
+      <div>
+        <div class="gw-swatches">
+          <div class="sw-chip">
+            <div class="sw-chip__color" style="background: #dfd7cb;"></div>
+            <strong>Oatmeal Beige</strong>
+            <span>착용 컬러 · 시그니처 미색</span>
+          </div>
+          <div class="sw-chip">
+            <div class="sw-chip__color" style="background: #f3f0ea;"></div>
+            <strong>Soft Ivory</strong>
+            <span>화사한 크림 아이보리</span>
+          </div>
+          <div class="sw-chip">
+            <div class="sw-chip__color" style="background: #2f2e2c;"></div>
+            <strong>Warm Charcoal</strong>
+            <span>깊이 있는 다크 차콜</span>
+          </div>
+        </div>
+        <div class="yarn-bar">
+          <div><strong>15.5μm</strong><span>극세사 장섬유 선별</span></div>
+          <div><strong>12GG</strong><span>2합(2-Ply) 밀도 편직</span></div>
+          <div><strong>280g</strong><span>가벼운 천연 보온성</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05. GARMENT TECHNICAL SCHEMATIC SVG + SIZE TABLE -->
+    <section class="schematic-sec">
+      <div class="sch-head">
+        <h2>Technical Size Guide</h2>
+        <span>Unit : cm (Flat Measurement)</span>
+      </div>
+
+      <div class="sch-grid">
+        <div class="sch-svg">
+          <!-- 의류 실측 도식화 SVG -->
+          <svg viewBox="0 0 220 230" fill="none" aria-label="니트 실측 도식화">
+            <path d="M78 30 C92 44 128 44 142 30 L176 48 L206 146 L180 156 L160 88 L158 200 L62 200 L60 88 L40 156 L14 146 L44 48 Z" stroke="#171615" stroke-width="1.5" fill="#ffffff" />
+            <path d="M78 30 C92 38 128 38 142 30" stroke="#171615" stroke-width="1" stroke-dasharray="2 2" />
+            <!-- A 총장 -->
+            <line x1="110" y1="36" x2="110" y2="200" stroke="#958f87" stroke-width="1" stroke-dasharray="3 3" />
+            <text x="114" y="138" fill="#171615" font-size="10" font-weight="600">A</text>
+            <!-- B 어깨 -->
+            <line x1="44" y1="48" x2="176" y2="48" stroke="#958f87" stroke-width="1" stroke-dasharray="3 3" />
+            <text x="106" y="20" fill="#171615" font-size="10" font-weight="600">B</text>
+            <!-- C 가슴 -->
+            <line x1="60" y1="96" x2="160" y2="96" stroke="#958f87" stroke-width="1" stroke-dasharray="3 3" />
+            <text x="136" y="92" fill="#171615" font-size="10" font-weight="600">C</text>
+            <!-- D 소매 -->
+            <line x1="176" y1="48" x2="202" y2="146" stroke="#958f87" stroke-width="1" />
+            <text x="198" y="94" fill="#171615" font-size="10" font-weight="600">D</text>
+          </svg>
+        </div>
+
+        <div>
+          <table class="size-table">
+            <thead>
+              <tr>
+                <th>SIZE</th>
+                <th>A 총장</th>
+                <th>B 어깨</th>
+                <th>C 가슴</th>
+                <th>D 소매</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>S (44–55)</td><td>61.5</td><td>43.0</td><td>51.0</td><td>58.5</td></tr>
+              <tr><td>M (55–66)</td><td>64.0</td><td>45.5</td><td>54.0</td><td>60.0</td></tr>
+              <tr><td>L (66–77)</td><td>66.5</td><td>48.0</td><td>57.0</td><td>61.5</td></tr>
+            </tbody>
+          </table>
+          <p class="size-note">*단면 기준 측정치이며 니트 특성상 1~2cm 오차가 발생할 수 있습니다. Model 172cm / M 착용.</p>
+        </div>
+      </div>
+
+      <div class="fit-strip">
+        <div>
+          <span>161cm · 50kg · S 착용</span>
+          <strong>“맨살에 입어도 까슬거림 제로”</strong>
+          <p>피부가 예민해 이너를 늘 챙겨 입는데 단독 착용해도 부드럽고 어깨선이 정갈하게 떨어집니다.</p>
+        </div>
+        <div>
+          <span>169cm · 56kg · M 착용</span>
+          <strong>“코트 안에 입기 완벽한 12게이지”</strong>
+          <p>너무 두껍지 않아 아우터 안에 레이어드하기 좋고, 셔츠 카라만 살짝 빼 입으면 깔끔해요.</p>
+        </div>
+        <div>
+          <span>177cm · 70kg · L 착용</span>
+          <strong>“가볍고 따뜻해 손이 가장 자주 가요”</strong>
+          <p>남성 표준 체형 기준 L이 세미 오버핏으로 떨어집니다. 오트밀 색감이 고급스러워 차콜도 추가 주문했어요.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06. CARE & QA -->
+    <section class="care-sec">
+      <div>
+        <h3>Fabric &amp; Care</h3>
+        <p>
+          Cashmere 100% (Inner Mongolia Grade A). 반드시 전문 드라이클리닝을 권장하며,
+          착용 후에는 옷걸이보다 평평하게 접어 보관해 주세요. 천연 브러시로 결을 따라 가볍게 쓸어주면 오랫동안 보풀 없이 유지됩니다.
+        </p>
+      </div>
+      <div>
+        <h3>Fit &amp; Order Note</h3>
+        <p>
+          정사이즈 선택 시 여유 있는 레귤러 핏으로 떨어집니다. 셔츠 레이어드나 넉넉한 실루엣을 원하시면 한 사이즈 업을 권장합니다.
+          천연 원사 특성상 하루 착용 후 하루 휴식시켜 주면 복원력이 오래 유지됩니다.
+        </p>
+      </div>
+    </section>
+
+    <footer class="colophon">
+      <span>FORM&amp;GRID STUDIO</span>
+      <span>PORTFOLIO 05 · ATELIER N°04 LOOKBOOK</span>
+    </footer>
+
+  </main>
+
+</body>
+</html>

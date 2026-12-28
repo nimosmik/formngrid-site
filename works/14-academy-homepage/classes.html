@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex" />
+<title>반 · 시간표 — 바른풀이 수학학원</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800;900&display=swap" />
+<link rel="stylesheet" href="css/site.css" />
+</head>
+<body data-page="classes">
+<main>
+  <div class="ph graph"><div class="wrap">
+    <p class="crumb"><a href="index.html">홈</a><span>/</span><span>반 · 시간표</span></p>
+    <h1>반 · 시간표</h1>
+    <p>모든 반은 주 2회, 한 번에 100분 수업해요. 한 반은 최대 8명이에요.</p>
+  </div></div>
+  <nav class="subnav" aria-label="이 페이지 안 바로가기"><div class="wrap"><a href="#week">주간 시간표</a><a href="#mid">중등부</a><a href="#high">고등부</a><a href="#fee">교습비 안내</a><a href="#refund">교습비 반환 기준</a></div></nav>
+
+  <section class="sec" id="week">
+    <div class="wrap">
+      <div class="head rise">
+        <div><p class="kicker">Weekly Timetable</p><h2 class="h2">주간 시간표</h2></div>
+        <div class="tabs" role="group" aria-label="학교급으로 보기"><button type="button" data-tt="전체" aria-pressed="true">전체</button><button type="button" data-tt="중등부" aria-pressed="false">중등부</button><button type="button" data-tt="고등부" aria-pressed="false">고등부</button></div>
+      </div>
+      <div class="tt rise" id="tt" aria-label="주간 시간표 (월 – 토, 13시 – 21시)"></div>
+      <div class="tt-list" id="ttList"></div>
+      <div class="legend"><span><i style="background:var(--soft);border-left:3px solid var(--ink)"></i>중등부</span><span><i style="background:var(--ink)"></i>고등부</span><span><i style="border:1.5px dashed #c7cad1;border-left:3px solid var(--red)"></i>오답 클리닉 (수강생 무료)</span></div>
+    </div>
+  </section>
+
+  <section class="sec sec--soft" id="mid">
+    <div class="wrap">
+      <div class="head rise"><div><p class="kicker">Middle School</p><h2 class="h2">중등부</h2></div><p class="lead">교과서 개념을 학교 진도보다 한 단원 앞서 배우고, 학교 시험 기간에는 학교별 범위로 복습해요. 담당 윤서진 선생님.</p></div>
+      <div class="rise" data-classes="중등부" data-full></div>
+    </div>
+  </section>
+
+  <section class="sec" id="high">
+    <div class="wrap">
+      <div class="head rise"><div><p class="kicker">High School</p><h2 class="h2">고등부</h2></div><p class="lead">2022 개정 교육과정 과목 이름으로 반을 나눴어요. 개념 이해와 서술형 풀이 쓰기를 함께 연습해요. 담당 한지우 원장.</p></div>
+      <div class="rise" data-classes="고등부" data-full></div>
+    </div>
+  </section>
+
+  <section class="sec sec--soft" id="fee">
+    <div class="wrap split" style="align-items:start">
+      <div class="rise"><p class="kicker">Fees</p><h2 class="h2">교습비 안내</h2></div>
+      <dl class="rule-rows rise">
+        <div><dt>교습비</dt><dd>반별 월 교습비는 위 표와 같아요. <b>관할 교육지원청에 등록한 금액</b>이고, 학원 안에도 게시해 두었어요. (이 사이트의 금액은 예시예요)</dd></div>
+        <div><dt>교재비</dt><dd>실제 구입 가격 그대로 받아요. 이미 가지고 있는 교재는 따로 사지 않아도 돼요.</dd></div>
+        <div><dt>그 밖의 비용</dt><dd>상담 · 진단 문제 · 오답 클리닉 · 주간 리포트는 <b>추가 비용이 없어요.</b> 모의고사비 등 다른 비용도 받지 않아요.</dd></div>
+        <div><dt>내는 방법</dt><dd>매월 첫 수업 전까지 카드 또는 계좌이체로 내요. 영수증은 매월 문자로 보내 드려요.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="sec" id="refund">
+    <div class="wrap split" style="align-items:start">
+      <div class="rise"><p class="kicker">Refund</p><h2 class="h2">교습비<br />반환 기준</h2><p class="lead" style="margin-top:20px">학원의 설립 · 운영 및 과외교습에 관한 법률에서 정한 기준을 따라요. 교습 기간이 1개월 이내일 때 기준이에요.</p></div>
+      <table class="refund rise">
+        <thead><tr><th scope="col">그만두는 때</th><th scope="col">돌려 드리는 금액</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">수업 시작 전</th><td><b>이미 낸 교습비 전액</b></td></tr>
+          <tr><th scope="row">총 수업 시간의 1/3이 지나기 전</th><td><b>이미 낸 교습비의 2/3</b></td></tr>
+          <tr><th scope="row">1/3 ~ 1/2이 지나기 전</th><td><b>이미 낸 교습비의 1/2</b></td></tr>
+          <tr><th scope="row">1/2이 지난 뒤</th><td>돌려 드리지 않아요</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+<script src="js/site.js"></script>
+</body>
+</html>

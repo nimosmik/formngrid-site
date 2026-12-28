@@ -1,0 +1,18 @@
+{
+  "order": 60,
+  "id": "06-pet",
+  "title": "동결건조 트릿 상세페이지",
+  "brand": "PAW & CO.",
+  "cat": "detail",
+  "industry": "반려동물",
+  "year": 2026,
+  "kind": "컨셉 시안",
+  "summary": "휴먼그레이드 동결건조 간식의 상세페이지예요. 보호자가 궁금한 원료와 안전성을 먼저 보여 줘요.",
+  "points": [
+    "원료 · 안전성 강조 구성",
+    "따뜻한 브랜드 톤",
+    "휴대폰 화면 기준 디자인"
+  ],
+  "page": "works/06-pet/index.html",
+  "thumb": "works/06-pet/thumb.jpg"
+}

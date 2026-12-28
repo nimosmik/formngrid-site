@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&display=swap" />
+<link rel="stylesheet" href="css/shop.css" />
+<title>전체 상품 — 결담 GYEOLDAM</title>
+</head>
+<body data-page="list">
+<main class="wrap">
+  <div class="list-head"><p class="kicker">Shop</p><h1 id="listTitle" style="margin-top:8px">전체 상품</h1><p>모든 제품은 향료를 넣지 않았어요.</p></div>
+  <div class="list-tools">
+    <nav class="cat-tabs" id="catTabs" aria-label="상품 분류"></nav>
+    <div class="sort"><span id="listCount" aria-live="polite"></span><label for="sort" class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">정렬</label><select id="sort"><option value="rec">추천순</option><option value="new">신상품순</option><option value="low">낮은 가격순</option><option value="high">높은 가격순</option></select></div>
+  </div>
+  <div class="grid" id="listGrid"></div>
+</main>
+<script src="js/shop.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+/*
+  X-Robots-Tag: noindex
+
+/admin/*
+  X-Robots-Tag: noindex
+  Cache-Control: no-store

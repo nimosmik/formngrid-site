@@ -1,0 +1,19 @@
+{
+  "order": 140,
+  "id": "14-academy-homepage",
+  "title": "수학학원 홈페이지",
+  "brand": "바른풀이 수학학원",
+  "cat": "homepage",
+  "industry": "교육 · 학원",
+  "year": 2026,
+  "kind": "컨셉 시안",
+  "summary": "중 · 고등 수학학원의 홈페이지예요. 학원 소개, 반 · 시간표, 학습 관리, 공지사항, 상담 · 오시는 길까지 6개 페이지로 만들었어요.",
+  "points": [
+    "6개 페이지 구성",
+    "요일별 주간 시간표와 반별 교습비 · 반환 기준 표",
+    "공지사항 게시판 1종 (분류 · 검색)",
+    "상담 신청 폼과 약도"
+  ],
+  "page": "works/14-academy-homepage/index.html",
+  "thumb": "works/14-academy-homepage/thumb.jpg"
+}

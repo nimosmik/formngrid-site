@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ÉTAGE ROASTERS — 시그니처 드립백 컬렉션 | FORM&amp;GRID Portfolio 03</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" />
+  <style>
+    :root {
+      --stage: #ddd5c7;
+      --news: #f4eee3;
+      --paper: #faf6ee;
+      --ink: #1e1712;
+      --roast: #554438;
+      --muted: #8a786a;
+      --terra: #9e4522;
+      --line: rgba(30, 23, 18, 0.22);
+      --sans: "Pretendard Variable", Pretendard, -apple-system, sans-serif;
+      --batang: "Gowun Batang", Georgia, serif;
+      --display: "Playfair Display", Georgia, serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--stage);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 14.5px;
+      line-height: 1.8;
+      letter-spacing: -0.015em;
+      word-break: keep-all;
+      -webkit-font-smoothing: antialiased;
+      padding: 48px 16px 96px;
+    }
+
+    .canvas {
+      width: 100%;
+      max-width: 860px;
+      margin: 0 auto;
+      background: var(--news);
+      box-shadow: 0 32px 90px rgba(30, 23, 18, 0.16);
+      padding: 28px;
+    }
+
+    /* 클래식 로스터리 저널 이중 테두리 프레임 */
+    .journal {
+      border: 3px double var(--ink);
+      background: var(--paper);
+      overflow: hidden;
+    }
+
+    img { display: block; width: 100%; height: auto; }
+
+    /* ========== 01. NEWSPAPER FRONT-PAGE MASTHEAD ========== */
+    .frontpage {
+      padding: 36px 48px 44px;
+      border-bottom: 2px solid var(--ink);
+    }
+    .fp-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--ink);
+    }
+    .fp-title {
+      font-family: var(--display);
+      font-size: 62px;
+      font-weight: 700;
+      text-align: center;
+      letter-spacing: 0.04em;
+      line-height: 1.05;
+      margin: 26px 0 14px;
+    }
+    .fp-deck {
+      text-align: center;
+      font-family: var(--batang);
+      font-size: 19px;
+      color: var(--roast);
+      padding: 12px 0;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 32px;
+    }
+    .fp-hero {
+      display: grid;
+      grid-template-columns: 1.35fr 0.65fr;
+      gap: 28px;
+      align-items: stretch;
+    }
+    .fp-hero__photo {
+      position: relative;
+      border: 1px solid var(--ink);
+      padding: 8px;
+      background: var(--news);
+    }
+    .fp-hero__photo img {
+      height: 520px;
+      object-fit: cover;
+    }
+    .fp-stamp {
+      position: absolute;
+      right: -22px;
+      bottom: -22px;
+      width: 112px;
+      height: 112px;
+      transform: rotate(-11deg);
+    }
+    .fp-sidebar {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border-left: 1px solid var(--line);
+      padding-left: 26px;
+    }
+    .fp-sidebar h2 {
+      font-family: var(--batang);
+      font-size: 22px;
+      line-height: 1.48;
+      margin-bottom: 16px;
+    }
+    .fp-sidebar p {
+      font-size: 13.5px;
+      color: var(--roast);
+      line-height: 1.85;
+    }
+    .fp-facts {
+      margin-top: 28px;
+      border-top: 2px solid var(--ink);
+      padding-top: 18px;
+    }
+    .fp-facts div {
+      display: flex;
+      justify-content: space-between;
+      padding: 9px 0;
+      border-bottom: 1px dashed var(--line);
+      font-size: 12.5px;
+    }
+    .fp-facts strong { color: var(--terra); font-family: var(--display); font-size: 15px; }
+
+    /* ========== 02. TWO-COLUMN NEWSPAPER ESSAY WITH DROP-CAP ========== */
+    .article {
+      padding: 64px 48px;
+      background: var(--news);
+      border-bottom: 1px solid var(--ink);
+    }
+    .article__kicker {
+      font-family: var(--display);
+      font-style: italic;
+      font-size: 17px;
+      color: var(--terra);
+      margin-bottom: 10px;
+    }
+    .article__h {
+      font-family: var(--batang);
+      font-size: 30px;
+      line-height: 1.42;
+      margin-bottom: 32px;
+      max-width: 600px;
+    }
+    .news-cols {
+      column-count: 2;
+      column-gap: 44px;
+      column-rule: 1px solid var(--line);
+      font-size: 14px;
+      color: var(--roast);
+      line-height: 1.92;
+    }
+    .news-cols p { margin-bottom: 16px; }
+    .dropcap::first-letter {
+      float: left;
+      font-family: var(--batang);
+      font-size: 52px;
+      line-height: 0.9;
+      padding: 4px 10px 0 0;
+      color: var(--terra);
+      font-weight: 700;
+    }
+
+    /* ========== 03. CAFE MENU-BOARD ORIGIN SHEET ========== */
+    .menu-board {
+      padding: 68px 48px;
+      background: var(--ink);
+      color: #f4eee3;
+      border-bottom: 2px solid var(--ink);
+    }
+    .menu-board__head {
+      text-align: center;
+      padding-bottom: 28px;
+      border-bottom: 1px double rgba(244,238,227,0.35);
+      margin-bottom: 40px;
+    }
+    .menu-board__head h2 {
+      font-family: var(--display);
+      font-size: 36px;
+      font-weight: 400;
+      letter-spacing: 0.08em;
+      margin-bottom: 8px;
+    }
+    .menu-board__head p { font-size: 13.5px; color: rgba(244,238,227,0.65); }
+
+    .menu-card {
+      display: grid;
+      grid-template-columns: 1fr 220px;
+      gap: 32px;
+      padding: 28px 0;
+      border-bottom: 1px dashed rgba(244,238,227,0.22);
+      align-items: center;
+    }
+    .menu-card:last-child { border-bottom: none; }
+    .menu-card__title {
+      display: flex;
+      align-items: baseline;
+      gap: 14px;
+      margin-bottom: 8px;
+    }
+    .menu-card__title strong { font-family: var(--batang); font-size: 20px; color: #ffffff; }
+    .menu-card__title span { font-family: var(--display); font-style: italic; font-size: 14px; color: #d9a886; }
+    .menu-card__desc { font-size: 13.5px; color: rgba(244,238,227,0.74); line-height: 1.75; }
+    .menu-card__meters { font-size: 12px; color: rgba(244,238,227,0.68); }
+    .meter-row { display: flex; justify-content: space-between; padding: 4px 0; }
+    .meter-dots { color: #d9a886; letter-spacing: 0.2em; }
+    .meter-dots i { font-style: normal; color: rgba(244,238,227,0.2); }
+
+    /* ========== 04. POLAROID COLLAGE & FRESHNESS ========== */
+    .collage {
+      padding: 76px 48px;
+      background: var(--paper);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 36px;
+      align-items: center;
+      border-bottom: 1px solid var(--ink);
+    }
+    .polaroids {
+      position: relative;
+      min-height: 410px;
+    }
+    .pol {
+      background: #ffffff;
+      padding: 10px 10px 30px;
+      border: 1px solid var(--line);
+      box-shadow: 0 12px 28px rgba(30,23,18,0.12);
+    }
+    .pol--back {
+      width: 78%;
+      transform: rotate(-3deg);
+    }
+    .pol--back img { height: 260px; object-fit: cover; }
+    .pol--front {
+      width: 66%;
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      transform: rotate(3.5deg);
+    }
+    .pol--front img { height: 200px; object-fit: cover; }
+    .pol figcaption {
+      font-family: var(--display);
+      font-style: italic;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 10px;
+      text-align: center;
+    }
+    .collage__text h2 { font-family: var(--batang); font-size: 27px; line-height: 1.48; margin-bottom: 16px; }
+    .collage__text p { font-size: 14px; color: var(--roast); line-height: 1.88; margin-bottom: 24px; }
+    .seal-box {
+      border: 1px solid var(--ink);
+      padding: 18px 20px;
+      background: var(--news);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .seal-box strong { font-family: var(--display); font-size: 32px; color: var(--terra); line-height: 1; }
+    .seal-box span { font-size: 12.5px; color: var(--ink); text-align: right; line-height: 1.5; }
+
+    /* ========== 05. STAIRCASE WATERFALL BREWING GUIDE ========== */
+    .staircase {
+      padding: 72px 48px;
+      background: var(--news);
+      border-bottom: 1px solid var(--ink);
+    }
+    .staircase__h { font-family: var(--batang); font-size: 28px; margin-bottom: 10px; }
+    .staircase__sub { font-size: 13.5px; color: var(--roast); margin-bottom: 40px; }
+    .stair {
+      width: 74%;
+      padding: 22px 26px;
+      background: var(--paper);
+      border: 1px solid var(--ink);
+      margin-bottom: 18px;
+      display: grid;
+      grid-template-columns: 92px 1fr;
+      gap: 20px;
+      align-items: center;
+    }
+    .stair--2 { margin-left: 13%; }
+    .stair--3 { margin-left: 26%; margin-bottom: 0; }
+    .stair__t { font-family: var(--display); font-size: 28px; color: var(--terra); font-weight: 600; line-height: 1; }
+    .stair__t small { display: block; font-family: var(--sans); font-size: 11px; color: var(--muted); font-weight: 400; margin-top: 4px; }
+    .stair h3 { font-size: 15.5px; font-weight: 600; margin-bottom: 4px; }
+    .stair p { font-size: 13.5px; color: var(--roast); }
+
+    /* ========== 06. HOME CAFE PAIRING & CLIPPED REVIEWS ========== */
+    .clippings {
+      padding: 72px 48px;
+      background: var(--paper);
+      border-bottom: 1px solid var(--ink);
+    }
+    .clippings__h { font-family: var(--batang); font-size: 26px; text-align: center; margin-bottom: 36px; }
+    .recipe-bar {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border: 1px solid var(--ink);
+      margin-bottom: 56px;
+    }
+    .r-cell { padding: 24px 20px; background: var(--news); }
+    .r-cell + .r-cell { border-left: 1px solid var(--ink); }
+    .r-cell span { font-family: var(--display); font-style: italic; font-size: 15px; color: var(--terra); display: block; margin-bottom: 8px; }
+    .r-cell h3 { font-size: 15px; margin-bottom: 8px; }
+    .r-cell p { font-size: 13px; color: var(--roast); line-height: 1.72; }
+
+    .quotes {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .q-note {
+      padding: 22px 20px;
+      border-top: 2px solid var(--ink);
+      border-bottom: 1px solid var(--line);
+      background: var(--news);
+    }
+    .q-note p { font-family: var(--batang); font-size: 14.5px; line-height: 1.65; margin-bottom: 14px; }
+    .q-note span { font-size: 11.5px; color: var(--muted); }
+
+    /* ========== 07. FAQ & SPEC ========== */
+    .closing {
+      padding: 64px 48px;
+      background: var(--news);
+    }
+    .closing__cols {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 44px;
+    }
+    .closing h2 {
+      font-family: var(--display);
+      font-size: 20px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid var(--ink);
+      margin-bottom: 20px;
+    }
+    .faq-mini div { padding: 12px 0; border-bottom: 1px dashed var(--line); }
+    .faq-mini strong { display: block; font-size: 13.5px; margin-bottom: 4px; }
+    .faq-mini p { font-size: 12.5px; color: var(--roast); line-height: 1.68; }
+
+    .spec { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+    .spec th, .spec td { padding: 10px 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    .spec th { width: 32%; font-weight: 600; padding-right: 10px; }
+    .spec td { color: var(--roast); }
+
+    .foot {
+      padding: 20px 48px;
+      background: var(--ink);
+      color: rgba(244,238,227,0.6);
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--display);
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    @media (max-width: 740px) {
+      .canvas { padding: 12px; }
+      .frontpage, .article, .menu-board, .collage, .staircase, .clippings, .closing { padding: 36px 20px; }
+      .fp-title { font-size: 38px; }
+      .fp-hero, .menu-card, .collage, .recipe-bar, .quotes, .closing__cols { grid-template-columns: 1fr; gap: 20px; }
+      .fp-sidebar { border-left: none; padding-left: 0; border-top: 1px solid var(--line); padding-top: 20px; }
+      .news-cols { column-count: 1; }
+      .stair, .stair--2, .stair--3 { width: 100%; margin-left: 0; grid-template-columns: 1fr; }
+      .r-cell + .r-cell { border-left: none; border-top: 1px solid var(--ink); }
+      .foot { padding: 18px 20px; flex-direction: column; gap: 6px; }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="canvas">
+    <div class="journal">
+
+      <!-- 01. NEWSPAPER FRONT PAGE -->
+      <header class="frontpage">
+        <div class="fp-meta">
+          <span>NO. 03 — SEOUL ROASTERY EDITION</span>
+          <span>SMALL-BATCH DRIP COLLECTION</span>
+          <span>12G × 15 BAGS</span>
+        </div>
+        <h1 class="fp-title">ÉTAGE ROASTERS</h1>
+        <p class="fp-deck">갓 볶은 스페셜티 한 잔을, 물만 부어 완성하는 아침의 의식</p>
+
+        <div class="fp-hero">
+          <div class="fp-hero__photo">
+            <img src="images/photo_02.jpg" alt="핸드드립 푸어오버 커피" />
+            <!-- 로스터리 원형 스탬프 SVG -->
+            <svg class="fp-stamp" viewBox="0 0 120 120" aria-hidden="true">
+              <circle cx="60" cy="60" r="54" fill="#9e4522" />
+              <circle cx="60" cy="60" r="47" fill="none" stroke="#faf6ee" stroke-width="1.2" stroke-dasharray="3 3" />
+              <text x="60" y="52" text-anchor="middle" fill="#faf6ee" font-family="Playfair Display, serif" font-size="11" letter-spacing="2">FRESH ROAST</text>
+              <text x="60" y="71" text-anchor="middle" fill="#faf6ee" font-family="Playfair Display, serif" font-size="18" font-weight="700">12g</text>
+              <text x="60" y="86" text-anchor="middle" fill="#faf6ee" font-family="sans-serif" font-size="8" letter-spacing="1.5">SPECIALTY 86+</text>
+            </svg>
+          </div>
+
+          <aside class="fp-sidebar">
+            <div>
+              <h2>드립백은 싱겁다는 편견,<br />12g의 밀도로 끝냅니다.</h2>
+              <p>
+                시중 드립백의 8~10g 용량으로는 180ml 추출 시 향미가 쉽게 흐려집니다.
+                에타주는 매장에서 바리스타가 내리는 정량 12g을 그대로 담아 마지막 한 모금까지 묵직한 여운을 남깁니다.
+              </p>
+            </div>
+            <div class="fp-facts">
+              <div><span>원두 등급</span><strong>SCA 86+</strong></div>
+              <div><span>1팩 용량</span><strong>12g × 15</strong></div>
+              <div><span>질소 치환율</span><strong>99.4%</strong></div>
+              <div><span>출고 기준</span><strong>5일 내 로스팅</strong></div>
+            </div>
+          </aside>
+        </div>
+      </header>
+
+      <!-- 02. NEWSPAPER 2-COLUMN ESSAY -->
+      <section class="article">
+        <p class="article__kicker">Roaster's Editorial</p>
+        <h2 class="article__h">왜 어떤 드립백은 봉투를 뜯자마자<br />로스터리 매장의 공기가 느껴질까요?</h2>
+        <div class="news-cols">
+          <p class="dropcap">
+            원두는 분쇄되는 순간부터 산화 속도가 수십 배 빨라집니다. 그래서 아무리 비싼 생두를 써도 분쇄 후 공기에 오래 노출되면 꽃향기와 과일 산미는 금세 사라지고 텁텁한 쓴맛만 남게 됩니다.
+          </p>
+          <p>
+            에타주 로스터스는 소량 배치 로스팅 직후 정확히 48시간의 디개싱을 거친 뒤, 분쇄와 동시에 산소 투과율 0.1% 미만의 3중 알루미늄 파우치에 질소를 충진합니다.
+          </p>
+          <p>
+            별도의 그라인더나 저울 없이도, 출근 전 2분 만에 성수동 로스터리 바 앞에서 마시던 클린한 컵 퀄리티를 그대로 재현할 수 있도록 분쇄 입도까지 정밀하게 설계했습니다.
+          </p>
+          <p>
+            산뜻한 아침의 에티오피아부터 깊은 오후의 누아르 블렌드까지, 세 나라의 계절을 한 상자 안에서 천천히 음미해 보세요.
+          </p>
+        </div>
+      </section>
+
+      <!-- 03. CAFE MENU-BOARD ORIGIN SHEET -->
+      <section class="menu-board">
+        <div class="menu-board__head">
+          <h2>TASTING MENU</h2>
+          <p>3 Single Origins &amp; House Blend · 각 5개입 (총 15개입)</p>
+        </div>
+
+        <div class="menu-card">
+          <div>
+            <div class="menu-card__title">
+              <strong>01. 에티오피아 구지 워시드</strong>
+              <span>Ethiopia Guji · 2,100m</span>
+            </div>
+            <p class="menu-card__desc">자스민의 화사한 꽃향기와 백도, 베르가못의 맑고 섬세한 산미가 어우러지는 아침용 라이트 미디엄 컵.</p>
+          </div>
+          <div class="menu-card__meters">
+            <div class="meter-row"><span>ACIDITY</span><span class="meter-dots">●●●●<i>○</i></span></div>
+            <div class="meter-row"><span>SWEETNESS</span><span class="meter-dots">●●●●<i>○</i></span></div>
+            <div class="meter-row"><span>BODY</span><span class="meter-dots">●●<i>○○○</i></span></div>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div>
+            <div class="menu-card__title">
+              <strong>02. 콜롬비아 우일라 수프리모</strong>
+              <span>Colombia Huila · 1,850m</span>
+            </div>
+            <p class="menu-card__desc">구운 아몬드와 밀크 초콜릿의 단맛, 부드러운 카라멜 여운이 길게 남는 호불호 없는 클래식 밸런스.</p>
+          </div>
+          <div class="menu-card__meters">
+            <div class="meter-row"><span>ACIDITY</span><span class="meter-dots">●●●<i>○○</i></span></div>
+            <div class="meter-row"><span>SWEETNESS</span><span class="meter-dots">●●●●●</span></div>
+            <div class="meter-row"><span>BODY</span><span class="meter-dots">●●●<i>○○</i></span></div>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div>
+            <div class="menu-card__title">
+              <strong>03. 에타주 누아르 블렌드</strong>
+              <span>Brazil &amp; Guatemala</span>
+            </div>
+            <p class="menu-card__desc">다크 카카오의 묵직한 바디감과 깔끔한 스모키 노트. 아이스 드립이나 오트 라떼 베이스로도 탁월한 깊은 맛.</p>
+          </div>
+          <div class="menu-card__meters">
+            <div class="meter-row"><span>ACIDITY</span><span class="meter-dots">●<i>○○○○</i></span></div>
+            <div class="meter-row"><span>SWEETNESS</span><span class="meter-dots">●●●●<i>○</i></span></div>
+            <div class="meter-row"><span>BODY</span><span class="meter-dots">●●●●●</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04. POLAROID COLLAGE -->
+      <section class="collage">
+        <div class="polaroids">
+          <figure class="pol pol--back">
+            <img src="images/photo_03.jpg" alt="미니멀 커피 잔" />
+            <figcaption>Morning Ritual, Seoul</figcaption>
+          </figure>
+          <figure class="pol pol--front">
+            <img src="images/photo_01.jpg" alt="오버헤드 블랙 커피" />
+            <figcaption>Clean Extraction 180ml</figcaption>
+          </figure>
+        </div>
+        <div class="collage__text">
+          <h2>기프트 박스 그대로 건네는<br />가장 근사한 커피 선물</h2>
+          <p>
+            두툼한 에크루 텍스처 지함 안에 3종 드립백 15개입과 원두 테이스팅 노트 카드, 브루잉 엽서를 정갈하게 담았습니다.
+            집들이·감사·명절 선물로 별도 포장 없이도 완성도 높은 인상을 전합니다.
+          </p>
+          <div class="seal-box">
+            <strong>15 Bags</strong>
+            <span>3 Origins × 5ea<br />테이스팅 카드 포함</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 05. STAIRCASE WATERFALL BREWING -->
+      <section class="staircase">
+        <h2 class="staircase__h">물 줄기를 따라 완성되는 2분 10초 브루잉</h2>
+        <p class="staircase__sub">92℃ 물 180ml를 세 번에 나누어 천천히 부어주세요.</p>
+
+        <div class="stair">
+          <div class="stair__t">0:00<small>30ml</small></div>
+          <div>
+            <h3>뜸 들이기 (Blooming)</h3>
+            <p>원두가 골고루 젖을 만큼만 천천히 부은 뒤 30초간 향이 피어오르길 기다립니다.</p>
+          </div>
+        </div>
+        <div class="stair stair--2">
+          <div class="stair__t">0:40<small>100ml</small></div>
+          <div>
+            <h3>1·2차 본 추출</h3>
+            <p>가운데에서 바깥으로 작은 원을 그리며 두 번에 나누어 부드럽게 물을 부어줍니다.</p>
+          </div>
+        </div>
+        <div class="stair stair--3">
+          <div class="stair__t">2:10<small>50ml</small></div>
+          <div>
+            <h3>클린 피니시</h3>
+            <p>마지막 물을 붓고 물이 다 빠지기 직전 필터를 제거하면 잡미 없는 깔끔한 한 잔이 완성됩니다.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 06. PAIRING & CLIPPED REVIEWS -->
+      <section class="clippings">
+        <h2 class="clippings__h">취향대로 즐기는 3가지 레시피 &amp; 시음 기록</h2>
+        <div class="recipe-bar">
+          <div class="r-cell">
+            <span>Classic Hot</span>
+            <h3>따뜻한 드립 (180ml)</h3>
+            <p>92℃ 물 180ml로 내려 에티오피아·콜롬비아 특유의 화사한 아로마를 온전히 즐기세요.</p>
+          </div>
+          <div class="r-cell">
+            <span>Iced Drip</span>
+            <h3>급랭 아이스 (110ml)</h3>
+            <p>얼음을 가득 채운 컵에 뜨거운 물 110ml만 진하게 내리면 향이 살아있는 아이스 브루잉이 됩니다.</p>
+          </div>
+          <div class="r-cell">
+            <span>Oat Latte</span>
+            <h3>오트 밀크 라떼</h3>
+            <p>누아르 블렌드를 90ml 농축 추출한 뒤 귀리음료 120ml를 더하면 고소한 홈카페 라떼 완성.</p>
+          </div>
+        </div>
+
+        <div class="quotes">
+          <div class="q-note">
+            <p>“12g 차이를 첫 모금에 바로 알겠어요. 매장 핸드드립 그대로의 바디감입니다.”</p>
+            <span>서*진 · 홈카페 4년 차</span>
+          </div>
+          <div class="q-note">
+            <p>“사무실 서랍에 두고 오후마다 내리는데, 봉투 뜯을 때 향이 너무 좋아 동료들이 다 물어봐요.”</p>
+            <span>정*훈 · 직장인</span>
+          </div>
+          <div class="q-note">
+            <p>“전시 도록처럼 정갈한 패키지 덕분에 집들이 선물로 건넸을 때 반응이 최고였습니다.”</p>
+            <span>오*영 · 선물 구매</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 07. FAQ & SPEC 2-COL -->
+      <section class="closing">
+        <div class="closing__cols">
+          <div>
+            <h2>Frequently Asked</h2>
+            <div class="faq-mini">
+              <div>
+                <strong>로스팅 후 며칠 이내 제품이 출고되나요?</strong>
+                <p>주문 기준 최근 5일 이내 로스팅 및 질소 치환 포장된 신선한 제품만 출고합니다.</p>
+              </div>
+              <div>
+                <strong>드립 주전자 없이 일반 전기포트로도 가능한가요?</strong>
+                <p>네, 일반 전기포트나 종이컵에 물을 덜어 천천히 나누어 부어주셔도 충분히 맛있습니다.</p>
+              </div>
+              <div>
+                <strong>산미 없는 고소한 맛만 구매할 수 있나요?</strong>
+                <p>옵션에서 3종 세트 외에 콜롬비아 또는 누아르 단일 15개입 구성도 선택 가능합니다.</p>
+              </div>
+            </div>
+          </div>
+          <div>
+            <h2>Product Spec</h2>
+            <table class="spec">
+              <tbody>
+                <tr><th>제품명</th><td>에타주 로스터스 시그니처 드립백 15개입</td></tr>
+                <tr><th>식품유형</th><td>볶은커피 (분쇄원두 드립백)</td></tr>
+                <tr><th>내용량</th><td>180g (12g × 15ea / 3종 각 5ea)</td></tr>
+                <tr><th>원재료</th><td>아라비카 원두 100%</td></tr>
+                <tr><th>소비기한</th><td>제조일로부터 12개월</td></tr>
+                <tr><th>디자인</th><td>FORM&amp;GRID Portfolio 03</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <footer class="foot">
+        <span>FORM&amp;GRID STUDIO</span>
+        <span>PORTFOLIO 03 · ÉTAGE ROASTERS</span>
+      </footer>
+
+    </div>
+  </main>
+
+</body>
+</html>

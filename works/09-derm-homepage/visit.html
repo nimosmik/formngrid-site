@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>문의 · 오시는 길 — 온결 피부과의원</title>
+<meta name="robots" content="noindex" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&display=swap" />
+<link rel="stylesheet" href="css/site.css" />
+</head>
+<body data-page="visit">
+<main>
+  <div class="ph"><div class="wrap">
+    <p class="crumb"><a href="index.html">홈</a><span>/</span><span>문의 · 오시는 길</span></p>
+    <h1>문의 · 오시는 길</h1>
+    <p>궁금한 점을 남겨 주시면 진료 시간 안에 전화로 연락드려요. 진료 예약은 전화로 받아요.</p>
+  </div></div>
+  <nav class="subnav" aria-label="문의 · 오시는 길 안의 메뉴"><div class="wrap">
+    <a href="#contact">진료 문의</a><a href="#hours">진료 시간</a><a href="#map">오시는 길</a>
+  </div></nav>
+
+  <!-- 문의 -->
+  <section class="sec" id="contact">
+    <div class="wrap book">
+      <form class="form" id="contactForm" novalidate>
+        <div class="form__body">
+          <div class="form__step" data-f="dept">
+            <h3><b>1</b>어떤 진료가 궁금하세요? <small style="font-size:13px;color:var(--mute);font-weight:500">여러 개 선택 가능</small></h3>
+            <div class="picks">
+              <label><input type="checkbox" name="dept" value="일반 피부 질환" /><span>일반 피부 질환</span></label>
+              <label><input type="checkbox" name="dept" value="기미·잡티" /><span>기미 · 잡티</span></label>
+              <label><input type="checkbox" name="dept" value="여드름·흉터" /><span>여드름 · 흉터</span></label>
+              <label><input type="checkbox" name="dept" value="탄력·주름" /><span>탄력 · 주름</span></label>
+              <label><input type="checkbox" name="dept" value="홍조·민감" /><span>홍조 · 민감</span></label>
+              <label><input type="checkbox" name="dept" value="피부 관리" /><span>피부 관리</span></label>
+              <label><input type="checkbox" name="dept" value="잘 모르겠어요" /><span>잘 모르겠어요</span></label>
+            </div>
+            <p class="err">진료 과목을 하나 이상 골라 주세요.</p>
+          </div>
+          <div class="form__step">
+            <h3><b>2</b>문의하시는 분</h3>
+            <div class="fields">
+              <div class="field" data-f="name"><label for="fName">이름</label><input type="text" id="fName" name="name" autocomplete="name" placeholder="홍길동" /><p class="err">이름을 적어 주세요.</p></div>
+              <div class="field" data-f="tel"><label for="fTel">연락처</label><input type="tel" id="fTel" name="tel" autocomplete="tel" inputmode="numeric" placeholder="010-0000-0000" /><p class="err">연락처를 정확히 적어 주세요.</p></div>
+              <div class="field field--full"><label for="fMemo">문의 내용 (선택)</label><textarea id="fMemo" name="memo" placeholder="예) 평일 저녁에 진료받고 싶어요 / 처음 방문이에요"></textarea></div>
+            </div>
+          </div>
+          <div class="agree" data-f="agree">
+            <label><input type="checkbox" name="agree" />개인정보 수집 · 이용에 동의해요 (필수)</label>
+            <button type="button" id="agreeMore" aria-expanded="false" aria-controls="agreeBox">자세히 보기</button>
+          </div>
+          <p class="err" style="margin-top:6px">동의가 필요해요.</p>
+          <div class="agree__box" id="agreeBox" hidden>수집 항목: 이름, 연락처, 진료 과목, 문의 내용 · 이용 목적: 문의 답변 연락 · 보유 기간: 답변 후 6개월. 동의하지 않으셔도 전화로 문의하실 수 있어요.</div>
+          <button type="submit" class="btn btn--blue">문의 남기기</button>
+          <p class="form__note">샘플 화면이에요. 실제로 전송되지 않아요.</p>
+        </div>
+        <div class="done" hidden>
+          <i aria-hidden="true">✓</i>
+          <h3>문의를 받았어요</h3>
+          <p id="doneMsg"></p>
+          <button type="button" class="btn btn--line" id="again">다시 남기기</button>
+        </div>
+      </form>
+
+      <aside class="summary">
+        <h3>전화 예약 · 문의</h3>
+        <a href="tel:020000000" style="display:block;margin-top:10px;font-family:var(--en);font-size:30px;font-weight:600;letter-spacing:-.02em">02-000-0000</a>
+        <dl>
+          <div><dt>평일</dt><dd>09:30 – 19:00</dd></div>
+          <div><dt>수요일</dt><dd>09:30 – 21:00</dd></div>
+          <div><dt>토요일</dt><dd>09:30 – 14:00</dd></div>
+        </dl>
+        <p>진료 예약은 전화로 받아요. 남겨 주신 문의는 진료 시간 안에 전화로 답변드려요.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 진료 시간 -->
+  <section class="sec sec--bg" id="hours">
+    <div class="wrap greet">
+      <div><p class="eyebrow">Hours</p><h2 class="h2" style="margin-top:10px">진료 시간</h2><p class="lead" style="margin-top:12px">수요일은 저녁 9시까지 야간 진료해요.</p></div>
+      <div>
+        <dl class="hours-big">
+          <div data-day="1,2,4,5"><dt>월 · 화 · 목 · 금</dt><dd>09:30 – 19:00</dd></div>
+          <div data-day="3"><dt>수 · 야간 진료</dt><dd>09:30 – 21:00</dd></div>
+          <div data-day="6"><dt>토</dt><dd>09:30 – 14:00</dd></div>
+          <div data-day="0" class="off"><dt>일 · 공휴일</dt><dd>휴진</dd></div>
+        </dl>
+        <p>점심시간 13:00 – 14:00 (토요일 제외) · 접수는 진료 종료 30분 전까지</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 오시는 길 -->
+  <section class="sec" id="map">
+    <div class="wrap">
+      <div class="sec__head"><div><p class="eyebrow">Location</p><h2 class="h2">오시는 길</h2></div></div>
+      <div class="loc">
+        <div class="map">
+          <svg viewBox="0 0 640 400" role="img" aria-label="약도: OO역 1번 출구로 나와 큰길을 따라 걸어서 2분, 오른쪽 건물 3층">
+            <rect width="640" height="400" fill="#e7eaef"/>
+            <path d="M0 250H640" stroke="#fff" stroke-width="36"/>
+            <path d="M420 0V400" stroke="#fff" stroke-width="22"/>
+            <path d="M140 0V400" stroke="#fff" stroke-width="12"/>
+            <rect x="166" y="70" width="110" height="146" rx="8" fill="#d5d9e0"/>
+            <rect x="292" y="70" width="104" height="146" rx="8" fill="#1f3fc6"/>
+            <rect x="446" y="70" width="160" height="146" rx="8" fill="#d5d9e0"/>
+            <rect x="166" y="284" width="230" height="90" rx="8" fill="#d5d9e0"/>
+            <rect x="446" y="284" width="160" height="90" rx="8" fill="#d5d9e0"/>
+            <rect x="20" y="70" width="96" height="146" rx="8" fill="#d5d9e0"/>
+            <circle cx="182" cy="250" r="14" fill="#111827"/>
+            <text x="182" y="255" text-anchor="middle" font-size="13" font-weight="700" fill="#fff" font-family="Inter Tight, sans-serif">1</text>
+            <path d="M202 250H330V222" fill="none" stroke="#1f3fc6" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round"/>
+            <text x="344" y="138" text-anchor="middle" font-size="15" font-weight="800" fill="#fff" font-family="Pretendard, sans-serif">온결</text>
+            <text x="344" y="160" text-anchor="middle" font-size="12" fill="#fff" font-family="Pretendard, sans-serif">3층</text>
+            <text x="182" y="296" text-anchor="middle" font-size="13" font-weight="600" fill="#4b5563" font-family="Pretendard, sans-serif">OO역 1번 출구</text>
+            <text x="560" y="243" text-anchor="middle" font-size="12" fill="#8a919c" font-family="Pretendard, sans-serif">OO대로</text>
+          </svg>
+        </div>
+        <div class="loc__info" style="background:var(--bg)">
+          <dl>
+            <div><dt>주소</dt><dd>서울시 OO구 OO로 000, 3층 (가상 주소)</dd></div>
+            <div><dt>지하철</dt><dd>OO역 1번 출구에서 걸어서 2분</dd></div>
+            <div><dt>버스</dt><dd>OO역 정류장 하차 (000, 000번)</dd></div>
+            <div><dt>주차</dt><dd>건물 지하 주차장 · 진료 시 1시간 무료</dd></div>
+            <div><dt>전화</dt><dd><a href="tel:020000000" style="font-family:var(--en);font-weight:600">02-000-0000</a></dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="js/site.js"></script>
+</body>
+</html>

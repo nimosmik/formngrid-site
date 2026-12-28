@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>온결 피부과의원 — 피부과 전문의 진료 | FORM&amp;GRID Portfolio 09</title>
+<meta name="description" content="[컨셉 시안] 폼앤그리드가 가상 브랜드로 제작한 피부과 의원 홈페이지 샘플입니다." />
+<meta name="robots" content="noindex" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&display=swap" />
+<link rel="stylesheet" href="css/site.css" />
+</head>
+<body data-page="home">
+<main>
+  <!-- 첫 화면 -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero__grid">
+        <div class="hero__txt">
+          <p class="eyebrow">Ongyeol Dermatology</p>
+          <h1>피부의 오늘을<br /><em>정확하게</em> 봅니다.</h1>
+          <p>피부과 전문의가 먼저 진단하고, 원인과 진료 방법을 설명해 드려요. 진료를 받을지는 설명을 들은 뒤 직접 정하시면 돼요.</p>
+          <div class="hero__btns">
+            <a href="visit.html#contact" class="btn btn--blue">진료 문의하기</a>
+            <a href="clinic.html" class="btn btn--line">진료 안내 보기</a>
+          </div>
+        </div>
+        <div class="hero__img">
+          <img src="images/hero.jpg" alt="밝은 회색 톤의 병원 대기 공간" />
+          <div class="now">
+            <p class="now__st" data-now><i></i>지금 진료 중이에요</p>
+            <b data-now-hours>09:30 – 19:00</b>
+            <a href="visit.html#hours" aria-label="진료 시간 자세히 보기">→</a>
+          </div>
+        </div>
+      </div>
+
+      <nav class="quick" aria-label="바로가기">
+        <a href="visit.html#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4M9 14.5l2 2 4-4"/></svg><div><b>진료 문의</b><span>남기시면 전화로 연락드려요</span></div></a>
+        <a href="visit.html#hours"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><div><b>진료 시간</b><span>수요일 밤 9시까지</span></div></a>
+        <a href="visit.html#map"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg><div><b>오시는 길</b><span>역 1번 출구 걸어서 2분</span></div></a>
+        <a href="clinic.html#price"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="4" y="3.5" width="16" height="17" rx="2.5"/><path d="M8 8.5h8M8 12h8M8 15.5h5"/></svg><div><b>비급여 진료비</b><span>진료 전 비용 확인</span></div></a>
+      </nav>
+    </div>
+  </section>
+
+  <!-- 진료 과목 -->
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec__head">
+        <div>
+          <p class="eyebrow">Treatments</p>
+          <h2 class="h2">진료 과목</h2>
+          <p class="lead">가려움, 두드러기 같은 일반 피부 질환부터 색소, 여드름, 탄력 고민까지 진료해요.</p>
+        </div>
+        <a href="clinic.html" class="more">진료 안내 전체 보기</a>
+      </div>
+      <div class="cards">
+        <a href="clinic.html#general" class="card"><div class="card__img"><img src="images/t-care.jpg" alt="피부 상태를 살펴보는 진료 장면" loading="lazy" /></div><div class="card__body"><span class="card__no">01</span><h3>일반 피부 질환</h3><p>습진, 두드러기, 무좀, 사마귀처럼 생활 속 피부 질환을 진료해요.</p><div class="tag"><span class="ins">건강보험 적용</span><span>당일 진료</span></div></div></a>
+        <a href="clinic.html#pigment" class="card"><div class="card__img"><img src="images/t-laser.jpg" alt="피부에 레이저 기기를 대는 모습" loading="lazy" /></div><div class="card__body"><span class="card__no">02</span><h3>기미 · 잡티</h3><p>반점의 종류부터 구분한 뒤, 맞는 레이저와 관리 방법을 정해요.</p><div class="tag"><span>레이저 토닝</span><span>색소 레이저</span></div></div></a>
+        <a href="clinic.html#acne" class="card"><div class="card__img"><img src="images/t-device.jpg" alt="얼굴 피부에 관리 기기를 사용하는 모습" loading="lazy" /></div><div class="card__body"><span class="card__no">03</span><h3>여드름 · 흉터</h3><p>염증을 먼저 가라앉히고, 피부가 안정되면 흉터를 진료해요.</p><div class="tag"><span class="ins">일부 보험 적용</span><span>흉터 레이저</span></div></div></a>
+        <a href="clinic.html#lift" class="card"><div class="card__img"><img src="images/product.jpg" alt="흰 배경 위의 스킨케어 용기" loading="lazy" /></div><div class="card__body"><span class="card__no">04</span><h3>탄력 · 주름</h3><p>피부 두께와 처짐 정도에 맞춰, 무리하지 않는 범위에서 정해요.</p><div class="tag"><span>고주파</span><span>초음파</span><span>스킨부스터</span></div></div></a>
+        <a href="clinic.html#red" class="card"><div class="card__img"><img src="images/t-mask.jpg" alt="진정 팩을 바르는 관리 모습" loading="lazy" /></div><div class="card__body"><span class="card__no">05</span><h3>홍조 · 민감</h3><p>쉽게 붉어지는 원인을 확인하고, 자극을 줄이는 것부터 시작해요.</p><div class="tag"><span>혈관 레이저</span><span>진정 관리</span></div></div></a>
+        <a href="clinic.html#care" class="card"><div class="card__img"><img src="images/powder.jpg" alt="깨끗한 1인 관리실" loading="lazy" /></div><div class="card__body"><span class="card__no">06</span><h3>피부 관리</h3><p>진료 사이 피부 컨디션을 돌보는 의료진 지도 아래의 관리예요.</p><div class="tag"><span>진정</span><span>보습</span><span>각질</span></div></div></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 진료 원칙 -->
+  <section class="sec sec--bg">
+    <div class="wrap prin">
+      <div class="prin__img"><img src="images/reception.jpg" alt="나무 접수대가 있는 차분한 로비" loading="lazy" /></div>
+      <div>
+        <p class="eyebrow">Our Way</p>
+        <h2 class="h2">온결은 이렇게<br />진료해요</h2>
+        <ol class="prin__list">
+          <li><b>01</b><div><h3>피부과 전문의가 직접 진단해요</h3><p>모든 첫 진료는 전문의가 피부 상태를 직접 보고 시작해요.</p></div></li>
+          <li><b>02</b><div><h3>비용은 진료 전에 먼저 알려 드려요</h3><p>필요한 진료, 횟수, 비용을 설명하고 동의하신 뒤 진행해요.</p></div></li>
+          <li><b>03</b><div><h3>필요 없는 진료는 권하지 않아요</h3><p>지금 하지 않아도 되는 진료라면, 그렇다고 말씀드려요.</p></div></li>
+        </ol>
+        <a href="about.html#principle" class="more" style="margin-top:28px">병원 소개 보기</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 의료진 -->
+  <section class="sec sec--bg" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec__head">
+        <div><p class="eyebrow">Doctors</p><h2 class="h2">의료진</h2></div>
+        <a href="about.html#doctors" class="more">의료진 자세히 보기</a>
+      </div>
+      <div class="docs">
+        <article class="doc"><div class="doc__mono">이</div><div><p class="doc__role">대표원장 · 피부과 전문의</p><h3>이하은<small>원장</small></h3><ul><li>색소 · 일반 피부 질환 진료</li><li>대한피부과학회 정회원</li></ul><p class="doc__fake">가상 인물 · 샘플 약력</p></div></article>
+        <article class="doc"><div class="doc__mono">정</div><div><p class="doc__role">원장 · 피부과 전문의</p><h3>정민재<small>원장</small></h3><ul><li>여드름 · 흉터 · 탄력 진료</li><li>대한피부과의사회 정회원</li></ul><p class="doc__fake">가상 인물 · 샘플 약력</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 공간 -->
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec__head">
+        <div><p class="eyebrow">Clinic</p><h2 class="h2">편안하게 기다리고,<br />조용히 진료받는 공간</h2></div>
+        <a href="about.html#tour" class="more">병원 둘러보기</a>
+      </div>
+      <div class="gallery">
+        <figure><img src="images/space.jpg" alt="밝은 대기 공간" loading="lazy" /><figcaption>대기 공간</figcaption></figure>
+        <figure><img src="images/lounge.jpg" alt="조용한 라운지" loading="lazy" /><figcaption>라운지</figcaption></figure>
+        <figure><img src="images/reception.jpg" alt="접수대" loading="lazy" /><figcaption>접수</figcaption></figure>
+        <figure><img src="images/powder.jpg" alt="1인 관리실" loading="lazy" /><figcaption>1인 관리실</figcaption></figure>
+        <figure><img src="images/hero.jpg" alt="상담 공간" loading="lazy" /><figcaption>상담실</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 소식 -->
+  <section class="sec" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec__head">
+        <div><p class="eyebrow">News</p><h2 class="h2">온결 소식</h2></div>
+        <a href="news.html" class="more">소식 전체 보기</a>
+      </div>
+      <div class="news-mini" id="newsMini"></div>
+    </div>
+  </section>
+
+  <!-- 방문 정보 -->
+  <section class="sec sec--bg">
+    <div class="wrap visit-strip">
+      <div class="vs">
+        <h3>진료 시간</h3>
+        <dl class="mini-hours">
+          <div data-day="1,2,4,5"><dt>월 · 화 · 목 · 금</dt><dd>09:30 – 19:00</dd></div>
+          <div data-day="3"><dt>수 (야간)</dt><dd>09:30 – 21:00</dd></div>
+          <div data-day="6"><dt>토</dt><dd>09:30 – 14:00</dd></div>
+          <div data-day="0"><dt>일 · 공휴일</dt><dd>휴진</dd></div>
+        </dl>
+      </div>
+      <div class="vs">
+        <h3>오시는 길</h3>
+        <p class="big" style="font-family:var(--kr);font-size:24px;font-weight:700;color:var(--ink);letter-spacing:-.03em">OO역 1번 출구<br />걸어서 2분</p>
+        <p>서울시 OO구 OO로 000, 3층 · 지하 주차 1시간 무료</p>
+        <a href="visit.html#map" class="btn btn--line" style="margin-top:24px">지도 보기</a>
+      </div>
+      <div class="vs vs--blue">
+        <h3>전화 예약 · 문의</h3>
+        <a href="tel:020000000" class="big">02-000-0000</a>
+        <p>온라인으로 문의를 남기시면 진료 시간 안에 전화로 연락드려요.</p>
+        <a href="visit.html#contact" class="btn">온라인 문의하기</a>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="js/site.js"></script>
+</body>
+</html>

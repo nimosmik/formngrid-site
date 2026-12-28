@@ -1,0 +1,18 @@
+{
+  "order": 70,
+  "id": "07-tech",
+  "title": "75% 기계식 키보드 상세페이지",
+  "brand": "KINETIC",
+  "cat": "detail",
+  "industry": "테크 · 전자기기",
+  "year": 2026,
+  "kind": "컨셉 시안",
+  "summary": "CNC 알루미늄 키보드 K1의 상세페이지예요. 사양을 정리해 비교하기 쉽게 보여 줘요.",
+  "points": [
+    "사양 정리 구성",
+    "제품 디테일 컷 강조",
+    "휴대폰 화면 기준 디자인"
+  ],
+  "page": "works/07-tech/index.html",
+  "thumb": "works/07-tech/thumb.jpg"
+}

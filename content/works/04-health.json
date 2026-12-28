@@ -1,0 +1,18 @@
+{
+  "order": 40,
+  "id": "04-health",
+  "title": "리포좀 비타민C 1000 상세페이지",
+  "brand": "SOLVÉ",
+  "cat": "detail",
+  "industry": "건강기능식품",
+  "year": 2026,
+  "kind": "컨셉 시안",
+  "summary": "리포좀 비타민C의 상세페이지예요. 성분과 흡수 방식을 쉽게 읽히도록 정리했어요.",
+  "points": [
+    "성분 · 원리 설명 구성",
+    "신뢰를 주는 깔끔한 톤",
+    "휴대폰 화면 기준 디자인"
+  ],
+  "page": "works/04-health/index.html",
+  "thumb": "works/04-health/thumb.jpg"
+}

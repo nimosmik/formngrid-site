@@ -1,0 +1,18 @@
+{
+  "order": 50,
+  "id": "05-fashion",
+  "title": "캐시미어 크루넥 니트 상세페이지",
+  "brand": "ATELIER N°04",
+  "cat": "detail",
+  "industry": "패션",
+  "year": 2026,
+  "kind": "컨셉 시안",
+  "summary": "캐시미어 100% 니트의 상세페이지예요. 소재감과 핏이 잘 보이도록 여백을 넉넉히 둔 구성이에요.",
+  "points": [
+    "소재 · 핏 중심 구성",
+    "브랜드 무드 연출",
+    "휴대폰 화면 기준 디자인"
+  ],
+  "page": "works/05-fashion/index.html",
+  "thumb": "works/05-fashion/thumb.jpg"
+}

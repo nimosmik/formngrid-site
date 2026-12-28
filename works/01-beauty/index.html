@@ -1,0 +1,1272 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AÉRA — Hydra Barrier Ampoule Serum | FORM&amp;GRID</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Noto+Serif+KR:wght@300;400;500&display=swap" />
+  <style>
+    :root {
+      --stage: #e6e8ea;
+      --paper: #fcfcfd;
+      --mist: #f2f4f6;
+      --ink: #16181a;
+      --ink-2: #52575c;
+      --ink-3: #8c9298;
+      --hair: rgba(22, 24, 26, 0.14);
+      --sans: "Pretendard Variable", Pretendard, -apple-system, sans-serif;
+      --serif-kr: "Noto Serif KR", Georgia, serif;
+      --serif-en: "Cormorant Garamond", Georgia, serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--stage);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 15px;
+      line-height: 1.75;
+      letter-spacing: -0.02em;
+      word-break: keep-all;
+      -webkit-font-smoothing: antialiased;
+      padding: 48px 16px 96px;
+    }
+
+    .canvas {
+      width: 100%;
+      max-width: 860px;
+      margin: 0 auto;
+      background: var(--paper);
+      box-shadow: 0 30px 90px rgba(15, 20, 28, 0.08);
+      overflow: hidden;
+    }
+
+    img { display: block; width: 100%; height: auto; }
+
+    /* ========== 01. FULL-BLEED EDITORIAL HERO POSTER ========== */
+    .hero {
+      position: relative;
+      background: #eef1f4;
+    }
+    .hero__img {
+      width: 100%;
+      height: 1080px;
+      object-fit: cover;
+      object-position: center 45%;
+    }
+    .hero__top {
+      position: absolute;
+      top: 44px;
+      left: 52px;
+      right: 52px;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding-bottom: 18px;
+      border-bottom: 1px solid rgba(22, 24, 26, 0.18);
+    }
+    .hero__brand {
+      font-family: var(--serif-en);
+      font-size: 28px;
+      font-weight: 400;
+      letter-spacing: 0.24em;
+    }
+    .hero__vol {
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      color: var(--ink-2);
+      text-transform: uppercase;
+    }
+    .hero__copy {
+      position: absolute;
+      left: 52px;
+      right: 52px;
+      bottom: 56px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 32px;
+    }
+    .hero__title {
+      font-family: var(--serif-kr);
+      font-size: 40px;
+      font-weight: 300;
+      line-height: 1.32;
+      letter-spacing: -0.03em;
+      color: var(--ink);
+    }
+    .hero__en {
+      font-family: var(--serif-en);
+      font-style: italic;
+      font-size: 20px;
+      color: var(--ink-2);
+      text-align: right;
+      line-height: 1.4;
+      white-space: nowrap;
+    }
+
+    /* ========== 02. QUIET STATEMENT & HAIRLINE INDEX ========== */
+    .statement {
+      padding: 128px 72px 112px;
+      background: var(--paper);
+    }
+    .statement__lead {
+      font-family: var(--serif-kr);
+      font-size: 28px;
+      font-weight: 300;
+      line-height: 1.58;
+      letter-spacing: -0.025em;
+      max-width: 560px;
+    }
+    .statement__lead em {
+      font-style: normal;
+      border-bottom: 1px solid var(--ink);
+      padding-bottom: 2px;
+    }
+    .statement__sub {
+      margin-top: 28px;
+      font-size: 15px;
+      color: var(--ink-2);
+      max-width: 460px;
+      line-height: 1.85;
+    }
+
+    .concern-list {
+      margin-top: 72px;
+      border-top: 1px solid var(--ink);
+    }
+    .concern-row {
+      display: grid;
+      grid-template-columns: 72px 240px 1fr;
+      gap: 24px;
+      padding: 26px 0;
+      border-bottom: 1px solid var(--hair);
+      align-items: baseline;
+    }
+    .concern-row__no {
+      font-family: var(--serif-en);
+      font-size: 18px;
+      font-style: italic;
+      color: var(--ink-3);
+    }
+    .concern-row__title {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+    .concern-row__desc {
+      font-size: 14px;
+      color: var(--ink-2);
+      line-height: 1.7;
+    }
+
+    /* ========== 03. MOTION DROPPER — ASYMMETRIC EDITORIAL SPREAD ========== */
+    .motion {
+      background: #14171a;
+      color: #f3f5f7;
+      padding: 112px 72px;
+    }
+    .motion__head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      padding-bottom: 36px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+      margin-bottom: 56px;
+    }
+    .motion__title {
+      font-family: var(--serif-kr);
+      font-size: 32px;
+      font-weight: 300;
+      line-height: 1.4;
+    }
+    .motion__meta {
+      font-family: var(--serif-en);
+      font-size: 16px;
+      font-style: italic;
+      color: rgba(243, 245, 247, 0.55);
+      text-align: right;
+    }
+    .motion__grid {
+      display: grid;
+      grid-template-columns: 420px 1fr;
+      gap: 52px;
+      align-items: center;
+    }
+    .motion__num {
+      font-family: var(--serif-en);
+      font-size: 76px;
+      font-weight: 300;
+      line-height: 1;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+    }
+    .motion__num small {
+      font-size: 24px;
+      margin-left: 4px;
+      color: rgba(255, 255, 255, 0.6);
+    }
+    .motion__cap {
+      margin-top: 12px;
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.55);
+      letter-spacing: 0.02em;
+    }
+    .motion__body {
+      margin-top: 32px;
+      padding-top: 28px;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      font-size: 14.5px;
+      color: rgba(243, 245, 247, 0.78);
+      line-height: 1.85;
+    }
+
+    /* ========== 04. TEXTURE & FORMULA SPREAD ========== */
+    .formula {
+      padding: 120px 0 104px;
+      background: var(--paper);
+    }
+    .formula__intro {
+      padding: 0 72px 56px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 40px;
+    }
+    .formula__title {
+      font-family: var(--serif-kr);
+      font-size: 32px;
+      font-weight: 300;
+      line-height: 1.42;
+    }
+    .formula__note {
+      font-size: 13px;
+      color: var(--ink-3);
+      text-align: right;
+      line-height: 1.65;
+    }
+    .formula__photo {
+      width: 100%;
+    }
+    .ingredients {
+      padding: 72px 72px 0;
+    }
+    .ing-row {
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      gap: 36px;
+      padding: 34px 0;
+      border-bottom: 1px solid var(--hair);
+    }
+    .ing-row:first-child { border-top: 1px solid var(--ink); }
+    .ing-row__left {
+      font-family: var(--serif-en);
+      font-size: 28px;
+      font-weight: 400;
+      line-height: 1.15;
+    }
+    .ing-row__left span {
+      display: block;
+      font-family: var(--sans);
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      color: var(--ink-3);
+      margin-top: 6px;
+      text-transform: uppercase;
+    }
+    .ing-row__right h3 {
+      font-size: 17px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+    .ing-row__right p {
+      font-size: 14.5px;
+      color: var(--ink-2);
+      line-height: 1.8;
+    }
+
+    /* ========== 05. EDITORIAL MODEL PORTRAIT & CLINICAL ========== */
+    .portrait {
+      background: var(--mist);
+      display: grid;
+      grid-template-columns: 440px 1fr;
+      align-items: stretch;
+    }
+    .portrait__media img {
+      height: 100%;
+      object-fit: cover;
+    }
+    .portrait__content {
+      padding: 72px 56px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .portrait__title {
+      font-family: var(--serif-kr);
+      font-size: 28px;
+      font-weight: 300;
+      line-height: 1.48;
+    }
+    .portrait__desc {
+      margin-top: 20px;
+      font-size: 14.5px;
+      color: var(--ink-2);
+      line-height: 1.8;
+    }
+    .figures {
+      margin-top: 56px;
+      border-top: 1px solid var(--ink);
+    }
+    .fig {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 20px 0;
+      border-bottom: 1px solid var(--hair);
+    }
+    .fig__label {
+      font-size: 13.5px;
+      color: var(--ink-2);
+    }
+    .fig__val {
+      font-family: var(--serif-en);
+      font-size: 38px;
+      font-weight: 400;
+      line-height: 1;
+      letter-spacing: -0.02em;
+    }
+    .fig__foot {
+      margin-top: 16px;
+      font-size: 11.5px;
+      color: var(--ink-3);
+      line-height: 1.55;
+    }
+
+    /* ========== 06. RITUAL & LIFESTYLE ========== */
+    .ritual {
+      padding: 120px 72px;
+      background: var(--paper);
+    }
+    .ritual__head {
+      text-align: center;
+      max-width: 480px;
+      margin: 0 auto 56px;
+    }
+    .ritual__en {
+      font-family: var(--serif-en);
+      font-style: italic;
+      font-size: 20px;
+      color: var(--ink-3);
+      margin-bottom: 12px;
+    }
+    .ritual__title {
+      font-family: var(--serif-kr);
+      font-size: 30px;
+      font-weight: 300;
+      line-height: 1.45;
+    }
+    .ritual__img {
+      margin-bottom: 56px;
+    }
+    .ritual__steps {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 36px;
+      border-top: 1px solid var(--hair);
+      padding-top: 32px;
+    }
+    .r-step__time {
+      font-family: var(--serif-en);
+      font-style: italic;
+      font-size: 16px;
+      color: var(--ink-3);
+      margin-bottom: 10px;
+    }
+    .r-step h3 {
+      font-size: 15.5px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+    .r-step p {
+      font-size: 13.5px;
+      color: var(--ink-2);
+      line-height: 1.75;
+    }
+
+    /* ========== 07. FAQ & PRODUCT SPEC ========== */
+    .closing {
+      padding: 88px 72px 96px;
+      background: var(--mist);
+      border-top: 1px solid var(--hair);
+    }
+    .closing__label {
+      font-family: var(--serif-en);
+      font-size: 22px;
+      font-weight: 400;
+      letter-spacing: 0.06em;
+      margin-bottom: 24px;
+    }
+    .qa {
+      border-top: 1px solid var(--ink);
+      margin-bottom: 72px;
+    }
+    .qa__item {
+      padding: 22px 0;
+      border-bottom: 1px solid var(--hair);
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 28px;
+    }
+    .qa__q {
+      font-size: 14.5px;
+      font-weight: 600;
+      line-height: 1.55;
+    }
+    .qa__a {
+      font-size: 14px;
+      color: var(--ink-2);
+      line-height: 1.75;
+    }
+
+    .spec {
+      width: 100%;
+      border-collapse: collapse;
+      border-top: 1px solid var(--ink);
+      font-size: 13px;
+    }
+    .spec th, .spec td {
+      padding: 13px 0;
+      border-bottom: 1px solid var(--hair);
+      text-align: left;
+      vertical-align: top;
+    }
+    .spec th {
+      width: 24%;
+      font-weight: 600;
+      color: var(--ink);
+      padding-right: 16px;
+    }
+    .spec td { color: var(--ink-2); }
+
+    /* ========== EXPANDED SECTIONS: STORY, COMPARE, REVIEWS, PACKAGE ========== */
+    .story {
+      padding: 112px 72px;
+      background: var(--mist);
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 48px;
+      align-items: start;
+    }
+    .story__en {
+      font-family: var(--serif-en);
+      font-style: italic;
+      font-size: 21px;
+      color: var(--ink-3);
+      line-height: 1.4;
+    }
+    .story__h {
+      font-family: var(--serif-kr);
+      font-size: 26px;
+      font-weight: 300;
+      line-height: 1.55;
+      margin-bottom: 22px;
+    }
+    .story__p {
+      font-size: 14.5px;
+      color: var(--ink-2);
+      line-height: 1.9;
+      margin-bottom: 16px;
+    }
+    .story__sig {
+      margin-top: 28px;
+      font-family: var(--serif-en);
+      font-size: 15px;
+      letter-spacing: 0.08em;
+      color: var(--ink);
+    }
+
+    .clinical-bar {
+      padding: 104px 72px;
+      background: var(--paper);
+      border-top: 1px solid var(--hair);
+    }
+    .clinical-bar__head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 52px;
+    }
+    .clinical-bar__h {
+      font-family: var(--serif-kr);
+      font-size: 29px;
+      font-weight: 300;
+      line-height: 1.45;
+    }
+    .clinical-bar__sub {
+      font-size: 12px;
+      color: var(--ink-3);
+      text-align: right;
+    }
+    .hbar {
+      border-top: 1px solid var(--ink);
+    }
+    .hbar__row {
+      display: grid;
+      grid-template-columns: 230px 1fr 72px;
+      gap: 24px;
+      align-items: center;
+      padding: 22px 0;
+      border-bottom: 1px solid var(--hair);
+    }
+    .hbar__label { font-size: 13.5px; color: var(--ink); font-weight: 500; }
+    .hbar__track { height: 2px; background: var(--hair); position: relative; }
+    .hbar__fill { position: absolute; left: 0; top: -1px; height: 4px; background: var(--ink); }
+    .hbar__fill--muted { background: var(--ink-3); height: 2px; top: 0; }
+    .hbar__val { font-family: var(--serif-en); font-size: 26px; text-align: right; line-height: 1; }
+
+    .compare-sec {
+      padding: 104px 72px;
+      background: var(--paper);
+      border-top: 1px solid var(--hair);
+    }
+    .compare-sec__h {
+      font-family: var(--serif-kr);
+      font-size: 29px;
+      font-weight: 300;
+      margin-bottom: 40px;
+      line-height: 1.45;
+    }
+    .cmp {
+      width: 100%;
+      border-collapse: collapse;
+      border-top: 1px solid var(--ink);
+      font-size: 13.5px;
+    }
+    .cmp th, .cmp td {
+      padding: 18px 16px;
+      border-bottom: 1px solid var(--hair);
+      text-align: left;
+      vertical-align: top;
+    }
+    .cmp th:first-child, .cmp td:first-child { padding-left: 0; width: 20%; color: var(--ink-3); font-weight: 500; }
+    .cmp th { font-size: 12px; letter-spacing: 0.06em; color: var(--ink-3); font-weight: 500; }
+    .cmp th.is-aera { color: var(--ink); font-weight: 700; }
+    .cmp td.is-aera { color: var(--ink); font-weight: 500; background: var(--mist); }
+
+    .reviews {
+      padding: 112px 72px;
+      background: #14171a;
+      color: #f3f5f7;
+    }
+    .reviews__head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      padding-bottom: 32px;
+      border-bottom: 1px solid rgba(255,255,255,0.14);
+      margin-bottom: 48px;
+    }
+    .reviews__h {
+      font-family: var(--serif-kr);
+      font-size: 30px;
+      font-weight: 300;
+      line-height: 1.42;
+    }
+    .reviews__score {
+      font-family: var(--serif-en);
+      font-size: 42px;
+      font-weight: 300;
+      line-height: 1;
+      text-align: right;
+    }
+    .reviews__score small {
+      display: block;
+      font-family: var(--sans);
+      font-size: 11.5px;
+      color: rgba(243,245,247,0.5);
+      margin-top: 6px;
+    }
+    .rev-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 44px 48px;
+    }
+    .rev-item {
+      padding-top: 24px;
+      border-top: 1px solid rgba(255,255,255,0.14);
+    }
+    .rev-item__meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11.5px;
+      color: rgba(243,245,247,0.5);
+      margin-bottom: 14px;
+      letter-spacing: 0.04em;
+    }
+    .rev-item__q {
+      font-family: var(--serif-kr);
+      font-size: 17px;
+      font-weight: 300;
+      line-height: 1.55;
+      color: #ffffff;
+      margin-bottom: 12px;
+    }
+    .rev-item__p {
+      font-size: 13.5px;
+      color: rgba(243,245,247,0.72);
+      line-height: 1.8;
+    }
+
+    .package-sec {
+      padding: 104px 72px;
+      background: var(--paper);
+      display: grid;
+      grid-template-columns: 240px 1fr;
+      gap: 48px;
+      border-top: 1px solid var(--hair);
+    }
+    .package-sec__en {
+      font-family: var(--serif-en);
+      font-style: italic;
+      font-size: 22px;
+      color: var(--ink-3);
+    }
+    .package-sec h2 {
+      font-family: var(--serif-kr);
+      font-size: 26px;
+      font-weight: 300;
+      margin-bottom: 18px;
+      line-height: 1.48;
+    }
+    .package-sec p {
+      font-size: 14px;
+      color: var(--ink-2);
+      line-height: 1.85;
+      margin-bottom: 28px;
+    }
+    .pkg-list {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      border-top: 1px solid var(--hair);
+      padding-top: 22px;
+      font-size: 13px;
+    }
+    .pkg-list strong { display: block; font-size: 14px; margin-bottom: 4px; color: var(--ink); }
+    .pkg-list span { color: var(--ink-2); }
+
+    .colophon {
+      padding: 32px 72px;
+      background: var(--paper);
+      display: flex;
+      justify-content: space-between;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: var(--ink-3);
+      text-transform: uppercase;
+      border-top: 1px solid var(--hair);
+    }
+
+    @media (max-width: 740px) {
+      .hero__img { height: 640px; }
+      .hero__top { top: 24px; left: 24px; right: 24px; }
+      .hero__copy { left: 24px; right: 24px; bottom: 28px; flex-direction: column; align-items: flex-start; gap: 12px; }
+      .hero__title { font-size: 28px; }
+      .statement, .motion, .ritual, .closing { padding: 64px 24px; }
+      .formula__intro, .ingredients { padding-left: 24px; padding-right: 24px; }
+      .formula__intro { flex-direction: column; align-items: flex-start; gap: 12px; }
+      .concern-row, .motion__grid, .ing-row, .portrait, .ritual__steps, .qa__item, .story, .hbar__row, .rev-grid, .package-sec, .pkg-list { grid-template-columns: 1fr; gap: 14px; }
+      .story, .clinical-bar, .compare-sec, .reviews, .package-sec { padding: 64px 24px; }
+      .clinical-bar__head, .reviews__head { flex-direction: column; align-items: flex-start; gap: 12px; }
+      .portrait__content { padding: 48px 24px; }
+      /* ========== EXPANDED SECTIONS: STORY, COMPARE, REVIEWS, PACKAGE ========== */
+    .story {
+      padding: 112px 72px;
+      background: var(--mist);
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 48px;
+      align-items: start;
+    }
+    .story__en {
+      font-family: var(--serif-en);
+      font-style: italic;
+      font-size: 21px;
+      color: var(--ink-3);
+      line-height: 1.4;
+    }
+    .story__h {
+      font-family: var(--serif-kr);
+      font-size: 26px;
+      font-weight: 300;
+      line-height: 1.55;
+      margin-bottom: 22px;
+    }
+    .story__p {
+      font-size: 14.5px;
+      color: var(--ink-2);
+      line-height: 1.9;
+      margin-bottom: 16px;
+    }
+    .story__sig {
+      margin-top: 28px;
+      font-family: var(--serif-en);
+      font-size: 15px;
+      letter-spacing: 0.08em;
+      color: var(--ink);
+    }
+
+    .clinical-bar {
+      padding: 104px 72px;
+      background: var(--paper);
+      border-top: 1px solid var(--hair);
+    }
+    .clinical-bar__head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 52px;
+    }
+    .clinical-bar__h {
+      font-family: var(--serif-kr);
+      font-size: 29px;
+      font-weight: 300;
+      line-height: 1.45;
+    }
+    .clinical-bar__sub {
+      font-size: 12px;
+      color: var(--ink-3);
+      text-align: right;
+    }
+    .hbar {
+      border-top: 1px solid var(--ink);
+    }
+    .hbar__row {
+      display: grid;
+      grid-template-columns: 230px 1fr 72px;
+      gap: 24px;
+      align-items: center;
+      padding: 22px 0;
+      border-bottom: 1px solid var(--hair);
+    }
+    .hbar__label { font-size: 13.5px; color: var(--ink); font-weight: 500; }
+    .hbar__track { height: 2px; background: var(--hair); position: relative; }
+    .hbar__fill { position: absolute; left: 0; top: -1px; height: 4px; background: var(--ink); }
+    .hbar__fill--muted { background: var(--ink-3); height: 2px; top: 0; }
+    .hbar__val { font-family: var(--serif-en); font-size: 26px; text-align: right; line-height: 1; }
+
+    .compare-sec {
+      padding: 104px 72px;
+      background: var(--paper);
+      border-top: 1px solid var(--hair);
+    }
+    .compare-sec__h {
+      font-family: var(--serif-kr);
+      font-size: 29px;
+      font-weight: 300;
+      margin-bottom: 40px;
+      line-height: 1.45;
+    }
+    .cmp {
+      width: 100%;
+      border-collapse: collapse;
+      border-top: 1px solid var(--ink);
+      font-size: 13.5px;
+    }
+    .cmp th, .cmp td {
+      padding: 18px 16px;
+      border-bottom: 1px solid var(--hair);
+      text-align: left;
+      vertical-align: top;
+    }
+    .cmp th:first-child, .cmp td:first-child { padding-left: 0; width: 20%; color: var(--ink-3); font-weight: 500; }
+    .cmp th { font-size: 12px; letter-spacing: 0.06em; color: var(--ink-3); font-weight: 500; }
+    .cmp th.is-aera { color: var(--ink); font-weight: 700; }
+    .cmp td.is-aera { color: var(--ink); font-weight: 500; background: var(--mist); }
+
+    .reviews {
+      padding: 112px 72px;
+      background: #14171a;
+      color: #f3f5f7;
+    }
+    .reviews__head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      padding-bottom: 32px;
+      border-bottom: 1px solid rgba(255,255,255,0.14);
+      margin-bottom: 48px;
+    }
+    .reviews__h {
+      font-family: var(--serif-kr);
+      font-size: 30px;
+      font-weight: 300;
+      line-height: 1.42;
+    }
+    .reviews__score {
+      font-family: var(--serif-en);
+      font-size: 42px;
+      font-weight: 300;
+      line-height: 1;
+      text-align: right;
+    }
+    .reviews__score small {
+      display: block;
+      font-family: var(--sans);
+      font-size: 11.5px;
+      color: rgba(243,245,247,0.5);
+      margin-top: 6px;
+    }
+    .rev-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 44px 48px;
+    }
+    .rev-item {
+      padding-top: 24px;
+      border-top: 1px solid rgba(255,255,255,0.14);
+    }
+    .rev-item__meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11.5px;
+      color: rgba(243,245,247,0.5);
+      margin-bottom: 14px;
+      letter-spacing: 0.04em;
+    }
+    .rev-item__q {
+      font-family: var(--serif-kr);
+      font-size: 17px;
+      font-weight: 300;
+      line-height: 1.55;
+      color: #ffffff;
+      margin-bottom: 12px;
+    }
+    .rev-item__p {
+      font-size: 13.5px;
+      color: rgba(243,245,247,0.72);
+      line-height: 1.8;
+    }
+
+    .package-sec {
+      padding: 104px 72px;
+      background: var(--paper);
+      display: grid;
+      grid-template-columns: 240px 1fr;
+      gap: 48px;
+      border-top: 1px solid var(--hair);
+    }
+    .package-sec__en {
+      font-family: var(--serif-en);
+      font-style: italic;
+      font-size: 22px;
+      color: var(--ink-3);
+    }
+    .package-sec h2 {
+      font-family: var(--serif-kr);
+      font-size: 26px;
+      font-weight: 300;
+      margin-bottom: 18px;
+      line-height: 1.48;
+    }
+    .package-sec p {
+      font-size: 14px;
+      color: var(--ink-2);
+      line-height: 1.85;
+      margin-bottom: 28px;
+    }
+    .pkg-list {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      border-top: 1px solid var(--hair);
+      padding-top: 22px;
+      font-size: 13px;
+    }
+    .pkg-list strong { display: block; font-size: 14px; margin-bottom: 4px; color: var(--ink); }
+    .pkg-list span { color: var(--ink-2); }
+
+    .colophon { padding: 24px; flex-direction: column; gap: 6px; }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="canvas">
+
+    <!-- 01. FULL-BLEED HERO POSTER -->
+    <section class="hero">
+      <img class="hero__img" src="images/01_hero.jpg" alt="AÉRA 하이드라 베리어 앰플 세럼 50ml" />
+      <div class="hero__top">
+        <span class="hero__brand">AÉRA</span>
+        <span class="hero__vol">Hydra Barrier Ampoule · 50ml</span>
+      </div>
+      <div class="hero__copy">
+        <h1 class="hero__title">
+          겉돌지 않고 속부터 차오르는<br />
+          72시간 수분 장벽 앰플
+        </h1>
+        <p class="hero__en">
+          Pure Water Barrier<br />
+          for Sensitive Skin
+        </p>
+      </div>
+    </section>
+
+    <!-- 02. EDITORIAL STATEMENT -->
+    <section class="statement">
+      <p class="statement__lead">
+        아침에 충분히 발랐는데,<br />
+        오후만 되면 <em>왜 또 당길까요.</em>
+      </p>
+      <p class="statement__sub">
+        피부 겉면만 무겁게 덮는 보습은 금세 날아갑니다.
+        속건조의 진짜 원인은 수분이 빠져나가는 무너진 피부 장벽에 있습니다.
+      </p>
+
+      <div class="concern-list">
+        <div class="concern-row">
+          <span class="concern-row__no">01</span>
+          <div class="concern-row__title">오후 3시의 속당김</div>
+          <p class="concern-row__desc">히터와 에어컨 바람 아래에서 유독 빠르게 메마르고 각질이 들뜨는 피부</p>
+        </div>
+        <div class="concern-row">
+          <span class="concern-row__no">02</span>
+          <div class="concern-row__title">화장 밀리는 고보습</div>
+          <p class="concern-row__desc">촉촉함을 택하면 번들거리고, 산뜻함을 택하면 건조해지는 메이크업 전 딜레마</p>
+        </div>
+        <div class="concern-row">
+          <span class="concern-row__no">03</span>
+          <div class="concern-row__title">예민해진 환절기 장벽</div>
+          <p class="concern-row__desc">작은 온도 차이와 외부 자극에도 쉽게 붉어지고 열감이 오르는 피부 컨디션</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02-B. BRAND FORMULATION STORY -->
+    <section class="story">
+      <div class="story__en">Formulator's<br />Journal</div>
+      <div>
+        <h2 class="story__h">
+          “좋은 수분 앰플은 바른 직후보다<br />
+          여섯 시간 뒤의 피부로 증명됩니다.”
+        </h2>
+        <p class="story__p">
+          시중의 수많은 고보습 앰플들은 바르자마자 촉촉한 착각을 주기 위해 점증제와 실리콘 오일을 과도하게 사용합니다.
+          하지만 피부 겉면에 남은 잔여막은 결국 베이스 메이크업을 밀어내고, 정작 피부 속 수분은 지키지 못합니다.
+        </p>
+        <p class="story__p">
+          아에라 연구팀은 14개월간 47번의 제형 테스트 끝에, 물처럼 맑게 스며들면서도 판테놀 5%와 세라마이드가
+          수분 증발을 72시간 동안 붙잡아 주는 워터-겔 밸런스를 완성했습니다.
+        </p>
+        <p class="story__sig">— AÉRA Clean Derma Lab, Seoul</p>
+      </div>
+    </section>
+
+    <!-- 03. MOTION DROPPER SPREAD -->
+    <section class="motion">
+      <div class="motion__head">
+        <h2 class="motion__title">
+          한 방울이 닿는 순간,<br />
+          피부 결 사이로 스며드는 물빛 장벽
+        </h2>
+        <span class="motion__meta">Water-Gel Transform<br />Texture Motion</span>
+      </div>
+
+      <div class="motion__grid">
+        <div>
+          <img src="images/dropper_anim.gif" alt="AÉRA 스포이드 수분 방울 낙하 모션" />
+        </div>
+        <div>
+          <div class="motion__num">300<small>Da</small></div>
+          <p class="motion__cap">초저분자 8중 히알루론산 입자 크기</p>
+          <p class="motion__body">
+            물처럼 가볍게 퍼지면서도 앰플 특유의 촘촘한 수분감을 남기는 워터-겔 포뮬러.
+            피부에 닿자마자 끈적임 없이 스며들어, 72시간 동안 무너지지 않는 투명한 수분막을 세웁니다.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04. TEXTURE & INGREDIENTS -->
+    <section class="formula">
+      <div class="formula__intro">
+        <h2 class="formula__title">
+          덜어낼수록 선명해지는<br />
+          세 가지 핵심 처방
+        </h2>
+        <p class="formula__note">
+          20 Free Clean Formula<br />
+          pH 5.5 Sub-Acidic · Vegan
+        </p>
+      </div>
+
+      <div class="formula__photo">
+        <img src="images/02_texture.jpg" alt="AÉRA 워터-겔 제형 매크로" />
+      </div>
+
+      <div class="ingredients">
+        <div class="ing-row">
+          <div class="ing-row__left">8-Hyaluronic<span>300Da Micro</span></div>
+          <div class="ing-row__right">
+            <h3>겉과 속을 동시에 채우는 8중 수분 레이어링</h3>
+            <p>고분자·중분자·초저분자 8가지 크기의 히알루론산이 피부 층층이 수분을 전달해 겉돌지 않는 깊은 보습을 완성합니다.</p>
+          </div>
+        </div>
+        <div class="ing-row">
+          <div class="ing-row__left">Panthenol 5%<span>+ 5-Ceramide</span></div>
+          <div class="ing-row__right">
+            <h3>수분 증발을 막아주는 장벽 밀착 잠금</h3>
+            <p>고순도 D-판테놀 5%와 피부 지질 유사 세라마이드 5종이 채워 넣은 수분이 날아가지 않도록 단단히 붙잡아 줍니다.</p>
+          </div>
+        </div>
+        <div class="ing-row">
+          <div class="ing-row__left">Zero 0.00<span>Fragrance Free</span></div>
+          <div class="ing-row__right">
+            <h3>민감한 피부도 안심하는 무향 약산성 포뮬러</h3>
+            <p>인공 향료, 색소, 에센셜 오일 등 자극 우려 성분을 모두 배제해 피부가 예민해진 날에도 편안하게 스며듭니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04-B. CLINICAL MOISTURE RETENTION -->
+    <section class="clinical-bar">
+      <div class="clinical-bar__head">
+        <h2 class="clinical-bar__h">시간이 지나도 쉽게 무너지지 않는<br />72시간 보습 지속 곡선</h2>
+        <span class="clinical-bar__sub">피부 수분량 개선율 비교<br />*컨셉 포트폴리오 예시 데이터</span>
+      </div>
+      <div class="hbar">
+        <div class="hbar__row">
+          <span class="hbar__label">AÉRA 도포 직후 (1회 사용)</span>
+          <div class="hbar__track"><div class="hbar__fill" style="width: 96%;"></div></div>
+          <span class="hbar__val">+184%</span>
+        </div>
+        <div class="hbar__row">
+          <span class="hbar__label">AÉRA 도포 24시간 경과</span>
+          <div class="hbar__track"><div class="hbar__fill" style="width: 86%;"></div></div>
+          <span class="hbar__val">+159%</span>
+        </div>
+        <div class="hbar__row">
+          <span class="hbar__label">AÉRA 도포 72시간 경과</span>
+          <div class="hbar__track"><div class="hbar__fill" style="width: 72%;"></div></div>
+          <span class="hbar__val">+132%</span>
+        </div>
+        <div class="hbar__row">
+          <span class="hbar__label">일반 수분 세럼 24시간 경과</span>
+          <div class="hbar__track"><div class="hbar__fill hbar__fill--muted" style="width: 31%;"></div></div>
+          <span class="hbar__val">+41%</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05. EDITORIAL MODEL PORTRAIT -->
+    <section class="portrait">
+      <div class="portrait__media">
+        <img src="images/03_model.jpg" alt="AÉRA 앰플을 바르는 모델 피부 연출" />
+      </div>
+      <div class="portrait__content">
+        <div>
+          <h2 class="portrait__title">
+            메이크업이 들뜨지 않는<br />
+            투명한 속광 컨디션
+          </h2>
+          <p class="portrait__desc">
+            인위적인 유분기가 아닌, 수분이 꽉 차올라 자연스럽게 빛나는 건강한 피부 결을 경험해 보세요.
+          </p>
+        </div>
+
+        <div>
+          <div class="figures">
+            <div class="fig">
+              <span class="fig__label">1회 사용 직후 속보습 개선</span>
+              <span class="fig__val">+184%</span>
+            </div>
+            <div class="fig">
+              <span class="fig__label">산뜻한 마무리 만족도</span>
+              <span class="fig__val">96.8%</span>
+            </div>
+            <div class="fig">
+              <span class="fig__label">피부 일차 자극 지수</span>
+              <span class="fig__val">0.00</span>
+            </div>
+          </div>
+          <p class="fig__foot">*폼앤그리드 포트폴리오 시연용 컨셉 수치입니다. 실제 프로젝트에서는 공인 임상 성적서 및 표시·광고법 검수 기준에 맞춰 반영됩니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06. DAILY RITUAL -->
+    <section class="ritual">
+      <div class="ritual__head">
+        <p class="ritual__en">Daily Ritual</p>
+        <h2 class="ritual__title">
+          아침에도, 밤에도<br />
+          가장 먼저 손이 가는 첫 단계 앰플
+        </h2>
+      </div>
+
+      <div class="ritual__img">
+        <img src="images/04_lifestyle.jpg" alt="AÉRA 데일리 루틴 라이프스타일" />
+      </div>
+
+      <div class="ritual__steps">
+        <div class="r-step">
+          <p class="r-step__time">Morning</p>
+          <h3>화장 잘 먹는 수분 베이스</h3>
+          <p>선크림·파운데이션 전 1회 레이어링하면 밀림 없이 매끈한 밀착력을 높여줍니다.</p>
+        </div>
+        <div class="r-step">
+          <p class="r-step__time">Night</p>
+          <h3>2회 덧바르는 집중 보습</h3>
+          <p>건조함이 심한 날엔 2번 겹쳐 바른 뒤 크림으로 마무리해 밤사이 장벽을 진정시킵니다.</p>
+        </div>
+        <div class="r-step">
+          <p class="r-step__time">SOS Care</p>
+          <h3>열감·붉은기 5분 팩</h3>
+          <p>화장솜에 충분히 적셔 양 볼에 5분간 올려두면 즉각적인 쿨링 진정 케어가 됩니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06-B. REAL REVIEWS -->
+    <section class="reviews">
+      <div class="reviews__head">
+        <h2 class="reviews__h">먼저 경험한 200인의<br />솔직한 피부 변화 기록</h2>
+        <div class="reviews__score">4.9 / 5.0<small>사전 체험단 만족도 (컨셉 예시)</small></div>
+      </div>
+      <div class="rev-grid">
+        <article class="rev-item">
+          <div class="rev-item__meta"><span>김*연 · 30대 초반 · 수부지</span><span>★★★★★</span></div>
+          <p class="rev-item__q">“오후 4시에도 쿠션이 들뜨지 않은 건 처음이에요.”</p>
+          <p class="rev-item__p">사무실 히터 때문에 늘 코 옆이 갈라졌는데, 아침에 두 방울만 톡톡 흡수시키고 화장하니까 저녁까지 속당김이 확 줄었습니다.</p>
+        </article>
+        <article class="rev-item">
+          <div class="rev-item__meta"><span>박*지 · 20대 후반 · 민감 건성</span><span>★★★★★</span></div>
+          <p class="rev-item__q">“무향이라 예민한 날에도 따가움 없이 편안해요.”</p>
+          <p class="rev-item__p">환절기마다 볼이 붉어져서 아무 세럼이나 못 쓰는데 자극이 전혀 없고, 밤에 두 번 겹쳐 바르면 다음 날 피부 결이 매끈해집니다.</p>
+        </article>
+        <article class="rev-item">
+          <div class="rev-item__meta"><span>이*현 · 30대 중반 · 복합성</span><span>★★★★★</span></div>
+          <p class="rev-item__q">“물처럼 가벼운데 속은 쫀쫀하게 채워주는 신기한 제형”</p>
+          <p class="rev-item__p">끈적이는 앰플을 정말 싫어하는데 이건 3초 만에 싹 스며들어서 여름부터 겨울까지 사계절 내내 손이 갈 것 같아요.</p>
+        </article>
+        <article class="rev-item">
+          <div class="rev-item__meta"><span>정*아 · 40대 초반 · 건성</span><span>★★★★★</span></div>
+          <p class="rev-item__q">“용기 마감부터 사용감까지 백화점 브랜드 못지않아요.”</p>
+          <p class="rev-item__p">화장대 위에 올려두기만 해도 깔끔하고, 스포이드 양 조절이 편해서 매일 아침저녁 부담 없이 쓰고 있습니다.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 06-C. COMPARISON -->
+    <section class="compare-sec">
+      <h2 class="compare-sec__h">왜 다른 수분 세럼에서<br />아에라로 정착하게 될까요?</h2>
+      <table class="cmp">
+        <thead>
+          <tr>
+            <th>비교 기준</th>
+            <th>일반 수분 에센스</th>
+            <th class="is-aera">AÉRA 하이드라 베리어 앰플</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>흡수 속도</td>
+            <td>표면에 겉돌거나 끈적임 잔존</td>
+            <td class="is-aera">워터-겔 포뮬러로 3초 내 산뜻하게 흡수</td>
+          </tr>
+          <tr>
+            <td>보습 구조</td>
+            <td>단일 고분자 히알루론산 위주</td>
+            <td class="is-aera">300Da 초저분자 포함 8중 히알루론산</td>
+          </tr>
+          <tr>
+            <td>장벽 케어</td>
+            <td>수분 공급에만 집중해 증발 빠름</td>
+            <td class="is-aera">D-판테놀 5% + 5-세라마이드 수분 잠금</td>
+          </tr>
+          <tr>
+            <td>메이크업 궁합</td>
+            <td>점증제 성분으로 베이스 밀림 발생</td>
+            <td class="is-aera">점증제 최소화 처방으로 완벽한 밀착</td>
+          </tr>
+          <tr>
+            <td>자극도</td>
+            <td>향료·에센셜 오일 포함 사례 다수</td>
+            <td class="is-aera">20가지 주의 성분 배제 · 자극 지수 0.00</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- 06-D. SUSTAINABLE PACKAGE -->
+    <section class="package-sec">
+      <div class="package-sec__en">Conscious<br />Packaging</div>
+      <div>
+        <h2>피부만큼 지구를 생각하는<br />재활용 유리 용기와 FSC 단상자</h2>
+        <p>
+          아에라는 빛과 외부 공기로부터 유효 성분을 안정적으로 보호하는 반투명 무광 유리 보틀을 사용합니다.
+          별도의 비닐 코팅 없는 FSC 인증 친환경 종이 단상자와 콩기름 잉크 인쇄로, 다 쓴 뒤 분리배출까지 간편합니다.
+        </p>
+        <div class="pkg-list">
+          <div><strong>Frosted Glass</strong><span>내용물 산화 방지 무광 유리</span></div>
+          <div><strong>FSC Paper</strong><span>무코팅 친환경 펄프 단상자</span></div>
+          <div><strong>Soy Ink</strong><span>식물성 콩기름 잉크 인쇄</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07. FAQ & SPEC -->
+    <section class="closing">
+      <h2 class="closing__label">Q &amp; A</h2>
+      <div class="qa">
+        <div class="qa__item">
+          <div class="qa__q">민감성 피부나 임산부도 사용할 수 있나요?</div>
+          <p class="qa__a">인공 향료·색소·에센셜 오일을 배제한 약산성 저자극 처방으로 민감한 피부도 데일리로 편안하게 사용하실 수 있습니다.</p>
+        </div>
+        <div class="qa__item">
+          <div class="qa__q">아침 메이크업 전에 발라도 밀리지 않나요?</div>
+          <p class="qa__a">점증제를 최소화한 워터-겔 제형으로 잔여감 없이 빠르게 흡수되어 선크림이나 베이스 제품과 함께 사용해도 들뜨지 않습니다.</p>
+        </div>
+        <div class="qa__item">
+          <div class="qa__q">지성 피부에도 무겁지 않을까요?</div>
+          <p class="qa__a">유분감이 적은 수분 중심 워터-겔 제형으로 번들거림 없이 속수분만 채워주어 수부지·지성 피부에도 쾌적합니다.</p>
+        </div>
+        <div class="qa__item">
+          <div class="qa__q">50ml 1병은 얼마나 사용할 수 있나요?</div>
+          <p class="qa__a">아침·저녁 2~3방울씩 매일 사용하실 경우 약 2개월에서 2개월 반 정도 넉넉하게 사용 가능합니다.</p>
+        </div>
+        <div class="qa__item">
+          <div class="qa__q">보관 시 주의할 점이 있나요?</div>
+          <p class="qa__a">직사광선을 피해 서늘한 실온에 보관해 주세요. 여름철 진정 케어용으로 냉장 보관 후 사용하셔도 좋습니다.</p>
+        </div>
+      </div>
+
+      <h2 class="closing__label">Information</h2>
+      <table class="spec">
+        <tbody>
+          <tr><th>제품명</th><td>아에라 하이드라 베리어 앰플 세럼 (AÉRA Hydra Barrier Ampoule Serum)</td></tr>
+          <tr><th>용량</th><td>50ml / 1.69 fl. oz.</td></tr>
+          <tr><th>피부 타입</th><td>모든 피부용 (건성·수부지·민감성 추천)</td></tr>
+          <tr><th>사용 기한</th><td>개봉 전 36개월 / 개봉 후 12개월 이내</td></tr>
+          <tr><th>주요 성분</th><td>정제수, 부틸렌글라이콜, 판테놀(5%), 글리세린, 8중 히알루론산, 세라마이드엔피 외</td></tr>
+          <tr><th>기획·디자인</th><td>FORM&amp;GRID — Concept Portfolio 01</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <footer class="colophon">
+      <span>FORM&amp;GRID Studio</span>
+      <span>Portfolio 01 · AÉRA Skincare Detail Page</span>
+    </footer>
+
+  </main>
+
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>견적 문의 — 폼앤그리드</title>
+  <meta name="description" content="원하는 플랜과 내용을 남겨 주시면 영업일 하루 안에 연락드립니다." />
+  <meta property="og:title" content="견적 문의 — 폼앤그리드" />
+  <meta property="og:description" content="원하는 플랜과 내용을 남겨 주시면 영업일 하루 안에 연락드립니다." />
+  <meta property="og:type" content="website" />
+  <link rel="preload" href="fonts/SCDream7.otf" as="font" type="font/otf" crossorigin />
+  <link rel="preload" href="fonts/ArchivoBlack-Regular.ttf" as="font" type="font/ttf" crossorigin />
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<div class="page">
+
+  <header class="top">
+    <div class="row top__row">
+      <a href="./" class="brand" aria-label="폼앤그리드 홈"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M15 0A15 15 0 0 0 0 15H15Z" class="mark__form"/><rect x="17" y="0" width="15" height="15"/><rect x="0" y="17" width="15" height="15"/><rect x="17" y="17" width="15" height="15"/></svg><span>FORM&amp;GRID</span></a>
+      <nav class="top__nav" aria-label="주요 메뉴">
+        <a href="services.html">서비스</a>
+        <a href="pricing.html">가격</a>
+        <div class="top__dd"><a href="work.html">포트폴리오</a><div class="top__sub" aria-label="포트폴리오 분류"><a href="work.html?cat=detail">상세페이지</a><a href="work.html?cat=landing">랜딩페이지</a><a href="work.html?cat=homepage">기업 홈페이지</a><a href="work.html?cat=shop">쇼핑몰</a><a href="work.html?cat=app">앱 · 프로그램</a></div></div>
+        <a href="process.html">진행 방식</a>
+        <a href="faq.html">FAQ</a>
+      </nav>
+      <button class="top__menu" type="button" aria-label="메뉴 열기" aria-expanded="false"><span></span><span></span></button>
+      <a href="contact.html" class="top__cta">견적 문의</a>
+    </div>
+  </header>
+
+  <main>
+    <nav class="row crumb" aria-label="현재 위치"><a href="./">홈</a><span>/</span><b>견적 문의</b></nav>
+
+    <section class="block block--signal" id="contact">
+      <div class="row contact">
+        <div class="contact__left">
+          <h2 class="contact__title">견적 문의</h2>
+          <p>원하는 플랜과 내용을 남겨 주시면 영업일 하루 안에 연락드립니다.</p>
+          <dl class="contact__info">
+            <div><dt>메일</dt><dd><a href="mailto:contact@example.com" data-email>contact@example.com</a></dd></div>
+            <div><dt>전화</dt><dd><a href="tel:000-0000-0000">000-0000-0000</a></dd></div>
+          </dl>
+        </div>
+
+        <form class="qform" id="contactForm" novalidate>
+          <div class="qf-row">
+            <label class="qf">
+              <span class="qf__label">이름 / 회사 <i>*</i></span>
+              <input type="text" name="name" required autocomplete="organization" placeholder="홍길동 / 폼앤그리드" />
+            </label>
+            <label class="qf">
+              <span class="qf__label">연락처 또는 이메일 <i>*</i></span>
+              <input type="text" name="contact" required autocomplete="email" placeholder="010-0000-0000" />
+            </label>
+          </div>
+        
+          <fieldset class="qf">
+            <legend class="qf__label">관심 있는 플랜 <small>여러 개 선택할 수 있어요</small></legend>
+            <div class="qchips">
+              <label class="qchip"><input type="checkbox" name="type" value="상세페이지" /><span>상세페이지</span></label>
+              <label class="qchip"><input type="checkbox" name="type" value="랜딩페이지" /><span>랜딩페이지</span></label>
+              <label class="qchip"><input type="checkbox" name="type" value="기업 홈페이지" /><span>기업 홈페이지</span></label>
+              <label class="qchip"><input type="checkbox" name="type" value="쇼핑몰" /><span>쇼핑몰</span></label>
+              <label class="qchip"><input type="checkbox" name="type" value="앱·맞춤형 프로그램" /><span>앱·프로그램</span></label>
+              <label class="qchip"><input type="checkbox" name="type" value="월 관리" /><span>월 관리</span></label>
+            </div>
+          </fieldset>
+        
+          <fieldset class="qf">
+            <legend class="qf__label">희망 예산</legend>
+            <div class="qchips qchips--sm">
+              <label class="qchip"><input type="radio" name="budget" value="10만 – 30만 원" /><span>10만 – 30만 원</span></label>
+              <label class="qchip"><input type="radio" name="budget" value="30만 – 50만 원" /><span>30만 – 50만 원</span></label>
+              <label class="qchip"><input type="radio" name="budget" value="50만 – 100만 원" /><span>50만 – 100만 원</span></label>
+              <label class="qchip"><input type="radio" name="budget" value="100만 – 200만 원" /><span>100만 – 200만 원</span></label>
+              <label class="qchip"><input type="radio" name="budget" value="200만 – 500만 원" /><span>200만 – 500만 원</span></label>
+              <label class="qchip"><input type="radio" name="budget" value="500만 원 이상" /><span>500만 원 이상</span></label>
+              <label class="qchip"><input type="radio" name="budget" value="아직 모르겠어요" /><span>아직 모르겠어요</span></label>
+            </div>
+          </fieldset>
+        
+          <label class="qf">
+            <span class="qf__label">희망 오픈 시기</span>
+            <span class="qselect">
+              <select name="when">
+                <option value="">아직 정하지 않았어요</option>
+                <option>최대한 빨리 (2주 이내)</option>
+                <option>1개월 이내</option>
+                <option>2–3개월 이내</option>
+                <option>여유 있음</option>
+              </select>
+            </span>
+          </label>
+        
+          <label class="qf">
+            <span class="qf__label">내용 <i>*</i></span>
+            <textarea name="message" rows="4" required placeholder="업종, 만들고 싶은 사이트, 참고 사이트 등을 자유롭게 적어 주세요."></textarea>
+          </label>
+        
+          <div class="qconsent">
+            <div class="qconsent__row">
+              <label class="qagree">
+                <input type="checkbox" name="agree" required />
+                <span class="qagree__box" aria-hidden="true"></span>
+                <span>개인정보 수집·이용에 동의합니다. <i>(필수)</i></span>
+              </label>
+              <button type="button" class="qconsent__more" aria-expanded="false">자세히 보기</button>
+            </div>
+            <div class="qpriv" role="dialog" aria-label="개인정보 수집·이용 안내" hidden>
+              <p class="qpriv__title">개인정보 수집·이용 안내</p>
+              <button type="button" class="qpriv__close" aria-label="닫기">×</button>
+              <dl class="qpriv__dl">
+              <div><dt>수집 항목</dt><dd>필수: 이름(회사명), 연락처 · 선택: 플랜, 예산, 오픈 시기, 문의 내용</dd></div>
+              <div><dt>이용 목적</dt><dd>견적 문의 답변과 상담 연락</dd></div>
+              <div><dt>보유 기간</dt><dd>상담 종료 후 1년 보관 뒤 파기 (계약 시 관련 법령에 따른 기간)</dd></div>
+              </dl>
+              <p class="qpriv__note">동의하지 않으실 수 있으며, 이 경우 견적 문의 접수가 어렵습니다. 자세한 내용은 <a href="privacy.html" target="_blank" rel="noopener">개인정보 처리방침</a>을 확인해 주세요.</p>
+            </div>
+          </div>
+        
+          <button type="submit" class="qsend">견적 요청하기 <span aria-hidden="true">→</span></button>
+          <p class="form__msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="block" aria-label="서비스 둘러보기">
+      <div class="row block__head"><h2>서비스 둘러보기</h2></div>
+      <ul class="row others">
+        <li><a href="detail-page.html"><b>상세페이지</b><span>19만 원~</span><i aria-hidden="true">→</i></a></li>
+        <li><a href="landing.html"><b>랜딩페이지</b><span>49만 원~</span><i aria-hidden="true">→</i></a></li>
+        <li><a href="homepage.html"><b>기업 홈페이지</b><span>99만 원~</span><i aria-hidden="true">→</i></a></li>
+        <li><a href="shop.html"><b>쇼핑몰</b><span>149만 원~</span><i aria-hidden="true">→</i></a></li>
+        <li><a href="app.html"><b>앱 · 맞춤형 프로그램</b><span>별도 견적</span><i aria-hidden="true">→</i></a></li>
+        <li><a href="care.html"><b>월 관리</b><span>3만 원~ / 월</span><i aria-hidden="true">→</i></a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="row foot__row">
+      <span class="brand brand--foot"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M15 0A15 15 0 0 0 0 15H15Z" class="mark__form"/><rect x="17" y="0" width="15" height="15"/><rect x="0" y="17" width="15" height="15"/><rect x="17" y="17" width="15" height="15"/></svg><span>FORM&amp;GRID</span></span>
+      <nav class="foot__nav" aria-label="서비스">
+        <a href="detail-page.html">상세페이지</a><a href="landing.html">랜딩페이지</a><a href="homepage.html">기업 홈페이지</a><a href="shop.html">쇼핑몰</a><a href="app.html">앱·프로그램</a><a href="care.html">월 관리</a><a href="contact.html">견적 문의</a>
+      </nav>
+      <!-- 사업자등록 후 실제 정보로 교체하세요 -->
+      <address>
+        상호 폼앤그리드 · 대표 OOO · 사업자등록번호 000-00-00000<br />
+        주소 OO시 OO구 OO로 00
+      </address>
+      <a href="privacy.html" class="foot__privacy">개인정보 처리방침</a>
+      <p>© <span id="year">2026</span></p>
+    </div>
+  </footer>
+
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

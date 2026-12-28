@@ -1,0 +1,19 @@
+{
+  "order": 100,
+  "id": "10-derm-shop",
+  "title": "더마 스킨케어 쇼핑몰",
+  "brand": "결담 GYEOLDAM",
+  "cat": "shop",
+  "industry": "뷰티 · 더마 코스메틱",
+  "year": 2026,
+  "kind": "컨셉 시안",
+  "summary": "순한 더마 스킨케어 브랜드의 쇼핑몰이에요. 메인, 상품 목록, 상품 상세를 맞춤 디자인하고 상품 10개를 담았어요.",
+  "points": [
+    "메인 · 상품 목록 · 상품 상세 맞춤 디자인",
+    "상품 10개 (분류 · 정렬 · 피부 타입별 추천)",
+    "장바구니와 무료배송 안내",
+    "상품 정보 고시표와 배송 · 교환 · 약관 안내 페이지"
+  ],
+  "page": "works/10-derm-shop/index.html",
+  "thumb": "works/10-derm-shop/thumb.jpg"
+}

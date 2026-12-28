@@ -1,0 +1,20 @@
+{
+  "order": 120,
+  "id": "12-derm-admin",
+  "title": "피부과 예약 · 접수 관리 프로그램",
+  "brand": "온결 피부과의원",
+  "cat": "app",
+  "industry": "병원 · 피부과",
+  "year": 2026,
+  "kind": "컨셉 시안",
+  "view": "desktop",
+  "summary": "온결 피부과의원 직원이 쓰는 PC용 관리 프로그램이에요. 오늘 접수, 주간 예약표, 환자 목록을 한곳에서 관리해요.",
+  "points": [
+    "오늘 예약 · 접수 대기 · 진료 중 · 완료를 한눈에",
+    "의료진별 주간 예약 캘린더",
+    "전화 · 방문 예약 추가와 변경 · 취소 · 노쇼 처리",
+    "환자 검색과 방문 기록 (연락처 가림 표시)"
+  ],
+  "page": "works/12-derm-admin/index.html",
+  "thumb": "works/12-derm-admin/thumb.jpg"
+}

@@ -1,0 +1,18 @@
+{
+  "order": 20,
+  "id": "02-living",
+  "title": "무선 테이블 램프 상세페이지",
+  "brand": "LUMN",
+  "cat": "detail",
+  "industry": "리빙 · 조명",
+  "year": 2026,
+  "kind": "컨셉 시안",
+  "summary": "무선 테이블 램프 ARC-01의 상세페이지예요. 밝기 조절 장면을 움직이는 이미지로 보여 줘요.",
+  "points": [
+    "공간 연출 컷 구성",
+    "밝기 조절 GIF 연출",
+    "휴대폰 화면 기준 디자인"
+  ],
+  "page": "works/02-living/index.html",
+  "thumb": "works/02-living/thumb.jpg"
+}

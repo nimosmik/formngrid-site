@@ -1,0 +1,7 @@
+# 내 PC 전용
+.claude/
+node_modules/
+dist/
+.wrangler/
+.DS_Store
+Thumbs.db

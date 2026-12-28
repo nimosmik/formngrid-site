@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&display=swap" />
+<link rel="stylesheet" href="css/shop.css" />
+<title>결담 GYEOLDAM — 필요한 것만 담은 순한 스킨케어 | FORM&amp;GRID Portfolio 10</title>
+<meta name="description" content="[컨셉 시안] 폼앤그리드가 가상 브랜드로 제작한 더마 스킨케어 쇼핑몰 샘플입니다." />
+</head>
+<body data-page="home">
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero__box">
+        <div class="hero__txt">
+          <div>
+            <p class="kicker">Derma Skincare · GYEOLDAM</p>
+            <h1 style="margin-top:20px">피부가<br />편한 하루의<br /><mark>결.</mark></h1>
+            <p>꼭 필요한 성분만 담았어요. 향료를 넣지 않고, 전성분을 모두 공개하는 순한 스킨케어예요.</p>
+          </div>
+          <div class="hero__btns">
+            <a href="shop.html" class="btn btn--ink">전체 상품 보기</a>
+            <a href="#skin" class="btn btn--line">내 피부에 맞는 제품</a>
+          </div>
+        </div>
+        <div class="hero__img">
+          <img src="images/water.jpg" alt="빛이 비치는 맑은 물" />
+          <a href="product.html?id=p06" class="hero__pick">
+            <div class="pimg" data-art="p06"></div>
+            <div><small>BEST</small><b>세라 배리어 크림</b><span>34,000원</span></div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-bottom:0">
+    <div class="wrap">
+      <div class="sec__head"><div><p class="kicker">Category</p><h2 class="h2">무엇을 찾으세요?</h2></div></div>
+      <div class="cats">
+        <a href="shop.html?cat=cleanser"><b>클렌저</b><span>순하게 씻어 내는 첫 단계</span><div class="pimg" data-art="p01" data-nobg></div></a>
+        <a href="shop.html?cat=toner"><b>토너 · 세럼</b><span>결을 정돈하고 수분을 채워요</span><div class="pimg" data-art="p04" data-nobg></div></a>
+        <a href="shop.html?cat=cream"><b>크림</b><span>촉촉함을 감싸는 마무리</span><div class="pimg" data-art="p07" data-nobg></div></a>
+        <a href="shop.html?cat=sun"><b>선케어 · 밤</b><span>매일 쓰는 자외선 차단</span><div class="pimg" data-art="p09" data-nobg></div></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec__head"><div><p class="kicker">Best</p><h2 class="h2">많이 찾는 제품</h2></div><a href="shop.html" class="link">전체 보기</a></div>
+      <div class="grid" id="bestGrid"></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="story">
+        <img src="images/face.jpg" alt="흰 셔츠를 입고 손으로 얼굴을 감싼 사람" loading="lazy" />
+        <div class="story__in">
+          <div><p class="kicker" style="color:var(--lime)">Our Promise</p><h2 style="margin-top:14px">덜어 낼수록<br />피부는 편해져요.</h2></div>
+          <ol>
+            <li><b>01</b><p><strong>향료를 넣지 않아요</strong>모든 제품을 무향료로 만들어요.</p></li>
+            <li><b>02</b><p><strong>전성분을 모두 공개해요</strong>상품마다 전성분을 그대로 보여 드려요.</p></li>
+            <li><b>03</b><p><strong>다 쓸 수 있는 용량</strong>개봉 후 사용기간 안에 다 쓰기 좋은 크기예요.</p></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="skin">
+    <div class="wrap">
+      <div class="sec__head"><div><p class="kicker">By Skin</p><h2 class="h2">피부 타입별 추천</h2></div><a href="shop.html" class="link">전체 보기</a></div>
+      <div class="skin-tabs" role="tablist" aria-label="피부 타입">
+        <button type="button" role="tab" data-skin="dry" aria-selected="true">건성</button>
+        <button type="button" role="tab" data-skin="oily" aria-selected="false" tabindex="-1">지성 · 복합성</button>
+        <button type="button" role="tab" data-skin="sensitive" aria-selected="false" tabindex="-1">민감한 피부</button>
+      </div>
+      <p class="skin-note" id="skinNote"></p>
+      <div class="grid" id="skinGrid" role="tabpanel" aria-label="추천 제품"></div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec__head"><div><p class="kicker">New</p><h2 class="h2">새로 나온 제품</h2></div><a href="shop.html" class="link">전체 보기</a></div>
+      <div class="grid" id="newGrid"></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap perks">
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg><p><b>3만 원 이상 무료배송</b><span>3만 원 미만은 배송비 3,000원</span></p></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><p><b>평일 오후 2시 전 주문 당일 출고</b><span>주말 · 공휴일 주문은 다음 영업일 출고</span></p></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg><p><b>받은 날부터 7일 안 교환 · 반품</b><span><a href="guide.html#return" style="text-decoration:underline">교환 · 반품 안내 보기</a></span></p></div>
+    </div>
+  </section>
+</main>
+<script src="js/shop.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>포트폴리오 — 폼앤그리드</title>
+  <meta name="description" content="폼앤그리드가 만든 웹사이트, 앱, 프로그램." />
+  <meta property="og:title" content="포트폴리오 — 폼앤그리드" />
+  <meta property="og:description" content="폼앤그리드가 만든 웹사이트, 앱, 프로그램." />
+  <meta property="og:type" content="website" />
+  <link rel="preload" href="fonts/SCDream7.otf" as="font" type="font/otf" crossorigin />
+  <link rel="preload" href="fonts/ArchivoBlack-Regular.ttf" as="font" type="font/ttf" crossorigin />
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<div class="page">
+
+  <header class="top">
+    <div class="row top__row">
+      <a href="./" class="brand" aria-label="폼앤그리드 홈"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M15 0A15 15 0 0 0 0 15H15Z" class="mark__form"/><rect x="17" y="0" width="15" height="15"/><rect x="0" y="17" width="15" height="15"/><rect x="17" y="17" width="15" height="15"/></svg><span>FORM&amp;GRID</span></a>
+      <nav class="top__nav" aria-label="주요 메뉴">
+        <a href="services.html">서비스</a>
+        <a href="pricing.html">가격</a>
+        <div class="top__dd"><a href="work.html" class="is-on" aria-current="page">포트폴리오</a><div class="top__sub" aria-label="포트폴리오 분류"><a href="work.html?cat=detail">상세페이지</a><a href="work.html?cat=landing">랜딩페이지</a><a href="work.html?cat=homepage">기업 홈페이지</a><a href="work.html?cat=shop">쇼핑몰</a><a href="work.html?cat=app">앱 · 프로그램</a></div></div>
+        <a href="process.html">진행 방식</a>
+        <a href="faq.html">FAQ</a>
+      </nav>
+      <button class="top__menu" type="button" aria-label="메뉴 열기" aria-expanded="false"><span></span><span></span></button>
+      <a href="contact.html" class="top__cta">견적 문의</a>
+    </div>
+  </header>
+
+  <main>
+    <nav class="row crumb" aria-label="현재 위치"><a href="./">홈</a><span>/</span><b>포트폴리오</b></nav>
+
+    <section class="p-head">
+      <div class="row p-head__row">
+        <h1 class="p-head__title">직접 만든 <em>작업들</em></h1>
+        <p class="p-head__lead">분류를 눌러 원하는 작업만 볼 수 있어요. 작업을 누르면 실제 화면을 그대로 볼 수 있어요.</p>
+      </div>
+    </section>
+
+    <!-- 작업 목록은 js/works-data.js 에서 자동으로 그려집니다. 새 작업은 그 파일에 추가하세요. -->
+    <section class="block block--dark" id="work">
+      <div class="row block__head">
+        <h2>포트폴리오</h2>
+        <div class="tabs" id="workTabs" role="tablist" aria-label="포트폴리오 분류"></div>
+      </div>
+      <div class="row works works--grid" id="workList"></div>
+    </section>
+
+    <section class="block block--signal d-cta">
+      <div class="row d-cta__row">
+        <h2>어떤 사이트가 필요하세요?</h2>
+        <a href="contact.html" class="btn btn--white">견적 문의하기</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="row foot__row">
+      <span class="brand brand--foot"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M15 0A15 15 0 0 0 0 15H15Z" class="mark__form"/><rect x="17" y="0" width="15" height="15"/><rect x="0" y="17" width="15" height="15"/><rect x="17" y="17" width="15" height="15"/></svg><span>FORM&amp;GRID</span></span>
+      <nav class="foot__nav" aria-label="서비스">
+        <a href="detail-page.html">상세페이지</a><a href="landing.html">랜딩페이지</a><a href="homepage.html">기업 홈페이지</a><a href="shop.html">쇼핑몰</a><a href="app.html">앱·프로그램</a><a href="care.html">월 관리</a><a href="contact.html">견적 문의</a>
+      </nav>
+      <!-- 사업자등록 후 실제 정보로 교체하세요 -->
+      <address>
+        상호 폼앤그리드 · 대표 OOO · 사업자등록번호 000-00-00000<br />
+        주소 OO시 OO구 OO로 00
+      </address>
+      <a href="privacy.html" class="foot__privacy">개인정보 처리방침</a>
+      <p>© <span id="year">2026</span></p>
+    </div>
+  </footer>
+
+  </div>
+
+  <script src="js/works-data.js"></script>
+  <script src="js/works.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

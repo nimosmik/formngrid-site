@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PAW &amp; CO. — 휴먼그레이드 동결건조 트릿 | FORM&amp;GRID Portfolio 06</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Gowun+Batang:wght@400;700&display=swap" />
+  <style>
+    :root {
+      --stage: #e6dfd2;
+      --oat: #f8f4ec;
+      --cream: #fffdf9;
+      --sage: #2e4534;
+      --sage-soft: #e7efe8;
+      --honey: #c58238;
+      --honey-soft: #f9efe1;
+      --ink: #27201a;
+      --ink-2: #5d534a;
+      --ink-3: #968b80;
+      --hair: rgba(39, 32, 26, 0.12);
+      --sans: "Pretendard Variable", Pretendard, -apple-system, sans-serif;
+      --batang: "Gowun Batang", Georgia, serif;
+      --fraunces: "Fraunces", Georgia, serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--stage);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 14.5px;
+      line-height: 1.78;
+      letter-spacing: -0.015em;
+      word-break: keep-all;
+      -webkit-font-smoothing: antialiased;
+      padding: 48px 16px 96px;
+    }
+
+    .canvas {
+      width: 100%;
+      max-width: 860px;
+      margin: 0 auto;
+      background: var(--oat);
+      box-shadow: 0 32px 96px rgba(39, 32, 26, 0.12);
+      overflow: hidden;
+    }
+
+    img { display: block; width: 100%; height: auto; }
+
+    /* ========== 01. ARCH WINDOW ORGANIC HERO ========== */
+    .arch-hero {
+      padding: 56px 56px 0;
+      background: var(--sage);
+      color: #f8f4ec;
+      text-align: center;
+    }
+    .ah-brand {
+      font-family: var(--fraunces);
+      font-size: 26px;
+      font-weight: 400;
+      letter-spacing: 0.04em;
+      color: #dce6db;
+      margin-bottom: 24px;
+    }
+    .ah-h1 {
+      font-family: var(--batang);
+      font-size: 38px;
+      font-weight: 400;
+      line-height: 1.42;
+      margin-bottom: 14px;
+    }
+    .ah-sub {
+      font-size: 15px;
+      color: rgba(248, 244, 236, 0.78);
+      margin-bottom: 44px;
+    }
+    .arch-window {
+      max-width: 560px;
+      margin: 0 auto;
+      border-radius: 300px 300px 0 0;
+      overflow: hidden;
+      border: 8px solid rgba(248, 244, 236, 0.18);
+      border-bottom: none;
+    }
+    .arch-window img {
+      height: 540px;
+      object-fit: cover;
+      object-position: center 30%;
+    }
+
+    /* 오가닉 웨이브 구분선 */
+    .wave { display: block; width: 100%; height: 48px; }
+
+    /* ========== 02. SINGLE INGREDIENT SOFT CARDS ========== */
+    .organic-sec {
+      padding: 80px 56px 96px;
+      background: var(--oat);
+      text-align: center;
+    }
+    .org-en {
+      font-family: var(--fraunces);
+      font-style: italic;
+      font-size: 20px;
+      color: var(--honey);
+      margin-bottom: 10px;
+    }
+    .org-h2 {
+      font-family: var(--batang);
+      font-size: 30px;
+      line-height: 1.46;
+      margin-bottom: 16px;
+    }
+    .org-p {
+      max-width: 500px;
+      margin: 0 auto 48px;
+      font-size: 14.5px;
+      color: var(--ink-2);
+    }
+
+    .soft-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      text-align: left;
+    }
+    .soft-card {
+      background: var(--cream);
+      border-radius: 28px;
+      padding: 32px 26px;
+      border: 1px solid rgba(39, 32, 26, 0.07);
+    }
+    .soft-card--sage { background: var(--sage-soft); }
+    .soft-card--honey { background: var(--honey-soft); }
+    .soft-card__big {
+      font-family: var(--fraunces);
+      font-size: 38px;
+      font-weight: 600;
+      color: var(--sage);
+      line-height: 1;
+      margin-bottom: 14px;
+    }
+    .soft-card--honey .soft-card__big { color: var(--honey); }
+    .soft-card h3 { font-size: 16px; font-weight: 700; margin-bottom: 8px; }
+    .soft-card p { font-size: 13.5px; color: var(--ink-2); line-height: 1.72; }
+
+    /* ========== 03. ROUNDED DUAL PHOTO STORY ========== */
+    .duo {
+      padding: 88px 56px;
+      background: var(--cream);
+    }
+    .duo__row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 36px;
+      align-items: center;
+      margin-bottom: 56px;
+    }
+    .duo__row:last-child { margin-bottom: 0; }
+    .duo__img {
+      border-radius: 32px;
+      overflow: hidden;
+    }
+    .duo__img img { height: 360px; object-fit: cover; }
+    .duo__tag {
+      display: inline-block;
+      background: var(--sage-soft);
+      color: var(--sage);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    .duo__text h3 { font-family: var(--batang); font-size: 25px; line-height: 1.45; margin-bottom: 12px; }
+    .duo__text p { font-size: 14px; color: var(--ink-2); line-height: 1.82; }
+
+    /* ========== 04. VISUAL CUBE-COUNT FEEDING GUIDE ========== */
+    .cube-guide {
+      padding: 96px 56px;
+      background: var(--sage);
+      color: #f8f4ec;
+    }
+    .cg-head { text-align: center; margin-bottom: 48px; }
+    .cg-head h2 { font-family: var(--batang); font-size: 30px; margin-bottom: 10px; }
+    .cg-head p { font-size: 14px; color: rgba(248,244,236,0.72); }
+
+    .cg-cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-bottom: 52px;
+    }
+    .cg-card {
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 24px;
+      padding: 28px 24px;
+      text-align: center;
+    }
+    .cg-card__wt { font-size: 13px; color: #c7d8c6; margin-bottom: 8px; }
+    .cg-card__cnt { font-family: var(--fraunces); font-size: 30px; font-weight: 600; color: #ffffff; margin-bottom: 14px; }
+    .cubes {
+      display: flex;
+      justify-content: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+    .cubes i {
+      display: block;
+      width: 14px;
+      height: 14px;
+      border-radius: 4px;
+      background: #e5b378;
+    }
+    .cg-card p { font-size: 12.5px; color: rgba(248,244,236,0.76); line-height: 1.6; }
+
+    .haccp-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      padding-top: 32px;
+      border-top: 1px solid rgba(248,244,236,0.18);
+      text-align: center;
+    }
+    .haccp-strip strong { display: block; font-size: 13.5px; margin-bottom: 4px; color: #ffffff; }
+    .haccp-strip span { font-size: 12px; color: rgba(248,244,236,0.65); }
+
+    /* ========== 05. SPEECH-BUBBLE PET REVIEWS ========== */
+    .bubbles {
+      padding: 96px 56px;
+      background: var(--oat);
+    }
+    .bubbles__h { font-family: var(--batang); font-size: 29px; text-align: center; margin-bottom: 44px; }
+    .bubble-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+    .bubble {
+      background: var(--cream);
+      border-radius: 26px 26px 26px 6px;
+      padding: 28px 26px;
+      box-shadow: 0 8px 24px rgba(39,32,26,0.05);
+    }
+    .bubble__who {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .bubble__av {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: var(--sage-soft);
+      color: var(--sage);
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      font-size: 13px;
+    }
+    .bubble__who strong { display: block; font-size: 13.5px; }
+    .bubble__who span { font-size: 11.5px; color: var(--ink-3); }
+    .bubble p { font-size: 13.5px; color: var(--ink-2); line-height: 1.78; }
+
+    /* ========== 06. QA & SPEC ========== */
+    .closing {
+      padding: 80px 56px;
+      background: var(--cream);
+      border-top: 1px solid var(--hair);
+    }
+    .closing h2 { font-family: var(--fraunces); font-size: 24px; color: var(--sage); margin-bottom: 20px; }
+    .qa-pills { display: grid; gap: 14px; margin-bottom: 56px; }
+    .qa-pill {
+      background: var(--oat);
+      border-radius: 18px;
+      padding: 20px 24px;
+    }
+    .qa-pill strong { display: block; font-size: 14px; margin-bottom: 6px; }
+    .qa-pill p { font-size: 13.5px; color: var(--ink-2); }
+
+    .spec { width: 100%; border-collapse: collapse; font-size: 13px; border-top: 1px solid var(--sage); }
+    .spec th, .spec td { padding: 13px 0; border-bottom: 1px solid var(--hair); text-align: left; }
+    .spec th { width: 25%; font-weight: 600; color: var(--sage); }
+    .spec td { color: var(--ink-2); }
+
+    .colophon {
+      padding: 26px 56px;
+      background: var(--sage);
+      color: rgba(248,244,236,0.62);
+      display: flex;
+      justify-content: space-between;
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    @media (max-width: 740px) {
+      .arch-hero, .organic-sec, .duo, .cube-guide, .bubbles, .closing { padding: 48px 24px; }
+      .ah-h1 { font-size: 28px; }
+      .arch-window img { height: 380px; }
+      .soft-grid, .duo__row, .cg-cards, .haccp-strip, .bubble-grid { grid-template-columns: 1fr; gap: 18px; }
+      .colophon { padding: 22px 24px; flex-direction: column; gap: 6px; }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="canvas">
+
+    <!-- 01. ARCH WINDOW HERO -->
+    <section class="arch-hero">
+      <p class="ah-brand">Paw &amp; Co.</p>
+      <h1 class="ah-h1">
+        우리 아이가 매일 먹는 간식,<br />
+        재료는 단 하나면 충분합니다.
+      </h1>
+      <p class="ah-sub">첨가물·보존제·곡물 0% · 영하 40℃ 동결건조 노르웨이 생연어 큐브 100g</p>
+      <div class="arch-window">
+        <img src="images/photo_01.jpg" alt="크림 토이푸들 반려견" />
+      </div>
+    </section>
+
+    <svg class="wave" viewBox="0 0 860 48" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,0 L860,0 L860,18 Q645,54 430,20 T0,26 Z" fill="#2e4534" />
+    </svg>
+
+    <!-- 02. SINGLE INGREDIENT SOFT CARDS -->
+    <section class="organic-sec">
+      <p class="org-en">Honest Single Protein</p>
+      <h2 class="org-h2">뒤집어 보았을 때,<br />읽지 못할 성분은 넣지 않았습니다</h2>
+      <p class="org-p">
+        알레르기 걱정이 많은 민감한 반려견을 위해 오직 노르웨이산 생연어 100%만 사용했습니다.
+        사람이 먹는 식자재 등급 그대로 손질해 오메가-3와 고단백 영양을 담았습니다.
+      </p>
+
+      <div class="soft-grid">
+        <div class="soft-card soft-card--sage">
+          <div class="soft-card__big">-40°C</div>
+          <h3>영하 40℃ 급속 동결건조</h3>
+          <p>열을 가하지 않고 진공에서 수분만 제거해 오메가-3와 천연 비타민을 고스란히 지킵니다.</p>
+        </div>
+        <div class="soft-card">
+          <div class="soft-card__big">100%</div>
+          <h3>단일 단백질 생연어</h3>
+          <p>글리세린·전분·인공향미료 완전 배제. 눈물 자국과 알레르기가 걱정되는 아이도 안심하세요.</p>
+        </div>
+        <div class="soft-card soft-card--honey">
+          <div class="soft-card__big">68%↑</div>
+          <h3>고함량 천연 조단백</h3>
+          <p>탄수화물 없이 순수 연어 단백질로 채워 활력 넘치는 근육과 윤기 있는 피모를 돕습니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. DUAL ROUNDED PHOTO STORY -->
+    <section class="duo">
+      <div class="duo__row">
+        <div class="duo__img">
+          <img src="images/photo_02.jpg" alt="소형견 반려동물" />
+        </div>
+        <div class="duo__text">
+          <span class="duo__tag">WAY 01 · CRUNCHY TREAT</span>
+          <h3>손에 묻지 않는 바삭함,<br />산책·노즈워크 보상 간식으로</h3>
+          <p>
+            1.2cm 한입 큐브 크기로 소형견도 부담 없이 바삭하게 즐길 수 있습니다.
+            기름기가 묻어나지 않아 산책 파우치에 쏙 넣어 다니며 훈련 보상으로 주기 좋습니다.
+          </p>
+        </div>
+      </div>
+
+      <div class="duo__row">
+        <div class="duo__text">
+          <span class="duo__tag">WAY 02 · WARM TOPPING</span>
+          <h3>물에 1분만 불리면,<br />촉촉한 생연어 화식 토핑으로</h3>
+          <p>
+            치아가 약한 노령견이나 음수량이 부족한 아이에게는 미지근한 물에 1분간 불려 급여해 보세요.
+            사료 위에 살짝 얹어주면 입 짧은 아이도 그릇을 싹 비웁니다.
+          </p>
+        </div>
+        <div class="duo__img">
+          <img src="images/photo_03.jpg" alt="화이트 테리어" />
+        </div>
+      </div>
+    </section>
+
+    <!-- 04. VISUAL CUBE-COUNT FEEDING GUIDE -->
+    <section class="cube-guide">
+      <div class="cg-head">
+        <h2>체중별 하루 권장 급여량</h2>
+        <p>아이의 활동량과 식사량에 맞춰 큐브 개수를 조절해 주세요.</p>
+      </div>
+
+      <div class="cg-cards">
+        <div class="cg-card">
+          <div class="cg-card__wt">5kg 미만 · 소형견</div>
+          <div class="cg-card__cnt">3–5 큐브</div>
+          <div class="cubes"><i></i><i></i><i></i><i></i></div>
+          <p>반으로 쪼개거나 미온수에 불려 급여</p>
+        </div>
+        <div class="cg-card">
+          <div class="cg-card__wt">5–12kg · 중형견</div>
+          <div class="cg-card__cnt">6–10 큐브</div>
+          <div class="cubes"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <p>원물 그대로 간식 또는 사료 토핑</p>
+        </div>
+        <div class="cg-card">
+          <div class="cg-card__wt">12kg 이상 · 대형견</div>
+          <div class="cg-card__cnt">11–16 큐브</div>
+          <div class="cubes"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <p>산책 보상 및 데일리 영양 보충</p>
+        </div>
+      </div>
+
+      <div class="haccp-strip">
+        <div><strong>01. 필렛 수작업 손질</strong><span>가시·과다 지방 제거</span></div>
+        <div><strong>02. -40℃ 급속 동결</strong><span>영양소 파괴 최소화</span></div>
+        <div><strong>03. 24H 진공 건조</strong><span>바삭한 식감 유지</span></div>
+        <div><strong>04. 금속 검출·밀봉</strong><span>차광 지퍼백 포장</span></div>
+      </div>
+    </section>
+
+    <!-- 05. SPEECH-BUBBLE PET REVIEWS -->
+    <section class="bubbles">
+      <h2 class="bubbles__h">입 짧은 아이들도 먼저 찾는 진짜 후기</h2>
+      <div class="bubble-grid">
+        <div class="bubble">
+          <div class="bubble__who">
+            <div class="bubble__av">보리</div>
+            <div><strong>말티즈 6세 보호자</strong><span>★★★★★</span></div>
+          </div>
+          <p>“사료 거부할 때 물에 불려 뿌려주면 그릇까지 핥아먹어요. 봉지 여는 소리만 들려도 달려오는 최애 간식입니다.”</p>
+        </div>
+        <div class="bubble">
+          <div class="bubble__who">
+            <div class="bubble__av">코코</div>
+            <div><strong>토이푸들 4세 보호자</strong><span>★★★★★</span></div>
+          </div>
+          <p>“닭고기 알레르기 때문에 단일 단백질만 찾았는데 진짜 연어 100%라 안심되고 한 달 뒤 털에 윤기가 도는 느낌이에요.”</p>
+        </div>
+        <div class="bubble">
+          <div class="bubble__who">
+            <div class="bubble__av">두부</div>
+            <div><strong>비숑 11세 보호자</strong><span>★★★★★</span></div>
+          </div>
+          <p>“치아가 약한 노령견도 손으로 쉽게 부서져서 급여하기 편해요. 미온수에 1분 불려주면 촉촉해서 너무 잘 먹습니다.”</p>
+        </div>
+        <div class="bubble">
+          <div class="bubble__who">
+            <div class="bubble__av">모찌</div>
+            <div><strong>코숏 3세 집사</strong><span>★★★★★</span></div>
+          </div>
+          <p>“강아지·고양이 함께 키우는데 둘 다 환장해요. 손에 기름이 안 묻고 지퍼백 밀봉력이 좋아 끝까지 바삭합니다.”</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06. QA & SPEC -->
+    <section class="closing">
+      <h2>Q &amp; A</h2>
+      <div class="qa-pills">
+        <div class="qa-pill">
+          <strong>Q. 고양이에게도 급여할 수 있나요?</strong>
+          <p>네, 첨가물 없는 노르웨이 생연어 100% 단일 원료로 생후 3개월 이상 반려묘도 안심하고 급여할 수 있습니다.</p>
+        </div>
+        <div class="qa-pill">
+          <strong>Q. 개봉 후 보관은 어떻게 하나요?</strong>
+          <p>수분 5% 이하 동결건조 제품으로 지퍼백을 밀봉해 서늘한 실온에 보관하시고, 습기가 많은 여름철에는 냉장 보관을 권장합니다.</p>
+        </div>
+        <div class="qa-pill">
+          <strong>Q. 처음 먹이는데 알레르기가 걱정돼요.</strong>
+          <p>생선류 첫 급여 시에는 첫날 1~2큐브 소량만 급여해 보신 뒤 이상 반응이 없는지 확인하고 권장량으로 늘려주세요.</p>
+        </div>
+      </div>
+
+      <h2>Product Details</h2>
+      <table class="spec">
+        <tbody>
+          <tr><th>제품명</th><td>포앤코 휴먼그레이드 동결건조 연어 트릿 (100g)</td></tr>
+          <tr><th>원재료명</th><td>노르웨이산 생연어 100% (단일 원료)</td></tr>
+          <tr><th>등록성분량</th><td>조단백질 68% 이상, 조지방 15% 이상, 수분 5% 이하</td></tr>
+          <tr><th>권장 연령</th><td>생후 3개월 이상 전 연령 반려견·반려묘</td></tr>
+          <tr><th>기획·디자인</th><td>FORM&amp;GRID — Concept Portfolio 06</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <footer class="colophon">
+      <span>FORM&amp;GRID STUDIO</span>
+      <span>PORTFOLIO 06 · PAW &amp; CO. PET WELLNESS</span>
+    </footer>
+
+  </main>
+
+</body>
+</html>

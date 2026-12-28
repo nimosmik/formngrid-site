@@ -1,0 +1,122 @@
+# 폼앤그리드 포트폴리오 관리 화면 설정 (Decap CMS)
+# 사이트 주소(/admin)로 들어가 GitHub 계정으로 로그인하면 포트폴리오를 올리고 고칠 수 있어요.
+
+backend:
+  name: github
+  repo: OWNER/REPO                      # ← GitHub 저장소 (예: formngrid/site). 저장소를 만든 뒤 채워요
+  branch: main
+  base_url: https://SITE.pages.dev      # ← Cloudflare Pages 사이트 주소. 사이트가 만들어진 뒤 채워요
+  auth_endpoint: api/auth               # 로그인 기능 (functions/api/auth.js)
+  commit_messages:
+    create: "포트폴리오 추가: {{slug}}"
+    update: "포트폴리오 수정: {{slug}}"
+    delete: "포트폴리오 삭제: {{slug}}"
+    uploadMedia: "이미지 올림: {{path}}"
+    deleteMedia: "이미지 지움: {{path}}"
+
+# 내 PC에서 시험할 때만 쓰여요 (npx decap-server 를 켠 경우). 실제 사이트에는 영향이 없어요.
+local_backend: true
+
+locale: ko
+site_url: https://SITE.pages.dev
+display_url: https://SITE.pages.dev
+logo_url: /images/logo.svg
+
+media_folder: images/works
+public_folder: /images/works
+
+collections:
+  - name: works
+    label: 포트폴리오
+    label_singular: 포트폴리오
+    description: 새 작업을 올리면 1~2분 뒤 사이트의 포트폴리오 목록에 나타나요.
+    folder: content/works
+    media_folder: /images/works/{{fields.id}}   # 작업마다 이미지 폴더를 따로 써요 (이름이 같아도 덮어쓰지 않게)
+    public_folder: /images/works/{{fields.id}}
+    extension: json
+    format: json
+    create: true
+    delete: true
+    slug: "{{fields.id}}"
+    identifier_field: title
+    summary: "{{order}} · {{brand}} — {{title}}"
+    sortable_fields: ["order", "title", "brand", "year"]
+    view_filters:
+      - { label: 상세페이지, field: cat, pattern: detail }
+      - { label: 랜딩페이지, field: cat, pattern: landing }
+      - { label: 기업 홈페이지, field: cat, pattern: homepage }
+      - { label: 쇼핑몰, field: cat, pattern: shop }
+      - { label: 앱 · 프로그램, field: cat, pattern: app }
+    fields:
+      - { name: title, label: 작업 이름, widget: string, hint: "예: 수학학원 홈페이지" }
+      - { name: brand, label: 브랜드 · 고객 이름, widget: string }
+      - name: id
+        label: 주소 이름 (영문)
+        widget: string
+        hint: "영문 소문자 · 숫자 · 하이픈만. 상세 화면 주소에 쓰여요. 예: 15-cafe-landing (한 번 정하면 바꾸지 마세요)"
+        pattern: ["^[a-z0-9-]+$", "영문 소문자, 숫자, 하이픈(-)만 쓸 수 있어요"]
+      - name: cat
+        label: 분류
+        widget: select
+        options:
+          - { label: 상세페이지, value: detail }
+          - { label: 랜딩페이지, value: landing }
+          - { label: 기업 홈페이지, value: homepage }
+          - { label: 쇼핑몰, value: shop }
+          - { label: 앱 · 프로그램, value: app }
+      - { name: industry, label: 업종, widget: string, hint: "예: 교육 · 학원" }
+      - { name: year, label: 연도, widget: number, value_type: int, default: 2026 }
+      - name: kind
+        label: 작업 종류
+        widget: select
+        default: 고객
+        options:
+          - { label: "고객 작업 (실제 의뢰)", value: 고객 }
+          - { label: "컨셉 시안 (가상 브랜드 샘플)", value: 컨셉 시안 }
+        hint: 컨셉 시안을 고르면 제목 앞에 [컨셉 시안]과 안내 문구가 자동으로 붙어요.
+      - { name: summary, label: 소개, widget: text, hint: 한두 문장 }
+      - name: points
+        label: 보여 주는 점
+        label_singular: 항목
+        widget: list
+        field: { name: text, label: 내용, widget: string }
+        hint: 2~4개가 좋아요
+        required: false
+      - name: thumb
+        label: 대표 이미지
+        widget: image
+        hint: 목록에 보이는 이미지예요. 세로 4:5 비율 (예 828×1035)
+        choose_url: false
+      - name: images
+        label: 상세 이미지
+        label_singular: 이미지
+        widget: list
+        field: { name: src, label: 이미지, widget: image, choose_url: false }
+        required: false
+        hint: 실제 화면 주소가 없을 때 상세 화면에 대표 이미지 아래로 차례대로 보여요
+      - name: page
+        label: 실제 화면 주소
+        widget: string
+        required: false
+        hint: "작업 화면이 있으면 적어요. 예: works/14-academy-homepage/index.html 또는 https://고객사이트.com"
+      - name: estimate
+        label: 예상 견적 표시
+        widget: string
+        required: false
+        hint: "비워 두면 분류별 기본값 (예: 랜딩페이지 표준형 69만 원~)"
+      - name: order
+        label: 목록 순서
+        widget: number
+        value_type: int
+        default: 999
+        hint: 숫자가 작을수록 목록 앞쪽에 보여요
+      - name: view
+        label: 미리보기 방식
+        widget: select
+        required: false
+        default: ""
+        options:
+          - { label: "보통 (PC / 모바일 전환)", value: "" }
+          - { label: 휴대폰 앱 화면, value: phone }
+          - { label: PC 프로그램 화면, value: desktop }
+      - { name: hidden, label: 목록에서 숨기기, widget: boolean, default: false, required: false }

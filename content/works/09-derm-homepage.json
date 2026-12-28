@@ -1,0 +1,19 @@
+{
+  "order": 90,
+  "id": "09-derm-homepage",
+  "title": "피부과 의원 홈페이지",
+  "brand": "온결 피부과의원",
+  "cat": "homepage",
+  "industry": "병원 · 피부과",
+  "year": 2026,
+  "kind": "컨셉 시안",
+  "summary": "동네 피부과 의원의 홈페이지예요. 병원 소개, 진료 안내, 소식 게시판, 문의 · 오시는 길까지 5개 페이지로 만들었어요.",
+  "points": [
+    "5개 페이지 구성",
+    "진료 과목별 안내와 비급여 진료비용 표",
+    "소식 게시판 1종 (분류 · 검색)",
+    "문의 폼과 약도"
+  ],
+  "page": "works/09-derm-homepage/index.html",
+  "thumb": "works/09-derm-homepage/thumb.jpg"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "formngrid-site",
+  "private": true,
+  "description": "폼앤그리드 사이트 (정적 사이트 + 포트폴리오 관리 화면)",
+  "scripts": {
+    "build": "node scripts/build-works.mjs --dist",
+    "cms": "npx decap-server"
+  }
+}

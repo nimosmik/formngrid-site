@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex" />
+<title>상담 · 오시는 길 — 바른풀이 수학학원</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800;900&display=swap" />
+<link rel="stylesheet" href="css/site.css" />
+</head>
+<body data-page="contact">
+<main>
+  <div class="ph graph"><div class="wrap">
+    <p class="crumb"><a href="index.html">홈</a><span>/</span><span>상담 · 오시는 길</span></p>
+    <h1>상담 · 오시는 길</h1>
+    <p>상담은 무료예요. 신청서를 남기시거나 상담 시간에 전화해 주세요.</p>
+  </div></div>
+  <nav class="subnav" aria-label="이 페이지 안 바로가기"><div class="wrap"><a href="#form">상담 신청</a><a href="#map">오시는 길</a></div></nav>
+
+  <section class="sec" id="form">
+    <div class="wrap consult">
+      <div class="rise">
+        <p class="kicker">Free Consultation</p>
+        <h2 class="h2">상담은<br />이렇게 진행돼요</h2>
+        <ol class="flow3">
+          <li><em>1</em><div><b>신청서 남기기</b><span>오른쪽 신청서를 보내거나 전화로 신청해요.</span></div></li>
+          <li><em>2</em><div><b>전화로 날짜 정하기</b><span>상담 시간 안에 연락드려 방문 날짜를 정해요.</span></div></li>
+          <li><em>3</em><div><b>학원에서 30분 상담</b><span>15분 진단 문제를 풀고, 결과를 보며 맞는 반을 함께 정해요.</span></div></li>
+        </ol>
+        <dl class="rule-rows rule-rows--sm" style="margin-top:36px">
+          <div><dt>상담 전화</dt><dd><a href="tel:020000000" class="num" style="font-size:22px;font-weight:800;color:var(--ink)">02-000-0000</a></dd></div>
+          <div><dt>상담 시간</dt><dd>평일 14:00 – 21:00 · 토요일 10:00 – 15:00</dd></div>
+        </dl>
+      </div>
+
+      <form class="form rise" id="consultForm" novalidate>
+        <div id="formBody">
+          <h2>상담 신청</h2>
+          <p class="sub">학생이 만 14세 미만이면 보호자가 작성해 주세요.</p>
+          <div class="row2">
+            <div class="f" data-f="name"><label for="name">보호자 이름</label><input id="name" autocomplete="name" aria-describedby="eName" /><p class="err" id="eName">이름을 입력해 주세요.</p></div>
+            <div class="f" data-f="tel"><label for="tel">연락처</label><input id="tel" inputmode="tel" autocomplete="tel" placeholder="010-0000-0000" aria-describedby="eTel" /><p class="err" id="eTel">휴대폰 번호를 확인해 주세요.</p></div>
+          </div>
+          <div class="row2">
+            <div class="f" data-f="grade"><label for="grade">학생 학년</label><select id="grade" aria-describedby="eGrade"><option value="">학년 선택</option><option>중학교 1학년</option><option>중학교 2학년</option><option>중학교 3학년</option><option>고등학교 1학년</option><option>고등학교 2학년</option></select><p class="err" id="eGrade">학년을 골라 주세요.</p></div>
+            <div class="f"><label for="cls">관심 있는 반<small>선택</small></label><select id="cls"><option value="">반 선택</option></select></div>
+          </div>
+          <div class="f"><p class="lbl" id="whenL">연락받기 좋은 시간<small>선택</small></p><div class="chips" role="radiogroup" aria-labelledby="whenL"><button type="button" role="radio" aria-checked="false" data-when="오후 2–5시">오후 2–5시</button><button type="button" role="radio" aria-checked="false" data-when="오후 5–7시">오후 5–7시</button><button type="button" role="radio" aria-checked="false" data-when="저녁 7–9시">저녁 7–9시</button></div></div>
+          <div class="f"><label for="memo">궁금한 점<small>선택</small></label><textarea id="memo" maxlength="300" placeholder="지금 배우는 단원이나 어려워하는 부분을 적어 주시면 상담에 참고해요."></textarea></div>
+          <div class="agree" data-f="agree"><input type="checkbox" id="agree" aria-describedby="eAgree" /><label for="agree">(필수) 개인정보 수집 · 이용 동의</label><button type="button" class="more" id="openPop">자세히 보기</button><p class="err" id="eAgree">개인정보 수집 · 이용에 동의해 주세요.</p></div>
+          <button type="submit" class="btn btn--ink">상담 신청하기</button>
+        </div>
+        <div class="done" id="formDone" tabindex="-1" hidden>
+          <i><svg viewBox="0 0 24 24" fill="none" stroke="#111214" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i>
+          <h2 id="doneT"></h2>
+          <p id="doneP"></p>
+          <p style="font-size:13px;color:var(--mute)">샘플 사이트라 실제로 접수되지는 않아요.</p>
+          <button type="button" class="btn btn--line" id="again">다시 작성하기</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section class="sec sec--soft" id="map">
+    <div class="wrap">
+      <div class="head rise"><div><p class="kicker">Location</p><h2 class="h2">오시는 길</h2></div></div>
+      <div class="loc rise" style="background:#fff">
+        <div class="map">
+          <svg viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="약도: OO역 3번 출구로 나와 OO로를 따라 걸어서 3분, OO중학교 정문 건너편 건물 4층">
+            <rect width="640" height="400" fill="#f1f2f4"/>
+            <g stroke="#e4e6ea" stroke-width="1"><path d="M0 40H640M0 80H640M0 120H640M0 160H640M0 200H640M0 240H640M0 280H640M0 320H640M0 360H640"/><path d="M40 0V400M80 0V400M120 0V400M160 0V400M200 0V400M240 0V400M280 0V400M320 0V400M360 0V400M400 0V400M440 0V400M480 0V400M520 0V400M560 0V400M600 0V400"/></g>
+            <path d="M0 236H640" stroke="#fff" stroke-width="40"/>
+            <path d="M470 0V400" stroke="#fff" stroke-width="24"/>
+            <path d="M110 0V400" stroke="#fff" stroke-width="14"/>
+            <rect x="134" y="60" width="140" height="150" rx="8" fill="#dfe1e5"/>
+            <rect x="290" y="96" width="156" height="114" rx="8" fill="#111214"/>
+            <rect x="134" y="262" width="312" height="110" rx="8" fill="#dfe1e5"/>
+            <text x="290" y="324" text-anchor="middle" font-size="15" font-weight="700" fill="#4a4d55" font-family="Pretendard, sans-serif">OO중학교</text>
+            <rect x="494" y="60" width="130" height="150" rx="8" fill="#dfe1e5"/>
+            <rect x="494" y="262" width="130" height="110" rx="8" fill="#dfe1e5"/>
+            <circle cx="520" cy="236" r="15" fill="#111214"/>
+            <text x="520" y="241" text-anchor="middle" font-size="14" font-weight="800" fill="#ffe14a" font-family="Inter Tight, sans-serif">3</text>
+            <path d="M500 236H368V214" fill="none" stroke="#e03a3a" stroke-width="3.5" stroke-dasharray="8 7" stroke-linecap="round"/>
+            <text x="368" y="146" text-anchor="middle" font-size="17" font-weight="800" fill="#ffe14a" font-family="Pretendard, sans-serif">바른풀이</text>
+            <text x="368" y="170" text-anchor="middle" font-size="13" fill="#fff" font-family="Pretendard, sans-serif">4층</text>
+            <text x="560" y="296" text-anchor="middle" font-size="13" font-weight="600" fill="#4a4d55" font-family="Pretendard, sans-serif">OO역 3번 출구</text>
+            <text x="60" y="230" font-size="12" fill="#8b8f98" font-family="Pretendard, sans-serif">OO로</text>
+          </svg>
+        </div>
+        <div class="loc__info">
+          <dl>
+            <div><dt>주소</dt><dd>서울시 OO구 OO로 000, 4층 (가상 주소)</dd></div>
+            <div><dt>지하철</dt><dd>OO역 3번 출구에서 걸어서 3분</dd></div>
+            <div><dt>버스</dt><dd>OO중학교 정류장 하차 (000, 000번)</dd></div>
+            <div><dt>주차</dt><dd>건물 뒤 주차장 30분 무료 (상담 · 픽업 때)</dd></div>
+            <div><dt>찾기 쉽게</dt><dd>OO중학교 정문 건너편, 1층에 편의점이 있는 건물이에요.</dd></div>
+          </dl>
+          <a href="tel:020000000" class="btn btn--ink">전화 걸기 02-000-0000</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="pop-dim" id="popDim"></div>
+<div class="pop" id="pop" role="dialog" aria-modal="true" aria-labelledby="popT">
+  <h3 id="popT">개인정보 수집 · 이용 안내</h3>
+  <table><tbody>
+    <tr><th scope="row">수집 항목</th><td>보호자 이름, 연락처, 학생 학년, 관심 있는 반, 연락받기 좋은 시간, 궁금한 점</td></tr>
+    <tr><th scope="row">이용 목적</th><td>상담 일정 안내와 상담 진행</td></tr>
+    <tr><th scope="row">보관 기간</th><td>상담을 마친 날로부터 6개월 (등록하지 않으면 바로 파기)</td></tr>
+  </tbody></table>
+  <p>동의하지 않을 수 있어요. 다만 동의하지 않으면 온라인 상담 신청은 할 수 없고, 전화로 신청해 주셔야 해요.</p>
+  <button type="button" class="btn btn--ink" id="popOk">동의하고 닫기</button>
+</div>
+<script src="js/site.js"></script>
+</body>
+</html>

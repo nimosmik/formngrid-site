@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1280" />
+<meta name="robots" content="noindex" />
+<title>예약 · 접수 관리 — 온결 피부과의원 | FORM&amp;GRID Portfolio 12</title>
+<meta name="description" content="[컨셉 시안] 폼앤그리드가 가상 병원으로 제작한 피부과 예약 · 접수 관리 프로그램 샘플입니다." />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&display=swap" />
+<link rel="stylesheet" href="css/admin.css" />
+</head>
+<body>
+<div class="shell">
+  <aside class="side">
+    <div class="side__logo"><i></i><div><b>온결 피부과의원</b><small>예약 · 접수 관리</small></div></div>
+    <nav aria-label="관리 메뉴">
+      <a href="#today" data-route="today"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h4l2-6 4 12 2-6h4"/></svg>오늘 접수<span class="cnt" id="cntWait" hidden></span></a>
+      <a href="#calendar" data-route="calendar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg>예약 캘린더</a>
+      <a href="#patients" data-route="patients"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="9" cy="8.5" r="3.5"/><path d="M3 19.5c.8-3.2 3.2-5 6-5s5.2 1.8 6 5M16 5.5a3.5 3.5 0 0 1 0 6.5M18 14.8c1.6.7 2.6 2.4 3 4.7"/></svg>환자 목록</a>
+    </nav>
+    <div class="side__foot">
+      <div class="side__user"><span>접</span><div><b>접수 데스크</b><small>직원 계정</small></div></div>
+      <button type="button" class="side__reset" id="reset">샘플 데이터 처음으로</button>
+      <p class="side__note">가상 병원 · 가상 환자로 만든 컨셉 시안(샘플)이에요. 변경 내용은 이 브라우저에만 저장돼요.</p>
+    </div>
+  </aside>
+  <main class="main" id="main">
+    <header class="top">
+      <h1 id="pageTitle">오늘 접수</h1>
+      <span class="top__date" id="topDate"></span>
+      <div class="top__right">
+        <div class="duty" id="duty"></div>
+        <button type="button" class="btn btn--blue" data-new><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>예약 추가</button>
+      </div>
+    </header>
+    <div class="page" id="page"></div>
+  </main>
+</div>
+
+<div class="dim" id="dim"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true"></aside>
+<section class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true"></section>
+<div class="toast" id="toast" role="status"></div>
+<script src="js/admin.js"></script>
+</body>
+</html>

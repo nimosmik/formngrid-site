@@ -1,0 +1,18 @@
+{
+  "order": 10,
+  "id": "01-beauty",
+  "title": "하이드라 배리어 앰플 상세페이지",
+  "brand": "AÉRA",
+  "cat": "detail",
+  "industry": "뷰티",
+  "year": 2026,
+  "kind": "컨셉 시안",
+  "summary": "민감 피부용 수분 앰플의 상세페이지예요. 맑은 물 이미지와 제형 컷으로 '속부터 채우는 수분'을 보여 줘요.",
+  "points": [
+    "제품·제형·모델 컷 구성",
+    "스포이트 움직임 GIF 연출",
+    "휴대폰 화면 기준 디자인"
+  ],
+  "page": "works/01-beauty/index.html",
+  "thumb": "works/01-beauty/thumb.jpg"
+}

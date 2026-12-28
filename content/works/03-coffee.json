@@ -1,0 +1,18 @@
+{
+  "order": 30,
+  "id": "03-coffee",
+  "title": "시그니처 드립백 컬렉션 상세페이지",
+  "brand": "ÉTAGE ROASTERS",
+  "cat": "detail",
+  "industry": "F&B · 커피",
+  "year": 2026,
+  "kind": "컨셉 시안",
+  "summary": "스페셜티 드립백의 상세페이지예요. 잡지처럼 읽히는 구성으로 원두 등급과 용량을 한눈에 보여 줘요.",
+  "points": [
+    "잡지형 레이아웃",
+    "핵심 수치 정리 표",
+    "휴대폰 화면 기준 디자인"
+  ],
+  "page": "works/03-coffee/index.html",
+  "thumb": "works/03-coffee/thumb.jpg"
+}

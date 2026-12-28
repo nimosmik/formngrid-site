@@ -1,0 +1,1068 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LUMN — ARC-01 Cordless Table Lamp | FORM&amp;GRID</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Noto+Serif+KR:wght@300;400;500&display=swap" />
+  <style>
+    :root {
+      --stage: #1d1b18;
+      --obsidian: #151311;
+      --umber: #211e1b;
+      --stone: #f3efe8;
+      --paper: #faf8f4;
+      --ink: #1a1816;
+      --ink-2: #57524b;
+      --ink-3: #928a80;
+      --gold: #c8ab80;
+      --hair: rgba(26, 24, 22, 0.14);
+      --hair-dark: rgba(243, 239, 232, 0.14);
+      --sans: "Pretendard Variable", Pretendard, -apple-system, sans-serif;
+      --serif-kr: "Noto Serif KR", Georgia, serif;
+      --serif-en: "Cormorant Garamond", Georgia, serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--stage);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 15px;
+      line-height: 1.75;
+      letter-spacing: -0.02em;
+      word-break: keep-all;
+      -webkit-font-smoothing: antialiased;
+      padding: 48px 16px 96px;
+    }
+
+    .canvas {
+      width: 100%;
+      max-width: 860px;
+      margin: 0 auto;
+      background: var(--paper);
+      box-shadow: 0 36px 100px rgba(0, 0, 0, 0.5);
+      overflow: hidden;
+    }
+
+    img { display: block; width: 100%; height: auto; }
+
+    /* ========== 01. ARCHITECTURAL COVER HERO ========== */
+    .hero {
+      position: relative;
+      background: var(--obsidian);
+      color: #f3efe8;
+    }
+    .hero__img {
+      width: 100%;
+      height: 1080px;
+      object-fit: cover;
+      object-position: center 42%;
+    }
+    .hero__scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(21,19,17,0.45) 0%, rgba(21,19,17,0) 28%, rgba(21,19,17,0.05) 68%, rgba(21,19,17,0.72) 100%);
+      pointer-events: none;
+    }
+    .hero__top {
+      position: absolute;
+      top: 44px;
+      left: 52px;
+      right: 52px;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding-bottom: 18px;
+      border-bottom: 1px solid rgba(243, 239, 232, 0.22);
+    }
+    .hero__brand {
+      font-family: var(--serif-en);
+      font-size: 28px;
+      font-weight: 400;
+      letter-spacing: 0.34em;
+    }
+    .hero__code {
+      font-size: 11px;
+      letter-spacing: 0.16em;
+      color: rgba(243, 239, 232, 0.72);
+      text-transform: uppercase;
+    }
+    .hero__bottom {
+      position: absolute;
+      left: 52px;
+      right: 52px;
+      bottom: 52px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 32px;
+    }
+    .hero__title {
+      font-family: var(--serif-kr);
+      font-size: 39px;
+      font-weight: 300;
+      line-height: 1.34;
+      letter-spacing: -0.03em;
+    }
+    .hero__meta {
+      font-family: var(--serif-en);
+      font-style: italic;
+      font-size: 19px;
+      color: var(--gold);
+      text-align: right;
+      line-height: 1.45;
+      white-space: nowrap;
+    }
+
+    /* ========== 02. EDITORIAL STATEMENT ========== */
+    .statement {
+      padding: 128px 72px 112px;
+      background: var(--stone);
+    }
+    .statement__lead {
+      font-family: var(--serif-kr);
+      font-size: 28px;
+      font-weight: 300;
+      line-height: 1.6;
+      max-width: 540px;
+    }
+    .statement__sub {
+      margin-top: 24px;
+      font-size: 15px;
+      color: var(--ink-2);
+      max-width: 460px;
+      line-height: 1.85;
+    }
+    .spec-strip {
+      margin-top: 76px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid var(--ink);
+      border-bottom: 1px solid var(--hair);
+    }
+    .spec-strip__item {
+      padding: 32px 24px 32px 0;
+    }
+    .spec-strip__item + .spec-strip__item {
+      padding-left: 28px;
+      border-left: 1px solid var(--hair);
+    }
+    .spec-strip__val {
+      font-family: var(--serif-en);
+      font-size: 46px;
+      font-weight: 300;
+      line-height: 1;
+      letter-spacing: -0.02em;
+    }
+    .spec-strip__label {
+      margin-top: 12px;
+      font-size: 13px;
+      color: var(--ink-2);
+    }
+
+    /* ========== 03. 3-STAGE DIMMING CINEMA SPREAD ========== */
+    .dimming {
+      background: var(--obsidian);
+      color: #f3efe8;
+      padding: 112px 72px;
+    }
+    .dimming__top {
+      display: grid;
+      grid-template-columns: 1fr 410px;
+      gap: 48px;
+      align-items: center;
+      margin-bottom: 64px;
+    }
+    .dimming__en {
+      font-family: var(--serif-en);
+      font-style: italic;
+      font-size: 19px;
+      color: var(--gold);
+      margin-bottom: 14px;
+    }
+    .dimming__title {
+      font-family: var(--serif-kr);
+      font-size: 32px;
+      font-weight: 300;
+      line-height: 1.42;
+    }
+    .dimming__desc {
+      margin-top: 24px;
+      font-size: 14.5px;
+      color: rgba(243, 239, 232, 0.72);
+      line-height: 1.85;
+    }
+
+    /* 필름 콘택트시트 스타일 3단 비교 */
+    .contact-sheet {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      padding-top: 40px;
+      border-top: 1px solid var(--hair-dark);
+    }
+    .frame-cap {
+      margin-top: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--hair-dark);
+    }
+    .frame-cap strong {
+      font-family: var(--serif-en);
+      font-size: 17px;
+      font-weight: 400;
+      color: var(--gold);
+    }
+    .frame-cap span {
+      font-size: 12px;
+      color: rgba(243, 239, 232, 0.55);
+    }
+    .frame-note {
+      margin-top: 10px;
+      font-size: 13px;
+      color: rgba(243, 239, 232, 0.72);
+      line-height: 1.65;
+    }
+
+    /* ========== 04. CRAFTSMANSHIP & MACRO DETAIL ========== */
+    .craft {
+      padding: 120px 0 104px;
+      background: var(--paper);
+    }
+    .craft__head {
+      padding: 0 72px 52px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 32px;
+    }
+    .craft__title {
+      font-family: var(--serif-kr);
+      font-size: 32px;
+      font-weight: 300;
+      line-height: 1.44;
+    }
+    .craft__sub {
+      font-family: var(--serif-en);
+      font-style: italic;
+      font-size: 18px;
+      color: var(--ink-3);
+      text-align: right;
+    }
+    .craft__list {
+      padding: 64px 72px 0;
+    }
+    .craft__row {
+      display: grid;
+      grid-template-columns: 64px 230px 1fr;
+      gap: 24px;
+      padding: 28px 0;
+      border-bottom: 1px solid var(--hair);
+      align-items: baseline;
+    }
+    .craft__row:first-child { border-top: 1px solid var(--ink); }
+    .craft__no {
+      font-family: var(--serif-en);
+      font-style: italic;
+      font-size: 18px;
+      color: var(--ink-3);
+    }
+    .craft__row h3 {
+      font-size: 16px;
+      font-weight: 600;
+    }
+    .craft__row p {
+      font-size: 14.5px;
+      color: var(--ink-2);
+      line-height: 1.8;
+    }
+
+    /* ========== 05. RUNTIME & SPACE NOTES ========== */
+    .spaces {
+      padding: 112px 72px;
+      background: var(--umber);
+      color: #f3efe8;
+    }
+    .spaces__head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--hair-dark);
+    }
+    .spaces__title {
+      font-family: var(--serif-kr);
+      font-size: 30px;
+      font-weight: 300;
+      line-height: 1.45;
+    }
+    .spaces__note {
+      font-size: 13px;
+      color: rgba(243, 239, 232, 0.55);
+      text-align: right;
+    }
+    .space-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 44px 56px;
+      margin-top: 48px;
+    }
+    .space-item__en {
+      font-family: var(--serif-en);
+      font-style: italic;
+      font-size: 17px;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+    .space-item h3 {
+      font-size: 16.5px;
+      font-weight: 500;
+      margin-bottom: 8px;
+    }
+    .space-item p {
+      font-size: 13.5px;
+      color: rgba(243, 239, 232, 0.68);
+      line-height: 1.75;
+    }
+
+    /* ========== 06. Q&A & SPECIFICATION ========== */
+    .closing {
+      padding: 96px 72px;
+      background: var(--stone);
+    }
+    .closing__label {
+      font-family: var(--serif-en);
+      font-size: 24px;
+      font-weight: 400;
+      letter-spacing: 0.06em;
+      margin-bottom: 24px;
+    }
+    .qa {
+      border-top: 1px solid var(--ink);
+      margin-bottom: 72px;
+    }
+    .qa__item {
+      padding: 22px 0;
+      border-bottom: 1px solid var(--hair);
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 28px;
+    }
+    .qa__q { font-size: 14.5px; font-weight: 600; line-height: 1.55; }
+    .qa__a { font-size: 14px; color: var(--ink-2); line-height: 1.75; }
+
+    .spec {
+      width: 100%;
+      border-collapse: collapse;
+      border-top: 1px solid var(--ink);
+      font-size: 13px;
+    }
+    .spec th, .spec td {
+      padding: 13px 0;
+      border-bottom: 1px solid var(--hair);
+      text-align: left;
+      vertical-align: top;
+    }
+    .spec th {
+      width: 24%;
+      font-weight: 600;
+      color: var(--ink);
+      padding-right: 16px;
+    }
+    .spec td { color: var(--ink-2); }
+
+    /* ========== EXPANDED SECTIONS: OPTICS, RUNTIME, REVIEWS, COMPARE, BOX ========== */
+    .optics {
+      padding: 112px 72px;
+      background: var(--paper);
+      border-top: 1px solid var(--hair);
+    }
+    .optics__head {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 44px;
+      align-items: start;
+      margin-bottom: 56px;
+    }
+    .optics__en {
+      font-family: var(--serif-en);
+      font-style: italic;
+      font-size: 21px;
+      color: var(--ink-3);
+    }
+    .optics__h {
+      font-family: var(--serif-kr);
+      font-size: 29px;
+      font-weight: 300;
+      line-height: 1.46;
+      margin-bottom: 18px;
+    }
+    .optics__p {
+      font-size: 14.5px;
+      color: var(--ink-2);
+      line-height: 1.88;
+    }
+    .optics__cols {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      border-top: 1px solid var(--ink);
+      border-bottom: 1px solid var(--hair);
+    }
+    .opt-col {
+      padding: 36px 32px 36px 0;
+    }
+    .opt-col + .opt-col {
+      padding-left: 36px;
+      padding-right: 0;
+      border-left: 1px solid var(--hair);
+    }
+    .opt-col__num {
+      font-family: var(--serif-en);
+      font-size: 42px;
+      font-weight: 300;
+      line-height: 1;
+      margin-bottom: 14px;
+    }
+    .opt-col h3 { font-size: 16px; font-weight: 600; margin-bottom: 8px; }
+    .opt-col p { font-size: 13.5px; color: var(--ink-2); line-height: 1.78; }
+
+    .runtime {
+      padding: 104px 72px;
+      background: var(--obsidian);
+      color: #f3efe8;
+      border-top: 1px solid var(--hair-dark);
+    }
+    .runtime__head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 48px;
+    }
+    .runtime__h {
+      font-family: var(--serif-kr);
+      font-size: 30px;
+      font-weight: 300;
+      line-height: 1.45;
+    }
+    .runtime__sub {
+      font-size: 12.5px;
+      color: rgba(243,239,232,0.52);
+      text-align: right;
+    }
+    .rt-list { border-top: 1px solid rgba(243,239,232,0.4); }
+    .rt-row {
+      display: grid;
+      grid-template-columns: 220px 1fr 90px;
+      gap: 24px;
+      align-items: center;
+      padding: 22px 0;
+      border-bottom: 1px solid var(--hair-dark);
+    }
+    .rt-row__label { font-size: 13.5px; color: #f3efe8; }
+    .rt-row__track { height: 2px; background: var(--hair-dark); position: relative; }
+    .rt-row__fill { position: absolute; left: 0; top: -1px; height: 4px; background: var(--gold); }
+    .rt-row__val { font-family: var(--serif-en); font-size: 26px; color: var(--gold); text-align: right; line-height: 1; }
+
+    .reviews {
+      padding: 112px 72px;
+      background: var(--stone);
+      border-top: 1px solid var(--hair);
+    }
+    .reviews__head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--ink);
+      margin-bottom: 44px;
+    }
+    .reviews__h {
+      font-family: var(--serif-kr);
+      font-size: 29px;
+      font-weight: 300;
+      line-height: 1.45;
+    }
+    .reviews__score {
+      font-family: var(--serif-en);
+      font-size: 40px;
+      font-weight: 300;
+      line-height: 1;
+      text-align: right;
+    }
+    .reviews__score small { display: block; font-family: var(--sans); font-size: 11.5px; color: var(--ink-3); margin-top: 6px; }
+    .rev-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 40px 48px; }
+    .rev-item { padding-top: 22px; border-top: 1px solid var(--hair); }
+    .rev-item__meta { display: flex; justify-content: space-between; font-size: 11.5px; color: var(--ink-3); margin-bottom: 12px; }
+    .rev-item__q { font-family: var(--serif-kr); font-size: 16.5px; line-height: 1.55; margin-bottom: 10px; color: var(--ink); }
+    .rev-item__p { font-size: 13.5px; color: var(--ink-2); line-height: 1.8; }
+
+    .compare-sec {
+      padding: 104px 72px;
+      background: var(--paper);
+      border-top: 1px solid var(--hair);
+    }
+    .compare-sec__h { font-family: var(--serif-kr); font-size: 28px; font-weight: 300; margin-bottom: 36px; line-height: 1.45; }
+    .cmp { width: 100%; border-collapse: collapse; border-top: 1px solid var(--ink); font-size: 13.5px; }
+    .cmp th, .cmp td { padding: 17px 16px; border-bottom: 1px solid var(--hair); text-align: left; }
+    .cmp th:first-child, .cmp td:first-child { padding-left: 0; width: 20%; color: var(--ink-3); font-weight: 500; }
+    .cmp th { font-size: 12px; color: var(--ink-3); font-weight: 500; }
+    .cmp th.is-lumn { color: var(--ink); font-weight: 700; }
+    .cmp td.is-lumn { color: var(--ink); font-weight: 500; background: var(--stone); }
+
+    .unbox {
+      padding: 88px 72px;
+      background: var(--umber);
+      color: #f3efe8;
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 44px;
+    }
+    .unbox__en { font-family: var(--serif-en); font-style: italic; font-size: 21px; color: var(--gold); }
+    .unbox h2 { font-family: var(--serif-kr); font-size: 25px; font-weight: 300; margin-bottom: 16px; }
+    .unbox p { font-size: 14px; color: rgba(243,239,232,0.7); line-height: 1.85; margin-bottom: 24px; }
+    .unbox__items { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; border-top: 1px solid var(--hair-dark); padding-top: 20px; font-size: 13px; }
+    .unbox__items strong { display: block; color: #ffffff; margin-bottom: 4px; }
+    .unbox__items span { color: rgba(243,239,232,0.62); }
+
+    .colophon {
+      padding: 32px 72px;
+      background: var(--obsidian);
+      color: rgba(243, 239, 232, 0.5);
+      display: flex;
+      justify-content: space-between;
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    @media (max-width: 740px) {
+      .hero__img { height: 640px; }
+      .hero__top { top: 24px; left: 24px; right: 24px; }
+      .hero__bottom { left: 24px; right: 24px; bottom: 28px; flex-direction: column; align-items: flex-start; gap: 12px; }
+      .hero__title { font-size: 28px; }
+      .statement, .dimming, .spaces, .closing { padding: 64px 24px; }
+      .craft__head, .craft__list { padding-left: 24px; padding-right: 24px; }
+      .craft__head, .spaces__head { flex-direction: column; align-items: flex-start; gap: 12px; }
+      .spec-strip, .dimming__top, .contact-sheet, .craft__row, .space-grid, .qa__item, .optics__head, .optics__cols, .rt-row, .rev-grid, .unbox, .unbox__items { grid-template-columns: 1fr; gap: 16px; }
+      .optics, .runtime, .reviews, .compare-sec, .unbox { padding: 64px 24px; }
+      .opt-col + .opt-col { padding-left: 0; border-left: none; border-top: 1px solid var(--hair); }
+      .runtime__head, .reviews__head { flex-direction: column; align-items: flex-start; gap: 12px; }
+      .spec-strip__item + .spec-strip__item { padding-left: 0; border-left: none; border-top: 1px solid var(--hair); }
+      /* ========== EXPANDED SECTIONS: OPTICS, RUNTIME, REVIEWS, COMPARE, BOX ========== */
+    .optics {
+      padding: 112px 72px;
+      background: var(--paper);
+      border-top: 1px solid var(--hair);
+    }
+    .optics__head {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 44px;
+      align-items: start;
+      margin-bottom: 56px;
+    }
+    .optics__en {
+      font-family: var(--serif-en);
+      font-style: italic;
+      font-size: 21px;
+      color: var(--ink-3);
+    }
+    .optics__h {
+      font-family: var(--serif-kr);
+      font-size: 29px;
+      font-weight: 300;
+      line-height: 1.46;
+      margin-bottom: 18px;
+    }
+    .optics__p {
+      font-size: 14.5px;
+      color: var(--ink-2);
+      line-height: 1.88;
+    }
+    .optics__cols {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      border-top: 1px solid var(--ink);
+      border-bottom: 1px solid var(--hair);
+    }
+    .opt-col {
+      padding: 36px 32px 36px 0;
+    }
+    .opt-col + .opt-col {
+      padding-left: 36px;
+      padding-right: 0;
+      border-left: 1px solid var(--hair);
+    }
+    .opt-col__num {
+      font-family: var(--serif-en);
+      font-size: 42px;
+      font-weight: 300;
+      line-height: 1;
+      margin-bottom: 14px;
+    }
+    .opt-col h3 { font-size: 16px; font-weight: 600; margin-bottom: 8px; }
+    .opt-col p { font-size: 13.5px; color: var(--ink-2); line-height: 1.78; }
+
+    .runtime {
+      padding: 104px 72px;
+      background: var(--obsidian);
+      color: #f3efe8;
+      border-top: 1px solid var(--hair-dark);
+    }
+    .runtime__head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 48px;
+    }
+    .runtime__h {
+      font-family: var(--serif-kr);
+      font-size: 30px;
+      font-weight: 300;
+      line-height: 1.45;
+    }
+    .runtime__sub {
+      font-size: 12.5px;
+      color: rgba(243,239,232,0.52);
+      text-align: right;
+    }
+    .rt-list { border-top: 1px solid rgba(243,239,232,0.4); }
+    .rt-row {
+      display: grid;
+      grid-template-columns: 220px 1fr 90px;
+      gap: 24px;
+      align-items: center;
+      padding: 22px 0;
+      border-bottom: 1px solid var(--hair-dark);
+    }
+    .rt-row__label { font-size: 13.5px; color: #f3efe8; }
+    .rt-row__track { height: 2px; background: var(--hair-dark); position: relative; }
+    .rt-row__fill { position: absolute; left: 0; top: -1px; height: 4px; background: var(--gold); }
+    .rt-row__val { font-family: var(--serif-en); font-size: 26px; color: var(--gold); text-align: right; line-height: 1; }
+
+    .reviews {
+      padding: 112px 72px;
+      background: var(--stone);
+      border-top: 1px solid var(--hair);
+    }
+    .reviews__head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--ink);
+      margin-bottom: 44px;
+    }
+    .reviews__h {
+      font-family: var(--serif-kr);
+      font-size: 29px;
+      font-weight: 300;
+      line-height: 1.45;
+    }
+    .reviews__score {
+      font-family: var(--serif-en);
+      font-size: 40px;
+      font-weight: 300;
+      line-height: 1;
+      text-align: right;
+    }
+    .reviews__score small { display: block; font-family: var(--sans); font-size: 11.5px; color: var(--ink-3); margin-top: 6px; }
+    .rev-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 40px 48px; }
+    .rev-item { padding-top: 22px; border-top: 1px solid var(--hair); }
+    .rev-item__meta { display: flex; justify-content: space-between; font-size: 11.5px; color: var(--ink-3); margin-bottom: 12px; }
+    .rev-item__q { font-family: var(--serif-kr); font-size: 16.5px; line-height: 1.55; margin-bottom: 10px; color: var(--ink); }
+    .rev-item__p { font-size: 13.5px; color: var(--ink-2); line-height: 1.8; }
+
+    .compare-sec {
+      padding: 104px 72px;
+      background: var(--paper);
+      border-top: 1px solid var(--hair);
+    }
+    .compare-sec__h { font-family: var(--serif-kr); font-size: 28px; font-weight: 300; margin-bottom: 36px; line-height: 1.45; }
+    .cmp { width: 100%; border-collapse: collapse; border-top: 1px solid var(--ink); font-size: 13.5px; }
+    .cmp th, .cmp td { padding: 17px 16px; border-bottom: 1px solid var(--hair); text-align: left; }
+    .cmp th:first-child, .cmp td:first-child { padding-left: 0; width: 20%; color: var(--ink-3); font-weight: 500; }
+    .cmp th { font-size: 12px; color: var(--ink-3); font-weight: 500; }
+    .cmp th.is-lumn { color: var(--ink); font-weight: 700; }
+    .cmp td.is-lumn { color: var(--ink); font-weight: 500; background: var(--stone); }
+
+    .unbox {
+      padding: 88px 72px;
+      background: var(--umber);
+      color: #f3efe8;
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 44px;
+    }
+    .unbox__en { font-family: var(--serif-en); font-style: italic; font-size: 21px; color: var(--gold); }
+    .unbox h2 { font-family: var(--serif-kr); font-size: 25px; font-weight: 300; margin-bottom: 16px; }
+    .unbox p { font-size: 14px; color: rgba(243,239,232,0.7); line-height: 1.85; margin-bottom: 24px; }
+    .unbox__items { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; border-top: 1px solid var(--hair-dark); padding-top: 20px; font-size: 13px; }
+    .unbox__items strong { display: block; color: #ffffff; margin-bottom: 4px; }
+    .unbox__items span { color: rgba(243,239,232,0.62); }
+
+    .colophon { padding: 24px; flex-direction: column; gap: 6px; }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="canvas">
+
+    <!-- 01. ARCHITECTURAL COVER HERO -->
+    <section class="hero">
+      <img class="hero__img" src="images/01_hero.jpg" alt="LUMN ARC-01 오브제 무선 테이블 램프" />
+      <div class="hero__scrim"></div>
+      <div class="hero__top">
+        <span class="hero__brand">LUMN</span>
+        <span class="hero__code">ARC-01 · Cordless Lamp</span>
+      </div>
+      <div class="hero__bottom">
+        <h1 class="hero__title">
+          선 하나 사라졌을 뿐인데,<br />
+          공간의 밤이 달라집니다.
+        </h1>
+        <p class="hero__meta">
+          Brushed Aluminum<br />
+          2200K — 3000K
+        </p>
+      </div>
+    </section>
+
+    <!-- 02. EDITORIAL STATEMENT -->
+    <section class="statement">
+      <p class="statement__lead">
+        전선이 닿지 않아 비워두었던 테이블,<br />
+        이제 가장 고요한 빛을 올려두세요.
+      </p>
+      <p class="statement__sub">
+        통 알루미늄 CNC 가공과 눈부심 없는 하향 간접 광학 설계.
+        낮에는 정제된 금속 오브제로, 밤에는 공간의 밀도를 채우는 따뜻한 빛으로 머뭅니다.
+      </p>
+
+      <div class="spec-strip">
+        <div class="spec-strip__item">
+          <div class="spec-strip__val">48h</div>
+          <p class="spec-strip__label">1회 완충 최대 무선 점등</p>
+        </div>
+        <div class="spec-strip__item">
+          <div class="spec-strip__val">95+</div>
+          <p class="spec-strip__label">자연광에 가까운 연색성 (CRI)</p>
+        </div>
+        <div class="spec-strip__item">
+          <div class="spec-strip__val">IP44</div>
+          <p class="spec-strip__label">테라스·욕실 생활 방수</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. 3-STAGE DIMMING SPREAD -->
+    <section class="dimming">
+      <div class="dimming__top">
+        <div>
+          <p class="dimming__en">Touch Dimming</p>
+          <h2 class="dimming__title">
+            손끝 한 번의 터치로<br />
+            조절하는 세 가지 밤의 온도
+          </h2>
+          <p class="dimming__desc">
+            복잡한 스위치 없이 쉐이드 상단을 가볍게 터치하세요.
+            잠들기 전 은은한 2200K 캔들 무드부터 독서에 집중하는 3000K 웜 라이트까지 자연스럽게 전환됩니다.
+          </p>
+        </div>
+        <div>
+          <img src="images/dimming_anim.gif" alt="LUMN ARC-01 3단계 터치 디밍 모션" />
+        </div>
+      </div>
+
+      <div class="contact-sheet">
+        <div>
+          <img src="images/gif_f1.jpg" alt="소등 오브제 모드" />
+          <div class="frame-cap">
+            <strong>Off</strong>
+            <span>Object</span>
+          </div>
+          <p class="frame-note">조명이 꺼져 있을 때도 공간을 정돈하는 브러시드 알루미늄 조형미</p>
+        </div>
+        <div>
+          <img src="images/gif_f2.jpg" alt="1단계 2200K 캔들 무드" />
+          <div class="frame-cap">
+            <strong>2200K</strong>
+            <span>Max 48h</span>
+          </div>
+          <p class="frame-note">취침 전 눈의 피로를 덜어주는 깊고 따뜻한 호박빛 간접광</p>
+        </div>
+        <div>
+          <img src="images/gif_f3.jpg" alt="3단계 3000K 리딩 라이트" />
+          <div class="frame-cap">
+            <strong>3000K</strong>
+            <span>Max 10h</span>
+          </div>
+          <p class="frame-note">테이블 위 책과 오브제의 색감을 또렷하게 살리는 고연색 집중광</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04. CRAFTSMANSHIP & MACRO DETAIL -->
+    <section class="craft">
+      <div class="craft__head">
+        <h2 class="craft__title">
+          만져보는 순간 느껴지는<br />
+          묵직한 금속의 밀도
+        </h2>
+        <p class="craft__sub">
+          Anodized Aluminum<br />
+          CNC Precision Finish
+        </p>
+      </div>
+
+      <img src="images/02_detail.jpg" alt="LUMN ARC-01 브러시드 알루미늄 상단 터치 디테일" />
+
+      <div class="craft__list">
+        <div class="craft__row">
+          <span class="craft__no">01</span>
+          <h3>풀 알루미늄 아노다이징</h3>
+          <p>도색이 벗겨지는 플라스틱 대신 항공기 등급 알루미늄을 정밀 절삭하고 미세 브러시드 아노다이징으로 마감했습니다.</p>
+        </div>
+        <div class="craft__row">
+          <span class="craft__no">02</span>
+          <h3>360° 하향 간접 광학</h3>
+          <p>LED 광원을 쉐이드 안쪽에 깊숙이 숨기고 내부 반사판으로 빛을 걸러 내려, 어느 각도에서도 눈부심이 없습니다.</p>
+        </div>
+        <div class="craft__row">
+          <span class="craft__no">03</span>
+          <h3>정전식 원터치 &amp; USB-C</h3>
+          <p>어두운 방에서도 스위치를 찾을 필요 없이 상단을 가볍게 터치해 조작하며, USB-C로 3시간 만에 완충됩니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04-B. OPTICS & LIGHT QUALITY -->
+    <section class="optics">
+      <div class="optics__head">
+        <div class="optics__en">Optical<br />Engineering</div>
+        <div>
+          <h2 class="optics__h">빛의 밝기보다 중요한 것은<br />눈이 기억하는 빛의 질감입니다</h2>
+          <p class="optics__p">
+            저가형 무드등은 광원이 시야에 직접 노출되거나 미세한 깜빡임(Flicker)이 발생해 오래 켜두면 눈의 피로를 유발합니다.
+            LUMN ARC-01은 정전류 드라이버와 360° 내부 반사 디퓨저를 결합해, 호텔 라운지처럼 부드럽고 균일한 간접광을 구현했습니다.
+          </p>
+        </div>
+      </div>
+      <div class="optics__cols">
+        <div class="opt-col">
+          <div class="opt-col__num">Ra 95+</div>
+          <h3>자연광에 가까운 색 재현력</h3>
+          <p>음식의 색감, 책의 종이 질감, 나무 가구의 결을 왜곡 없이 본연의 따뜻한 톤으로 비춰줍니다.</p>
+        </div>
+        <div class="opt-col">
+          <div class="opt-col__num">0%</div>
+          <h3>플리커 프리(Flicker-Free) 설계</h3>
+          <p>스마트폰 카메라로 비춰보아도 줄무늬 깜빡임이 전혀 나타나지 않아 늦은 밤 독서에도 눈이 편안합니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04-C. BATTERY RUNTIME -->
+    <section class="runtime">
+      <div class="runtime__head">
+        <h2 class="runtime__h">한 번 충전으로 일주일을 밝히는<br />4,000mAh 대용량 리튬이온</h2>
+        <span class="runtime__sub">USB-C 5V/2A 고속 충전<br />완충 소요 시간 약 3시간</span>
+      </div>
+      <div class="rt-list">
+        <div class="rt-row">
+          <span class="rt-row__label">STEP 1 · 2200K 캔들 무드 (20%)</span>
+          <div class="rt-row__track"><div class="rt-row__fill" style="width: 100%;"></div></div>
+          <span class="rt-row__val">48h</span>
+        </div>
+        <div class="rt-row">
+          <span class="rt-row__label">STEP 2 · 2700K 데일리 (55%)</span>
+          <div class="rt-row__track"><div class="rt-row__fill" style="width: 56%;"></div></div>
+          <span class="rt-row__val">22h</span>
+        </div>
+        <div class="rt-row">
+          <span class="rt-row__label">STEP 3 · 3000K 리딩 라이트 (100%)</span>
+          <div class="rt-row__track"><div class="rt-row__fill" style="width: 28%;"></div></div>
+          <span class="rt-row__val">10h</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05. FOUR SPACES -->
+    <section class="spaces">
+      <div class="spaces__head">
+        <h2 class="spaces__title">
+          코드가 없기에 가능한<br />
+          네 가지 공간의 변주
+        </h2>
+        <p class="spaces__note">580g Balanced Base<br />4,000mAh Li-ion</p>
+      </div>
+
+      <div class="space-grid">
+        <div class="space-item">
+          <p class="space-item__en">Bedroom</p>
+          <h3>침실 사이드 테이블</h3>
+          <p>잠들기 전 스마트폰 대신 은은한 2200K 빛 아래서 하루를 차분히 마무리해 보세요.</p>
+        </div>
+        <div class="space-item">
+          <p class="space-item__en">Dining</p>
+          <h3>홈 다이닝 &amp; 와인 바</h3>
+          <p>식탁 한가운데 전선 없이 올려두는 것만으로 호텔 라운지 같은 저녁 식탁이 완성됩니다.</p>
+        </div>
+        <div class="space-item">
+          <p class="space-item__en">Study</p>
+          <h3>서재 &amp; 작업 데스크</h3>
+          <p>플리커 프리(Flicker-Free) 광원으로 늦은 밤 독서와 작업의 집중력을 지켜줍니다.</p>
+        </div>
+        <div class="space-item">
+          <p class="space-item__en">Terrace</p>
+          <h3>발코니 &amp; 감성 캠핑</h3>
+          <p>IP44 생활 방수와 580g의 휴대성으로 야외 테라스나 캠핑 테이블에서도 안심하고 사용하세요.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05-B. OWNER REVIEWS -->
+    <section class="reviews">
+      <div class="reviews__head">
+        <h2 class="reviews__h">공간의 분위기를 바꾼<br />실제 사용자들의 기록</h2>
+        <div class="reviews__score">4.9 / 5.0<small>프리미엄 리빙 만족도 (컨셉 예시)</small></div>
+      </div>
+      <div class="rev-grid">
+        <article class="rev-item">
+          <div class="rev-item__meta"><span>최*우 · 신혼집 침실</span><span>★★★★★</span></div>
+          <p class="rev-item__q">“낮에 꺼두었을 때가 더 예쁜 조명은 처음입니다.”</p>
+          <p class="rev-item__p">플라스틱 무드등은 낮에 보면 늘 아쉬웠는데 브러시드 알루미늄 질감이 정말 묵직하고 고급스러워요. 집들이 선물로도 추천합니다.</p>
+        </article>
+        <article class="rev-item">
+          <div class="rev-item__meta"><span>한*림 · 홈 다이닝</span><span>★★★★★</span></div>
+          <p class="rev-item__q">“전선 없이 식탁 한가운데 둘 수 있다는 게 이렇게 편할 줄이야”</p>
+          <p class="rev-item__p">저녁에 거실 불 끄고 ARC-01만 2단계로 켜두면 파인다이닝 분위기 그대로예요. 배터리도 일주일은 거뜬합니다.</p>
+        </article>
+        <article class="rev-item">
+          <div class="rev-item__meta"><span>윤*서 · 작업 서재</span><span>★★★★★</span></div>
+          <p class="rev-item__q">“눈부심이 전혀 없어서 새벽 독서할 때 최고예요.”</p>
+          <p class="rev-item__p">쉐이드 안쪽으로 빛이 은은하게 떨어져서 모니터 옆에 두어도 반사나 눈 피로가 전혀 없습니다.</p>
+        </article>
+        <article class="rev-item">
+          <div class="rev-item__meta"><span>강*호 · 카페 운영</span><span>★★★★★</span></div>
+          <p class="rev-item__q">“매장 테이블 6개에 전부 세팅했는데 손님들 문의가 끊이질 않아요.”</p>
+          <p class="rev-item__p">무게중심이 낮아서 테이블에서 잘 넘어지지 않고, 영업 끝나고 USB-C로 한 번씩만 충전해 주면 관리가 정말 편합니다.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 05-C. COMPARISON -->
+    <section class="compare-sec">
+      <h2 class="compare-sec__h">오래 두고 쓸 오브제라면<br />보이지 않는 스펙까지 비교하세요</h2>
+      <table class="cmp">
+        <thead>
+          <tr>
+            <th>비교 항목</th>
+            <th>일반 저가 무선 조명</th>
+            <th class="is-lumn">LUMN ARC-01</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>바디 소재</td>
+            <td>도장 플라스틱 또는 얇은 철판</td>
+            <td class="is-lumn">CNC 통 알루미늄 + 미세 아노다이징</td>
+          </tr>
+          <tr>
+            <td>광학 품질</td>
+            <td>CRI 75~80 · 광원 노출 눈부심</td>
+            <td class="is-lumn">CRI 95+ · 360° 하향 간접광 · 플리커 프리</td>
+          </tr>
+          <tr>
+            <td>배터리 수명</td>
+            <td>평균 4~8시간 사용</td>
+            <td class="is-lumn">4,000mAh 대용량 · 최대 48시간 연속 점등</td>
+          </tr>
+          <tr>
+            <td>조작 방식</td>
+            <td>어둠 속 찾기 힘든 하단 소형 버튼</td>
+            <td class="is-lumn">상단 메탈 캡 정전식 3단 원터치 디밍</td>
+          </tr>
+          <tr>
+            <td>사용 환경</td>
+            <td>실내 전용 (습기 취약)</td>
+            <td class="is-lumn">IP44 생활 방수 (욕실·테라스·캠핑 호환)</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- 05-D. UNBOXING & GIFT -->
+    <section class="unbox">
+      <div class="unbox__en">In the Box</div>
+      <div>
+        <h2>선물하는 순간까지 완벽한<br />시그니처 하드 박스 패키징</h2>
+        <p>
+          매트 웜 차콜 하드 케이스 내부에 맞춤형 EVA 폼으로 안전하게 고정되어 배송됩니다.
+          별도의 포장 없이도 집들이·결혼·개업 선물로 바로 건네기 좋은 완성도를 갖췄습니다.
+        </p>
+        <div class="unbox__items">
+          <div><strong>ARC-01 본품</strong><span>브러시드 샴페인 알루미늄</span></div>
+          <div><strong>USB-C 케이블</strong><span>1.5m 패브릭 직조 케이블</span></div>
+          <div><strong>개런티 카드</strong><span>1년 무상 A/S 품질보증서</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06. Q&A & SPECIFICATION -->
+    <section class="closing">
+      <h2 class="closing__label">Q &amp; A</h2>
+      <div class="qa">
+        <div class="qa__item">
+          <div class="qa__q">충전 케이블을 꽂은 상태에서도 사용할 수 있나요?</div>
+          <p class="qa__a">과충전 보호 회로가 내장되어 있어 USB-C 케이블을 연결한 상태에서도 안전하게 상시 점등하여 사용하실 수 있습니다.</p>
+        </div>
+        <div class="qa__item">
+          <div class="qa__q">LED 수명과 A/S 기간은 어떻게 되나요?</div>
+          <p class="qa__a">고효율 LED 모듈의 기대 수명은 약 30,000시간이며, 구매일로부터 1년간 무상 A/S를 지원합니다.</p>
+        </div>
+        <div class="qa__item">
+          <div class="qa__q">고속 충전기(PD 어댑터)로 충전해도 괜찮나요?</div>
+          <p class="qa__a">제품 보호를 위해 5V 2A 일반 어댑터 또는 PC·보조배터리 USB 포트 충전을 권장드립니다.</p>
+        </div>
+        <div class="qa__item">
+          <div class="qa__q">IP44 생활 방수는 어느 정도까지 괜찮나요?</div>
+          <p class="qa__a">욕실 습기나 야외 테라스의 가벼운 이슬·물방울 튀김을 막아주는 등급입니다. 물에 직접 담그거나 폭우 속 사용은 피해 주세요.</p>
+        </div>
+        <div class="qa__item">
+          <div class="qa__q">밝기 전환과 소등은 어떻게 작동하나요?</div>
+          <p class="qa__a">상단 터치 시 OFF → 1단계(2200K) → 2단계(2700K) → 3단계(3000K) 순으로 전환되며, 2초간 길게 누르면 즉시 소등됩니다.</p>
+        </div>
+      </div>
+
+      <h2 class="closing__label">Specification</h2>
+      <table class="spec">
+        <tbody>
+          <tr><th>제품명 / 모델명</th><td>룸엔 아크-01 오브제 무선 테이블 램프 (LUMN ARC-01)</td></tr>
+          <tr><th>크기 / 무게</th><td>Ø142 × H260 mm / 580g</td></tr>
+          <tr><th>소재</th><td>아노다이징 알루미늄, 광학 PC 디퓨저, 논슬립 실리콘</td></tr>
+          <tr><th>색온도 / 연색성</th><td>2200K · 2700K · 3000K (3단 터치 디밍) / CRI Ra 95+</td></tr>
+          <tr><th>배터리 / 충전</th><td>리튬이온 4,000mAh / USB Type-C (5V 2A, 약 3시간 완충)</td></tr>
+          <tr><th>방수 등급</th><td>IP44 생활 방수</td></tr>
+          <tr><th>기획·디자인</th><td>FORM&amp;GRID — Concept Portfolio 02</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <footer class="colophon">
+      <span>FORM&amp;GRID Studio</span>
+      <span>Portfolio 02 · LUMN Lighting Detail Page</span>
+    </footer>
+
+  </main>
+
+</body>
+</html>
